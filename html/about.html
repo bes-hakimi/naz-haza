@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>foods</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="../dist/output.css" rel="stylesheet">
+
+   
+</head>
+
+<body dir="rtl" class="font-vazir">
+
+
+    <!-- start navbar -->
+    <nav class=" bg-white shadow-md w-full fixed  z-10">
+        <div class="w-full mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-1 md:mx-4 lg:mx-16 flex justify-between items-center">
+                    <!-- Logo -->
+                    <div class=" pb-1 flex-shrink-0 ">
+
+
+                        <a href="#">
+                            <img src="./logo/logo.png" alt="" class="h-16 w-16">
+                        </a>
+                        
+                    </div>
+
+                    <!-- nav items -->
+                    <div class="hidden md:block lg:flex  justify-center items-center">
+                        <ul class="flex md:gap-3 lg:gap-10 ">
+                            <li><a href="#" class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100  hover:text-[#f5056d] duration-300">صفحه
+                                    اصلی</a>
+                            </li>
+                            <li><a href="#abuot" class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100 hover:text-[#f5056d]  duration-300">در
+                                    باره
+                                    ما</a>
+                            </li>
+                            <li><a href="food.html"
+                                    class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100  hover:text-[#f5056d]  duration-300">غذا ها
+                                </a>
+                            </li>
+                            <li><a href="#drink"
+                                    class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100 hover:text-[#f5056d]  duration-300">نوشیدنی ها
+                                </a>
+                            </li>
+                            <li><a href="blog.html" class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100 hover:text-[#f5056d]  duration-300">بلاگ
+                                </a></li>
+                            <li><a href="#footer" class="text-black py-1 border-[#f5056d] border-b-4 border-opacity-0 hover:border-opacity-100  hover:text-[#f5056d] duration-300  ">تماس
+                                    با ما </a>
+                    </div>
+
+                    <div class="flex sm:gap-5  ">
+                     
+     
+                        <span class="relative">
+                            <a href="shop-card.html"> <img src="./icons/shopping-cart.png" alt=""
+                                    class="fa fa-bag-shopping md:ml-0 relative flex p-[2px] pb-0 0 border border-gray-300 rounded-lg hover:bg-[#f5056d]  duration-500  w-[30px] h-[30px]  "></a>
+                                    <h2 class="absolute left-[8px] top-[-10px] text-center text-white font-semibold text-[12px] w-[16px] h-[16px]  rounded-full  bg-blue-600 cursor-default">3</h2>
+                        </span>
+
+
+
+                        <span>
+                          <a href="log in .html"> <img src="./icons/user-regular.svg" alt=""
+                                  class=" md:ml-0 flex p-1 mr-3 border border-gray-300 rounded-lg hover:bg-[#f5056d] duration-500 w-[30px] h-[30px]  "></a>
+                      </span>
+
+                        <div class=" md:hidden  flex items-center justify-center">
+                            <button id="menuBtn" class=" lg:hidden ">
+                                <img src="./icons/menu_FILL0_wght400_GRAD0_opsz24.svg" alt="" class=" w-[30px] h-[30x] flex items-center p-[2px] border border-gray-300 rounded-lg hover:bg-[#f5056d] duration-500  mr-3 ">
+                              </button>
+                              <button id="closeBtn" class=" hidden lg:hidden ">
+                                <img src="./icons/close_FILL0_wght400_GRAD0_opsz24.svg" alt=""class="w-[30px] h-[30x] mr-3 flex items-center p-1 border border-gray-300 rounded-lg hover:bg-[#f5056d]  duration-500 ">
+                              </button>
+                            </div>
+                          </div>
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden  w-full pb-10 mobile-menu" id="navMenu">
+            <ul class=" flex flex-col  text-center w-full px-2 pt-2 pb-3 space-y-1 sm:px-3 ">
+                <li class=" py-2  hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black  w-full">صفحه
+                        اصلی</a></li>
+
+                <li class="py-2  hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black">در
+                        باره ما</a>
+                </li>
+
+                <li class="py-2 hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black  ">غذا
+                        ها</a></li>
+
+                <li class=" py-2 hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black ">نوشیدنی
+                        ها</a>
+                </li>
+                <li class=" py-2 hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black ">بلاگ
+                    </a></li>
+                <li class=" py-2 hover:cursor-pointer hover:bg-[#f5056d] duration-500">
+                  <a href="#" class="text-black ">تماس
+                        با ما </a>
+                </li>
+
+            </ul>
+            </div>
+
+
+
+
+    </nav>
+
+    <!-- end navbar -->
+
+
+    <!-- start hero -->
+    <div class="relative">
+        <img src="./images/18.jpg" alt="Image"
+            class=" flex-col justify-center items-center w-full h-[200px] md:h-[300px] lg:h-[350px] object-cover">
+
+
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+
+
+        <div class=" absolute w-full mx-auto top-20 md:top-36 lg:top-40 ">
+
+            <div class=" flex items-center justify-center">
+                <hr class="w-5  h-full border-[1.5px] md:border-2 ml-2 mt-3">
+                        <h1 class=" text-2xl text-white text-center font-bold drop-shadow-lg md:text-4xl">به وب سایت گل
+                            یخ خوش آمدید
+                        </h1>
+                        <hr class="w-5  h-full border-[1.5px] md:border-2 mr-2 mt-3">
+                    </div>
+
+
+                    <form class=" flex justify-center mt-4 lg:mt-8 items-center ">   
+                        <!-- <label for="default-search" class="mb-2 text-sm font-medium text-gray-900 sr-only ">Search</label> -->
+                        <div class="relative">
+                            <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+                                <img src="./icons/search-icon.png" alt="" class="w-4 h-4 text-gray-500">
+                                
+                            </div>
+                    
+                            <input type="search" id="default-search" class="block bg-transparent ] w-72 md:w-80 lg:w-96 h-10 p-4 pr-10 text-sm text-white border lg:border-2 border-gray-300  rounded-3xl focus:outline-none focus:right-2 focus:ring-[#f5056d] lg:focus:border-2 focus:border-[#f5056d]  placeholder-gray-300" placeholder="دنبال چیزی هستید؟ جستجو کنید" required>
+                    
+                    
+                            <button type="button" class="text-white h-8 absolute left-1 bottom-1 bg-[#f5056d] hover:bg-[#d41e63]  focus:outline-none  font-medium rounded-3xl rounded-r-none text-sm px-4 py-1 duration-150">جستجو</button>
+                        </div>
+                    </form>
+        </div>
+
+        
+    </div>
+
+    <!-- end hero -->
+
+
+    <!-- start about us  -->
+    <div id="abuot" class="mx-auto my-6 w-[96%] bg-white rounded-lg shadow-md overflow-hidden 
+            md:w-[80%] ">
+        <div class="md:flex ">
+            <div class="md:shrink-0 ">
+                <img class="h-48 w-full object-cover md:h-full md:w-60 xl:w-[400px] xl:h-[500px]" src="./images/14.avif"
+                    alt="about amage">
+            </div>
+            <div class="p-8 xl:h-fulls flex flex-col justify-center gap-4 my-auto ">
+                <div class=" tracking-wide text-lg text-[#f5056d] font-semibold md:text-xl lg:text-3xl">درباره ما</div>
+
+                <p class="mt-2 text-slate-500 text-justify text-sm xl:text-md">بازدیدکننده عزیز، خوش‌آمدید به
+                    رستورانمان!
+                    رستوران ما یک مقصد منحصربه‌فرد برای عاشقان غذا و تجربه‌های لذیذ است. با تمرکز بر کیفیت، خلاقیت و
+                    خدمات بی‌نظیر، ما به شما تجربه‌ای بی‌نظیر در دنیای طعم و تجربه ارائه می‌دهیم.
+                    <br><br>
+                    تیم ما از آشپزان باتجربه و علاقه‌مند تشکیل شده است که با استفاده از بهترین مواد اولیه و روش‌های
+                    آشپزی خلاقانه، غذاهایی را تهیه می‌کنند که شما را به سفری جذاب و لذت‌بخش به دنیای طعم و تجربه دعوت
+                    می‌کنند. هر غذا در رستوران ما، یک ترکیب هنر، عشق و اندیشه است که با دقت و عنایت به جزئیات
+                </p>
+                <input type="button" value=" سفارش آنلاین"
+                    class=" p-[10px] mt-6 w-28 text-sm font-bold bg-[#f5056d] rounded-sm text-white  shadow-lg hover:cursor-pointer hover:bg-white hover:text-black ease-in duration-300">
+            </div>
+        </div>
+    </div>
+    <!-- end about us  -->
+
+
+
+
+
+
+     <!-- start footer -->
+
+     <footer id="footer" class="bg-gray-800 text-[#f5056d]">
+        <div class="container mx-auto py-8 px-10">
+            <div class="flex flex-wrap -mx-4">
+                <div class="w-full md:w-1/2 lg:w-1/4 px-4">
+                    <h3 class="text-lg font-semibold mb-1 mt-4 "> ساعت کاری</h3>
+                    <ul class="text-sm text-gray-300">
+                        <li>شنبه تا سه شنبه از ساعت 06:00 صبح تا 10:00 شب</li>
+                        <li> چهارشنبه تا جمعه از ساعت 07:00 صبح تا 07:00 شب</li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 lg:w-1/4 px-4">
+                    <h3 class="text-lg font-semibold mb-1 mt-4"> تماس با ما</h3>
+                    <p class="text-sm text-gray-300">آدرس: دشت برچی- نقاش</p>
+
+                    <p class="text-sm text-gray-300">شماره تماس: 0799442233 - 0773002020</p>
+                    <p class="text-sm text-gray-300">ایمل آدرس: gullyakh@gmail.com</p>
+                </div>
+                <div class="w-full md:w-1/2 lg:w-1/4 px-4">
+                    <h3 class="text-lg font-semibold mb-1 mt-4">شبکه های اجتماعی </h3>
+                    <ul class=" text-right space-x-2 block">
+                        <li><a href="#" class="text-sm text-gray-300"><i
+                                    class="fa-brands fa-facebook fill-none ml-2 hover:text-[#f5056d] ease-in-out duration-300  "></i>
+                                فیسبوک</a>
+                        </li>
+                        <li><a href="#" class="text-sm text-gray-300"> <i class="fa-brands fa-instagram ml-2 hover:text-[#f5056d] ease-in-out duration-300 "></i>
+                                انستاگرام</a></li>
+                        <li><a href="#" class="text-sm text-gray-300"> <i class="fa-brands fa-twitter ml-2 hover:text-[#f5056d] ease-in-out duration-300 "></i>
+                                تویتر</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 lg:w-1/4 px-4">
+                    <h3 class="text-lg font-semibold mb-1 mt-4">خبر های جدید</h3>
+                    <p class="text-sm text-gray-300">برای اطلاع یافتن از تخفیف ها و قرعه کشی های ما ایمل خود را وارد
+                        کنید</p>
+                    <form class="mt-2">
+                        <input type="email" placeholder="ایمل شما"
+                            class="text-bl w-full border border-gray-300 rounded-sm px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[#f5056d]">
+                        <div class="mt-4 ">
+                            <input type="button" value=" مشترک شدن "
+                                class="cbtn">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-700 py-2 text-gray-300">
+            <div class="container mx-auto px-4 text-center text-sm  flex justify-center ">
+                &copy; <p> 2023<span class="text-[#f5056d]"> گل</span > یخ _ تمام حقوق محفظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+   
+
+    
+
+
+</body>
+<script src="../js/script.js">
+
+</script>
+</html>

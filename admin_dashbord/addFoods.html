@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>addFood</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body dir="rtl" class="font-vazir">
+
+
+  <div class="main flex">
+
+   <!-- start aside -->
+    <div class="hidden md:block md:items-start w-60 h-screen fixed z-10 ">
+   
+      <div class="bg-slate-800 w-60 h-screen">
+        <div class="w-full flex flex-col justify-center items-start">
+          <div class="w-full p-4 flex items-start bg-black text-white">
+            <h1 class="font-bold">گل یخ ادمین</h1>
+          </div>
+
+          <!-- start dashboard -->
+          <a
+            href="./index.html"
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/dashboard.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1">داشبورد</h1>
+          </a>
+          <hr class="w-full border border-gray-500" />
+          <!-- end dashboard -->
+
+          <!-- start products -->
+          <div
+            class="w-full py-3 px-4 flex items-start bg-gray-700 text-white"
+          >
+            <h1 class="font-bold">اضافه کردن</h1>
+          </div>
+          <a
+            href=""
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/food.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1">غذا ها</h1>
+          </a>
+
+          <a
+            href="./addDrink.html"
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/drink.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1">نوشیدنی ها</h1>
+          </a>
+
+          <a
+            href="./addPost.html"
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/post.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1">پست ها</h1>
+          </a>
+          <!-- end products -->
+
+          <!-- start genral -->
+          <div
+            class="w-full py-3 px-4 flex items-start bg-gray-700 text-white"
+          >
+            <h1 class="font-bold"> کاربران</h1>
+          </div>
+          <a
+            href=""
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/users-icon.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1">کاربر</h1>
+          </a>
+
+          <a
+            href=""
+            class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+          >
+            <img
+              src="./media/icons/logout.png"
+              alt=""
+              class="w-[24px] h-[24px]"
+            />
+            <h1 class="mr-1 mb-1"> خروج</h1>
+          </a>
+
+          <!-- end genral -->
+        </div>
+      </div>
+  
+   </div>
+    <!-- end aside -->
+
+    <!--start Mobile Menu -->
+    <div class=" hidden md:hidden  pb-10 mobile-menu fixed   top-[52px] " id="navMenu">
+  <div class="bg-slate-800 w-60 h-screen">
+    <div class="w-full flex flex-col justify-center items-start">
+      <div class="w-full p-4 flex items-start bg-black text-white">
+        <h1 class="font-bold">گل یخ ادمین</h1>
+      </div>
+
+      <a
+        href=""
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/profile.png"
+          alt=""
+          class="rounded-full w-[24px] h-[24px]"
+        />
+
+        <p class="font-semibold items-center mr-2 mb-1">رضا رضایی</p>
+      </a>
+
+      <!-- start dashboard -->
+      <a
+        href="./index.html"
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/dashboard.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1">داشبورد</h1>
+      </a>
+      <hr class="w-full border border-gray-500" />
+      <!-- end dashboard -->
+
+      <!-- start products -->
+      <div
+        class="w-full py-3 px-4 flex items-start bg-gray-700 text-white"
+      >
+        <h1 class="font-bold">اضافه کردن</h1>
+      </div>
+      <a
+        href=""
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/food.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1">غذا ها</h1>
+      </a>
+
+      <a
+        href="./addDrink.html"
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/drink.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1">نوشیدنی ها</h1>
+      </a>
+
+      <a
+        href="./addPost.html"
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/post.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1">پست ها</h1>
+      </a>
+      <!-- end products -->
+
+      <!-- start genral -->
+      <div
+        class="w-full py-3 px-4 flex items-start bg-gray-700 text-white"
+      >
+        <h1 class="font-bold">کاربران</h1>
+      </div>
+      <a
+        href=""
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/users-icon.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1">کاربر</h1>
+      </a>
+
+      <a
+        href=""
+        class="w-full py-2 px-4 font-semibold text-white flex items-start hover:bg-gray-500 ease-in-out duration-300"
+      >
+        <img
+          src="./media/icons/logout.png"
+          alt=""
+          class="w-[24px] h-[24px]"
+        />
+        <h1 class="mr-1 mb-1"> خروج</h1>
+      </a>
+
+      <!-- end genral -->
+    </div>
+  </div>
+    </div>
+    <!--end Mobile Menu -->
+
+
+      <!-- start navbar -->
+      <div class="w-full bg-white fixed">
+
+      <div class="w-full pb-1 flex  ">
+        <div class="w-full p-2 flex justify-between items-center">
+          <div class="flex items-center justify-right md:mr-60">
+            <input
+              type="search"
+              class="px-2 h-8 rounded-sm items-center focus:outline-none"
+              placeholder="جستجو ..."
+            />
+          </div>
+
+          <div class="flex items-center">
+            <div class="md:ml-6">
+              <img
+                src="./media/icons/notification.gif"
+                alt=""
+                class="p-[2px] mb-0 border border-gray-300 rounded-lg hover:bg-[#f5056d] duration-500"
+              />
+            </div>
+            <div
+              class="hidden md:flex w-fit bg-gray-100 items-center justify-srart  py-1 px-2 rounded-sm hover:cursor-pointer"
+            >
+              <img
+                src="./media/icons/male-user-48.png"
+                alt=""
+                class="rounded-full w-[30px] h-[30px]"
+              />
+
+              <p class="font-semibold items-center mr-2 mb-1">رضا رضایی</p>
+            </div>
+            <!-- mobile menu icons  -->
+            <div class="md:hidden flex items-center justify-center">
+              <button id="menuBtn">
+                <img
+                  src="./media/icons/menu_FILL0_wght400_GRAD0_opsz24.svg"
+                  alt=""
+                  class="w-[30px] h-[30x] flex items-center p-[2px] border border-gray-300 rounded-lg hover:bg-[#f5056d] duration-500 mr-3"
+                />
+              </button>
+              <button id="closeBtn" class="hidden">
+                <img
+                  src="./media/icons/close_FILL0_wght400_GRAD0_opsz24.svg"
+                  alt=""
+                  class="w-[30px] h-[30x] mr-3 flex items-center p-1 border border-gray-300 rounded-lg hover:bg-[#f5056d] duration-500"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      </div>
+     <!-- end navbar -->
+
+<!-- start addFoods -->
+<div class="container mx-auto py-8 mt-6 md:mr-64 ">
+  <h1 class="text-2xl h-16 p-4 text-white font-bold bg-[#f5056d] ">اضافه کردن غذا</h1>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
+      <!-- Add Food Form -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <form>
+          <!-- Food Name -->
+          <div class="mb-4">
+            <label for="foodName" class="block text-gray-700 font-bold mb-2">نام : </label>
+            <input id="foodName" type="text" class="input" placeholder="نام غذا را بنویسید">
+          </div>
+
+          <!-- food price -->
+          <div class="mb-4">
+            <label for="foodPrice" class="block text-gray-700 font-bold mb-2"> قیمت: </label>
+            <input id="foodPrice" type="number" class="input" placeholder="100">
+          </div>
+
+          <!-- food image -->
+          <div class="mb-4">
+            <label for="foodImage" class="block text-gray-700 font-bold mb-2"> عکس: </label>
+            <input id="foodImage" type="file" class="input"> 
+          </div>
+          <!-- Food Description -->
+          <div class="mb-4">
+            <label for="foodDescription" class="block text-gray-700 font-bold mb-2">توضیحات:</label>
+            <textarea id="foodDescription" class="input" rows="4" placeholder="توضیاحات در مورد غذا"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="cbtn w-full">
+            اضافه کردن
+          </button>
+        </form>
+      </div>
+
+      <!-- Foods List -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <h2 class="text-xl font-bold mb-4">آخرین غذا ها</h2>
+        <ul>
+          <li class="border-b border-gray-300 py-2">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold">نام غذا -1</h3>
+                <p class="text-gray-600">توضیحات</p>
+              </div>
+              <div>
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-1 px-2 rounded-sm inline-block mb-2 sm:mb-0">ویرایش</button>
+                <button class="bg-red-500 hover:bg-red-600 text-white font-semibold py-1 px-2 rounded-sm inline-block">حذف</button>
+              </div>
+            </div>
+          </li>
+          <li class="border-b border-gray-300 py-2">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold">نام غذا -2</h3>
+                <p class="text-gray-600">توضیحات</p>
+              </div>
+              <div>
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-1 px-2 rounded-sm inline-block mb-2 sm:mb-0">ویرایش</button>
+                <button class="bg-red-500 hover:bg-red-600 text-white font-semibold py-1 px-2 rounded-sm inline-block">حذف</button>
+              </div>
+            </div>
+          </li>
+          <!-- Add more food items dynamically -->
+        </ul>
+      </div>
+
+    </div>
+  </div>
+<!-- end addFoods -->
+
+
+   
+
+  </body>
+  
+  <script src="../js/script.js"></script>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link href="../dist/output.css" rel="stylesheet" />
+  </head>
+  <body dir="rtl" class="">
+    <!-- star slider -->
+    >
+    <div class="relative">
+      <div id="slider" class="overflow-hidden">
+        <img src="./images/10.jpg" alt="Image 1" class="w-full" />
+        <img src="./images/11.jpg" alt="Image 2" class="w-full hidden" />
+        <img src="./images/12.webp" alt="Image 3" class="w-full hidden" />
+      </div>
+    </div>
+
+    <script>
+      const slider = document.getElementById("slider");
+      let currentSlide = 0;
+
+      const images = slider.getElementsByTagName("img");
+
+      setInterval(() => {
+        images[currentSlide].classList.add("hidden");
+        currentSlide = (currentSlide + 1) % images.length;
+        images[currentSlide].classList.remove("hidden");
+      }, 5000);
+    </script>
+
+    <!-- end slider -->
+  </body>
+</html>
