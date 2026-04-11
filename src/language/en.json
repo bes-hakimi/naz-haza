@@ -1,0 +1,28 @@
+{
+  "common": {
+    "new": "New"
+  },
+  "Navbar": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "title": "Welcome to Gull Yakh",
+    "subtitle": "Taste the best traditional Afghan food in Kabul",
+    "button": "View Menu"
+  },
+  
+  "category": {
+    "categories": "Categories"
+  },
+  "Sections": {
+    "newDrinks": "New Drinks",
+    "newFoods": "New Foods"
+  },
+  "whyChooseUs": {
+    "whyChooseUs": "Why Choose Us",
+    "whyChooseUsDesc": "We provide the best dining experience with quality, speed, and tradition."
+  }
+}

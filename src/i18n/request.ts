@@ -12,6 +12,6 @@ export default getRequestConfig(async ({ locale }) => {
 
   return {
     locale: currentLocale,
-    messages: (await import(`../messages/${currentLocale}.json`)).default
+    messages: (await import(`../language/${currentLocale}.json`)).default
   };
 });

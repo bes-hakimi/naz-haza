@@ -11,10 +11,36 @@ export default function LangSwitcher() {
     router.push(newPath);
   };
 
+  const currentLang = pathname.startsWith("/fa") ? "fa" : "en";
+
   return (
-    <div className="flex gap-2">
-      <button onClick={() => changeLang("en")}>EN</button>
-      <button onClick={() => changeLang("fa")}>FA</button>
+    <div className="flex items-center gap-1 rounded-full bg-white/5 backdrop-blur-xl border border-gray-200">
+      {["en", "fa"].map((lang) => {
+        const active = currentLang === lang;
+
+        return (
+          <button
+            key={lang}
+            onClick={() => changeLang(lang)}
+            className={`
+              relative px-5 py-1.5 text-sm font-semibold rounded-full transition-all duration-300
+              tracking-wide
+              ${
+                active
+                  ? "bg-primary-600 text-white scale-105"
+                  : "text-black/70 hover:text-primary-600"
+              }
+            `}
+          >
+            {lang.toUpperCase()}
+
+            {/* glow effect using your brand color */}
+            {active && (
+              <span className="absolute inset-0 rounded-full bg-primary-500/20 blur-md -z-10"></span>
+            )}
+          </button>
+        );
+      })}
     </div>
   );
 }

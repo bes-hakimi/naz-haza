@@ -1,18 +1,23 @@
+"use client";
+
 import { foods } from "@/src/data/food";
-import ProductCard from "@/src/components/ProductCard";
+import ProductCard from "@/src/components/ui/ProductCard";
+import { useTranslations } from "next-intl";
 
 export default function NewFoods() {
-    return (
-        <section className="py-10 px-6">
-            <h2 className="text-2xl font-bold mb-6">
-                New Foods
-            </h2>
+  const t = useTranslations("Sections");
 
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-                {foods.slice(0, 4).map((food) => (
-                    <ProductCard key={food.id} food={food} />
-                ))}
-            </div>
-        </section>
-    );
+  return (
+    <section>
+      <h2 className="text-2xl font-bold mb-6">
+        {t("newFoods")}
+      </h2>
+
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+        {foods.slice(0, 4).map((food) => (
+          <ProductCard key={food.id} item={food} />
+        ))}
+      </div>
+    </section>
+  );
 }

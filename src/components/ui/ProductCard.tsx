@@ -1,32 +1,41 @@
 "use client";
 
-import { Food } from "@/src/types/food";
+import { Items } from "@/src/types/item";
 import { ShoppingCart, Heart } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { useLocale } from "next-intl";
+import Image from "next/image";
+import { formatPrice } from "@/src/utils/formatPrice";
+import { useTranslations } from "next-intl";
+import type { Locale } from "@/src/types/locale";
 
 interface Props {
-  food: Food;
+  item: Items;
 }
 
-const ProductCard = ({ food }: Props) => {
+const ProductCard = ({ item }: Props) => {
   const router = useRouter();
+  const locale = useLocale() as Locale;
+  const t = useTranslations("common");
 
   return (
     <div
-      onClick={() => router.push(`/foods/${food.id}`)}
+      onClick={() => router.push(`/items/${item.id}`)}
       className="cursor-pointer bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition relative"
     >
       {/* Image */}
       <div className="relative">
-        <img
-          src={food.image}
-          alt={food.name}
+        <Image
+          src={item.image}
+          alt={item.name[locale]}
+          width={400}
+          height={300}
           className="w-full h-48 object-cover"
         />
 
-        {food.isNew && (
+        {item.isNew && (
           <span className="absolute top-2 left-2 bg-primary-600 text-white text-xs px-2 py-1 rounded">
-            New
+            {t("new")}
           </span>
         )}
       </div>
@@ -34,17 +43,16 @@ const ProductCard = ({ food }: Props) => {
       {/* Content */}
       <div className="p-4">
         <h3 className="text-lg font-semibold text-gray-800">
-          {food.name}
+          {item.name[locale]}
         </h3>
 
         <p className="text-sm text-gray-500 mt-1 line-clamp-2">
-          {food.description}
+          {item.description[locale]}
         </p>
 
-        {/* Bottom */}
         <div className="flex items-center justify-between mt-4">
           <span className="text-primary-600 font-bold">
-            ${food.price}
+            {formatPrice(item.price, locale)}
           </span>
 
           <div className="flex gap-3">

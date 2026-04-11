@@ -1,0 +1,44 @@
+"use client";
+
+import { WhyFeature } from "@/src/types/whyChooseUs";
+import { useLocale } from "next-intl";
+import {
+  Leaf,
+  BookOpen,
+  Timer,
+  ShieldCheck,
+} from "lucide-react";
+
+interface Props {
+  feature: WhyFeature;
+}
+
+const icons = {
+  leaf: Leaf,
+  "book-open": BookOpen,
+  timer: Timer,
+  "shield-check": ShieldCheck,
+};
+
+const FeatureCard = ({ feature }: Props) => {
+  const locale = useLocale() as "en" | "fa";
+  const Icon = icons[feature.icon as keyof typeof icons];
+
+  return (
+    <div className="bg-white p-6 rounded-xl hover:shadow-xl shadow-primary-700 transition text-center">
+      <div className="flex justify-center mb-4 text-primary-600">
+        <Icon size={32} />
+      </div>
+
+      <h3 className="text-lg font-bold text-gray-800">
+        {feature.title[locale]}
+      </h3>
+
+      <p className="text-sm text-gray-500 mt-2">
+        {feature.description[locale]}
+      </p>
+    </div>
+  );
+};
+
+export default FeatureCard;
