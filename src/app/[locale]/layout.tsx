@@ -25,7 +25,9 @@ export default async function LocaleLayout({
       <body>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Navbar />
+          <div className="w-[80%] mx-auto py-10 space-y-10">
           {children}
+          </div>
         </NextIntlClientProvider>
       </body>
     </html>

@@ -64,3 +64,43 @@
   --color-link-800: #1e40af;
   --color-link-900: #1e3a8a;
 }
+
+
+.marquee {
+  animation: marquee-ltr 40s linear infinite;
+  will-change: transform;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+/* انگلیسی (LTR) */
+html[dir="ltr"] .marquee {
+  animation-name: marquee-ltr;
+}
+
+/* فارسی (RTL) */
+html[dir="rtl"] .marquee {
+  animation-name: marquee-rtl;
+}
+
+/* حرکت برای LTR */
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* حرکت برای RTL */
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}

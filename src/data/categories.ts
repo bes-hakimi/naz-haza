@@ -41,4 +41,44 @@ export const categories: Category[] = [
     },
     image: "/images/categories/snacks.jpg",
   },
+  {
+    id: "6",
+    title: {
+      en: "Fast Food",
+      fa: "فست فود",
+    },
+    image: "/images/categories/fastfood.webp",
+  },
+  {
+    id: "7",
+    title: {
+      en: "Breakfast",
+      fa: "صبحانه",
+    },
+    image: "/images/categories/breakfast.jpg",
+  },
+  {
+    id: "8",
+    title: {
+      en: "Seafood",
+      fa: "غذاهای دریایی",
+    },
+    image: "/images/categories/seafood.jpg",
+  },
+  {
+    id: "9",
+    title: {
+      en: "Soups",
+      fa: "سوپ‌ها",
+    },
+    image: "/images/categories/soups.jpg",
+  },
+  {
+    id: "10",
+    title: {
+      en: "Salads",
+      fa: "سالادها",
+    },
+    image: "/images/categories/salads.jpg",
+  },
 ];

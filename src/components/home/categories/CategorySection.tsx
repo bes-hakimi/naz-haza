@@ -8,21 +8,28 @@ const CategorySection = () => {
   const t = useTranslations("category");
 
   return (
-    <section>
-      {/* Title */}
+    <section className="overflow-hidden py-10">
       <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">
         {t("categories")}
       </h2>
 
-      {/* Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-        {categories.map((cat) => (
-          <CategoryCard
-            key={cat.id}
-            category={cat}
-            onClick={() => console.log(cat.id)}
-          />
-        ))}
+      <div className="relative w-full overflow-hidden">
+        {/* Gradient fade left */}
+        <div className="pointer-events-none absolute left-0 top-0 h-full w-12 bg-linear-to-r from-white to-transparent z-10" />
+
+        {/* Gradient fade right */}
+        <div className="pointer-events-none absolute right-0 top-0 h-full w-12 bg-linear-to-l from-white to-transparent z-10" />
+
+        <div className="marquee flex gap-4 w-max">
+          {[...categories, ...categories].map((cat, index) => (
+            <div key={index} className="w-40 md:w-52 shrink-0">
+              <CategoryCard
+                category={cat}
+                onClick={() => console.log(cat.id)}
+              />
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

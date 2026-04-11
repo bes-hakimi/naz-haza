@@ -1,0 +1,106 @@
+// src/components/menu/MenuFilters.tsx
+"use client";
+
+import { SlidersHorizontal } from "lucide-react";
+import SearchInput from "@/src/components/ui/SearchInput";
+import CustomSelect, { SelectOption } from "@/src/components/ui/CustomSelect";
+import CustomCheckbox from "@/src/components/ui/CustomCheckbox";
+
+type MenuType = "all" | "foods" | "drinks";
+type SortType = "default" | "price-low" | "price-high" | "newest";
+
+interface MenuFiltersProps {
+  search: string;
+  type: MenuType;
+  category: string;
+  onlyNew: boolean;
+  sort: SortType;
+  resultText: string;
+  typeOptions: SelectOption[];
+  categoryOptions: SelectOption[];
+  sortOptions: SelectOption[];
+  onSearchChange: (value: string) => void;
+  onTypeChange: (value: MenuType) => void;
+  onCategoryChange: (value: string) => void;
+  onOnlyNewChange: (checked: boolean) => void;
+  onSortChange: (value: SortType) => void;
+  labels: {
+    title: string;
+    search: string;
+    searchPlaceholder: string;
+    type: string;
+    category: string;
+    sort: string;
+    onlyNew: string;
+  };
+}
+
+const MenuFilters = ({
+  search,
+  type,
+  category,
+  onlyNew,
+  sort,
+  resultText,
+  typeOptions,
+  categoryOptions,
+  sortOptions,
+  onSearchChange,
+  onTypeChange,
+  onCategoryChange,
+  onOnlyNewChange,
+  onSortChange,
+  labels,
+}: MenuFiltersProps) => {
+  return (
+    <div className="mt-8 rounded-xl border border-white/70 bg-white/85 p-4 shadow-xl backdrop-blur sm:p-6 relative z-50">
+      <div className="mb-5 flex items-center gap-2 text-gray-900">
+        <SlidersHorizontal className="h-5 w-5 text-primary-600" />
+        <h2 className="text-lg font-bold sm:text-xl">{labels.title}</h2>
+      </div>
+
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-5">
+        <SearchInput
+          className="xl:col-span-2"
+          label={labels.search}
+          placeholder={labels.searchPlaceholder}
+          value={search}
+          onChange={onSearchChange}
+        />
+
+        <CustomSelect
+          label={labels.type}
+          value={type}
+          onChange={(value) => onTypeChange(value as MenuType)}
+          options={typeOptions}
+        />
+
+        <CustomSelect
+          label={labels.category}
+          value={category}
+          onChange={onCategoryChange}
+          options={categoryOptions}
+        />
+
+        <CustomSelect
+          label={labels.sort}
+          value={sort}
+          onChange={(value) => onSortChange(value as SortType)}
+          options={sortOptions}
+        />
+      </div>
+
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
+        <CustomCheckbox
+          label={labels.onlyNew}
+          checked={onlyNew}
+          onChange={onOnlyNewChange}
+        />
+
+        <p className="text-sm font-medium text-gray-500">{resultText}</p>
+      </div>
+    </div>
+  );
+};
+
+export default MenuFilters;
