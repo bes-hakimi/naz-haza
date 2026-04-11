@@ -15,7 +15,7 @@ const CategoryCard = ({ category, onClick }: Props) => {
   return (
     <div
       onClick={onClick}
-      className="relative cursor-pointer rounded-2xl overflow-hidden group shadow-md hover:shadow-xl transition"
+      className="relative cursor-pointer rounded-xl overflow-hidden group shadow-md hover:shadow-xl transition"
     >
       {/* Image */}
       <Image

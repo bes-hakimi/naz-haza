@@ -13,7 +13,6 @@
     "subtitle": "Taste the best traditional Afghan food in Kabul",
     "button": "View Menu"
   },
-  
   "category": {
     "categories": "Categories"
   },
@@ -24,5 +23,32 @@
   "whyChooseUs": {
     "whyChooseUs": "Why Choose Us",
     "whyChooseUsDesc": "We provide the best dining experience with quality, speed, and tradition."
+  },
+  "gallery": {
+    "gallery": "Our Gallery",
+    "galleryDesc": "Take a look at our delicious food and cozy restaurant atmosphere."
+  },
+  "testimonials": {
+    "testimonials": "What Our Customers Say",
+    "testimonialsDesc": "Real feedback from our happy customers who love our food and service."
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to help you. Reach out anytime.",
+    "name": "Full Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "ContactInfo": {
+    "call": "Call us anytime",
+    "location": "Main branch",
+    "hours": "Open daily"
+  },
+  "Footer": {
+    "description": "Experience authentic Afghan cuisine made with love and tradition.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "rights": "All rights reserved."
   }
 }

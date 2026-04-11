@@ -1,0 +1,59 @@
+"use client";
+
+import { Testimonial } from "@/src/types/testimonials";
+import { useLocale } from "next-intl";
+import { Star } from "lucide-react";
+import Image from "next/image";
+
+interface Props {
+    item: Testimonial;
+}
+
+const TestimonialCard = ({ item }: Props) => {
+    const locale = useLocale() as "en" | "fa";
+
+    return (
+        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition relative">
+            {/* Rating */}
+            <div className="flex gap-1 text-yellow-500 mb-3">
+                {Array.from({ length: item.rating }).map((_, i) => (
+                    <Star key={i} size={16} fill="currentColor" />
+                ))}
+            </div>
+
+            {/* Message */}
+            <p className="text-gray-600 text-sm leading-6">
+                “{item.message[locale]}”
+            </p>
+
+            {/* User */}
+            <div className="flex items-center gap-3 mt-5">
+                {item.image && (
+                    <div className="w-12 h-12 rounded-full overflow-hidden shrink-0">
+                        <Image
+                            src={item.image}
+                            alt={item.name}
+                            width={48}
+                            height={48}
+                            className="w-full h-full object-cover"
+                        />
+                    </div>
+                )}
+
+                <div>
+                    <h4 className="font-semibold text-gray-800">
+                        {item.name}
+                    </h4>
+
+                    {item.role && (
+                        <p className="text-xs text-gray-500">
+                            {item.role[locale]}
+                        </p>
+                    )}
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default TestimonialCard;
