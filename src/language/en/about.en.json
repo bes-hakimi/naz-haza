@@ -1,0 +1,21 @@
+{
+  "about": {
+    "hero": {
+      "badge": "About Gull Yakh",
+      "title": "A Warm Afghan Dining Experience With Authentic Flavor",
+      "description": "Gull Yakh is a place where tradition, quality, and hospitality come together to create memorable moments around food."
+    },
+    "story": {
+      "title": "Our Story",
+      "paragraphOne": "Gull Yakh was created with a simple vision: to share the rich taste of Afghan cuisine in a warm and welcoming environment. Every recipe reflects culture, family, and the joy of gathering around the table.",
+      "paragraphTwo": "From traditional meals to refreshing drinks, we focus on freshness, presentation, and genuine service so every guest feels at home."
+    },
+    "valuesTitle": "What Makes Us Special",
+    "galleryTitle": "Inside Gull Yakh",
+    "cta": {
+      "title": "Ready To Explore Our Menu?",
+      "description": "Discover our signature dishes, traditional Afghan recipes, and refreshing drinks prepared with care.",
+      "button": "View Menu"
+    }
+  }
+}

@@ -2,6 +2,8 @@ import Navbar from "@/src/components/navbar/Navbar";
 import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { ReactNode } from "react";
+import ThemeProvider from "@/src/context/ThemeProvider";
+import Footer from "@/src/components/footer/Footer";
 
 export default async function LocaleLayout({
   children,
@@ -15,7 +17,22 @@ export default async function LocaleLayout({
   let messages;
 
   try {
-    messages = (await import(`../../language/${locale}.json`)).default;
+    const home = (await import(`../../language/${locale}/home.${locale}.json`))
+      .default;
+    const about = (await import(`../../language/${locale}/about.${locale}.json`))
+      .default;
+    const menu = (await import(`../../language/${locale}/menu.${locale}.json`))
+      .default;
+    const contact = (await import(`../../language/${locale}/contact.${locale}.json`))
+      .default;
+
+
+    messages = {
+      ...home,
+      ...about,
+      ...menu,
+      ...contact,
+    };
   } catch {
     notFound();
   }
@@ -23,12 +40,13 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={locale === "fa" ? "rtl" : "ltr"}>
       <body>
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          <Navbar />
-          <div className="w-[80%] mx-auto py-10 space-y-10">
-          {children}
-          </div>
-        </NextIntlClientProvider>
+        <ThemeProvider>
+          <NextIntlClientProvider locale={locale} messages={messages}>
+            <Navbar />
+            <div className="w-[80%] mx-auto py-10 space-y-10">{children}</div>
+            <Footer />
+          </NextIntlClientProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

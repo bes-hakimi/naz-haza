@@ -1,0 +1,35 @@
+
+{
+  "contact": {
+    "hero": {
+      "badge": "Contact Gull Yakh",
+      "title": "We Would Love To Hear From You",
+      "description": "Whether you want to reserve a table, ask a question, or simply say hello, our team is always ready to welcome you."
+    },
+    "info": {
+      "title": "Get In Touch",
+      "description": "Reach out to us through phone, email, or visit our restaurant for a warm and memorable dining experience."
+    },
+    "form": {
+      "title": "Send Us A Message",
+      "description": "Fill out the form below and we will get back to you as soon as possible.",
+      "fields": {
+        "name": "Full Name",
+        "email": "Email Address",
+        "subject": "Subject",
+        "message": "Message",
+        "button": "Send Message"
+      },
+      "placeholders": {
+        "name": "Enter your full name",
+        "email": "Enter your email address",
+        "subject": "Write the subject",
+        "message": "Write your message here"
+      }
+    },
+    "map": {
+      "title": "Find Us",
+      "description": "Visit Gull Yakh and enjoy a welcoming atmosphere with authentic Afghan flavors."
+    }
+  }
+}

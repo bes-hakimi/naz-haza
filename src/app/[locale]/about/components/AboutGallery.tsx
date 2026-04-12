@@ -1,0 +1,45 @@
+// src/app/[locale]/about/components/AboutGallery.tsx
+import Image from "next/image";
+import { AboutGalleryItem } from "@/src/types/about";
+import type { Locale } from "@/src/types/locale";
+
+interface AboutGalleryProps {
+  title: string;
+  items: AboutGalleryItem[];
+  locale: Locale;
+}
+
+const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
+  return (
+    <section className="rounded-xl bg-white p-6 ring-1 ring-black/5 md:p-8">
+      <h2 className="text-3xl font-bold tracking-tight text-gray-900">
+        {title}
+      </h2>
+
+      <div className="mt-8 grid gap-6 md:grid-cols-3">
+        {items.map((item) => (
+          <div
+            key={item.id}
+            className="overflow-hidden rounded-xl bg-gray-50 shadow-md"
+          >
+            <div className="relative h-72 w-full">
+              <Image
+                src={item.image}
+                alt={item.title[locale]}
+                fill
+                className="object-cover transition duration-500 hover:scale-105"
+              />
+            </div>
+            <div className="p-4">
+              <h3 className="text-lg font-semibold text-gray-800">
+                {item.title[locale]}
+              </h3>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default AboutGallery;

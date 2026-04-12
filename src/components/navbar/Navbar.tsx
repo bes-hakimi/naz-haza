@@ -5,6 +5,7 @@ import Link from "next/link";
 import LangSwitcher from "../LangSwitcher";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
   const t = useTranslations("Navbar");
@@ -24,13 +25,10 @@ const Navbar = () => {
       const currentScrollY = window.scrollY;
 
       if (currentScrollY < 10) {
-        // همیشه بالا صفحه navbar نمایش داده شود
         setShow(true);
       } else if (currentScrollY < lastScrollY) {
-        // scroll up → show
         setShow(true);
       } else {
-        // scroll down → hide
         setShow(false);
       }
 
@@ -57,6 +55,7 @@ const Navbar = () => {
           height={48}
         />
         <LangSwitcher />
+        <ThemeToggle />
       </div>
 
       {/* Menu */}

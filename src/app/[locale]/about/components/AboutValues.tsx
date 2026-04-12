@@ -1,0 +1,37 @@
+// src/app/[locale]/about/components/AboutValues.tsx
+import { AboutValue } from "@/src/types/about";
+import type { Locale } from "@/src/types/locale";
+
+interface AboutValuesProps {
+  title: string;
+  items: AboutValue[];
+  locale: Locale;
+}
+
+const AboutValues = ({ title, items, locale }: AboutValuesProps) => {
+  return (
+    <section className="rounded-xl bg-white p-6 ring-1 ring-black/5 md:p-8">
+      <h2 className="text-3xl font-bold tracking-tight text-gray-900">
+        {title}
+      </h2>
+
+      <div className="mt-8 grid gap-5 md:grid-cols-3">
+        {items.map((item) => (
+          <div
+            key={item.id}
+            className="rounded-lg border border-amber-100 bg-amber-50/60 p-5"
+          >
+            <h3 className="text-xl font-bold text-gray-900">
+              {item.title[locale]}
+            </h3>
+            <p className="mt-3 text-sm leading-7 text-gray-600">
+              {item.description[locale]}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default AboutValues;

@@ -1,17 +1,43 @@
 import { getRequestConfig } from "next-intl/server";
 import { notFound } from "next/navigation";
 
-const locales = ["en", "fa"];
+const locales = ["en", "fa"] as const;
 
 export default getRequestConfig(async ({ locale }) => {
   const currentLocale = locale ?? "en";
 
-  if (!locales.includes(currentLocale)) {
+  if (!locales.includes(currentLocale as "en" | "fa")) {
     notFound();
   }
 
-  return {
-    locale: currentLocale,
-    messages: (await import(`../language/${currentLocale}.json`)).default
-  };
+  try {
+    const home = (
+      await import(`../language/${currentLocale}/home.${currentLocale}.json`)
+    ).default;
+
+    const about = (
+      await import(`../language/${currentLocale}/about.${currentLocale}.json`)
+    ).default;
+
+    const menu = (
+      await import(`../language/${currentLocale}/menu.${currentLocale}.json`)
+    ).default;
+
+    const contact = (
+      await import(`../language/${currentLocale}/contact.${currentLocale}.json`)
+    ).default;
+
+
+    return {
+      locale: currentLocale,
+      messages: {
+        ...home,
+        ...about,
+        ...menu,
+        ...contact,
+      },
+    };
+  } catch {
+    notFound();
+  }
 });

@@ -8,7 +8,7 @@ const Gallery = () => {
   const t = useTranslations("gallery");
 
   return (
-    <section className="py-16 px-6 bg-white">
+    <section className="">
       {/* Header */}
       <div className="text-center mb-10">
         <h2 className="text-3xl font-bold">

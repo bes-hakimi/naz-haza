@@ -14,7 +14,7 @@ export default function Home() {
       <div className="mt-20">
         <Hero />
       </div>
-      <section className="">
+      <section className="space-y-10">
         <CategorySection />
         <NewFoods />
         <Newdrinks />
@@ -23,7 +23,6 @@ export default function Home() {
         <Testimonials />
         <Contact />
       </section>
-      <Footer />
     </main>
   );
 }
