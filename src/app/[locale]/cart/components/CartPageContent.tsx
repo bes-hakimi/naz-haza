@@ -1,0 +1,93 @@
+// src/app/[locale]/cart/components/CartPageContent.tsx
+"use client";
+
+import { useState } from "react";
+import { useTranslations } from "next-intl";
+import { useCart } from "@/src/context/CartContext";
+import CartEmpty from "./CartEmpty";
+import CartItemCard from "./CartItemCard";
+import CartSummary from "./CartSummary";
+
+const CartPageContent = () => {
+  const t = useTranslations("cart");
+  const {
+    items,
+    itemCount,
+    totalPrice,
+    increaseQty,
+    decreaseQty,
+    removeFromCart,
+    clearCart,
+  } = useCart();
+
+  const [isPurchasing, setIsPurchasing] = useState(false);
+  const [purchaseMessage, setPurchaseMessage] = useState("");
+
+  const handlePurchase = async () => {
+    if (!items.length) return;
+
+    setIsPurchasing(true);
+    setPurchaseMessage("");
+
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+
+    setPurchaseMessage(t("success"));
+    clearCart();
+    setIsPurchasing(false);
+  };
+
+  return (
+    <main className="min-h-screen">
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+        <div className="mt-20">
+          <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
+            {t("title")}
+          </h1>
+          <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
+            {t("description")}
+          </p>
+        </div>
+
+        {purchaseMessage ? (
+          <div className="mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+            {purchaseMessage}
+          </div>
+        ) : null}
+
+        <section className="mt-8">
+          {items.length ? (
+            <div className="grid gap-8 xl:grid-cols-[1.2fr_0.8fr]">
+              <div className="space-y-5">
+                {items.map((item) => (
+                  <CartItemCard
+                    key={item.id}
+                    item={item}
+                    onIncrease={() => increaseQty(item.id)}
+                    onDecrease={() => decreaseQty(item.id)}
+                    onRemove={() => removeFromCart(item.id)}
+                  />
+                ))}
+              </div>
+
+              <CartSummary
+                itemCount={itemCount}
+                totalPrice={totalPrice}
+                onPurchase={handlePurchase}
+                onClearCart={clearCart}
+                loading={isPurchasing}
+              />
+            </div>
+          ) : (
+            <CartEmpty
+              title={t("empty.title")}
+              description={t("empty.description")}
+              buttonLabel={t("empty.button")}
+            />
+          )}
+        </section>
+      </div>
+    </main>
+  );
+};
+
+export default CartPageContent;

@@ -4,6 +4,11 @@ import { notFound } from "next/navigation";
 import { ReactNode } from "react";
 import ThemeProvider from "@/src/context/ThemeProvider";
 import Footer from "@/src/components/footer/Footer";
+import { CartProvider } from "@/src/context/CartContext";
+import FloatingCartButton from "@/src/components/floating/FloatingCartButton";
+import FloatingWishlistButton from "@/src/components/floating/FloatingWishlistButton";
+import { WishlistProvider } from "@/src/context/WishlistContext";
+
 
 export default async function LocaleLayout({
   children,
@@ -25,6 +30,10 @@ export default async function LocaleLayout({
       .default;
     const contact = (await import(`../../language/${locale}/contact.${locale}.json`))
       .default;
+    const cart = (await import(`../../language/${locale}/cart.${locale}.json`))
+      .default;
+    const wishlist = (await import(`../../language/${locale}/wishlist.${locale}.json`))
+      .default;
 
 
     messages = {
@@ -32,6 +41,8 @@ export default async function LocaleLayout({
       ...about,
       ...menu,
       ...contact,
+      ...cart,
+      ...wishlist,
     };
   } catch {
     notFound();
@@ -40,13 +51,19 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={locale === "fa" ? "rtl" : "ltr"}>
       <body>
+        <WishlistProvider>
+        <CartProvider>
         <ThemeProvider>
           <NextIntlClientProvider locale={locale} messages={messages}>
             <Navbar />
+            <FloatingCartButton/>
+            <FloatingWishlistButton />
             <div className="w-[80%] mx-auto py-10 space-y-10">{children}</div>
             <Footer />
           </NextIntlClientProvider>
         </ThemeProvider>
+        </CartProvider>
+        </WishlistProvider>
       </body>
     </html>
   );

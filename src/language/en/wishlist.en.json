@@ -1,0 +1,20 @@
+{
+  "wishlist": {
+    "title": "Your Wishlist",
+    "description": "Save your favorite meals and drinks, add them to cart anytime, or buy instantly.",
+    "new": "New",
+    "saved": "Saved",
+    "remove": "Remove item",
+    "addToCart": "Add To Cart",
+    "buyNow": "Buy Now",
+    "messages": {
+      "addedToCart": "Item added to cart successfully.",
+      "buyNow": "Item moved for test purchase. Continue from cart."
+    },
+    "empty": {
+      "title": "Your wishlist is empty",
+      "description": "You have not saved any favorite items yet. Explore the menu and add what you love.",
+      "button": "Explore Menu"
+    }
+  }
+}

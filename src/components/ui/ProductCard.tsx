@@ -8,6 +8,10 @@ import Image from "next/image";
 import { formatPrice } from "@/src/utils/formatPrice";
 import { useTranslations } from "next-intl";
 import type { Locale } from "@/src/types/locale";
+import { useCart } from "@/src/context/CartContext";
+import { useWishlist } from "@/src/context/WishlistContext";
+
+
 
 interface Props {
   item: Items;
@@ -17,6 +21,11 @@ const ProductCard = ({ item }: Props) => {
   const router = useRouter();
   const locale = useLocale() as Locale;
   const t = useTranslations("common");
+  const { addToCart } = useCart();
+  const { toggleWishlist, isInWishlist } = useWishlist();
+  const liked = isInWishlist(item.id);
+
+
 
   return (
     <div
@@ -59,22 +68,24 @@ const ProductCard = ({ item }: Props) => {
             <button
               onClick={(e) => {
                 e.stopPropagation();
-                console.log("Add to cart");
+                addToCart(item);
               }}
               className="text-gray-600 hover:text-primary-600"
             >
               <ShoppingCart size={18} />
             </button>
 
+
             <button
               onClick={(e) => {
                 e.stopPropagation();
-                console.log("Favorite");
+                toggleWishlist(item);
               }}
-              className="text-gray-600 hover:text-red-500"
+              className={liked ? "text-red-500" : "text-gray-600 hover:text-red-500"}
             >
-              <Heart size={18} />
+              <Heart size={18} fill={liked ? "currentColor" : "none"} />
             </button>
+
           </div>
         </div>
       </div>

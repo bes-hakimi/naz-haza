@@ -1,0 +1,79 @@
+// src/app/[locale]/cart/components/CartItemCard.tsx
+"use client";
+
+import Image from "next/image";
+import { Trash2 } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
+import { CartItem } from "@/src/types/cart";
+import type { Locale } from "@/src/types/locale";
+import { formatPrice } from "@/src/utils/formatPrice";
+import QuantityControl from "@/src/components/ui/QuantityControl";
+
+interface CartItemCardProps {
+  item: CartItem;
+  onIncrease: () => void;
+  onDecrease: () => void;
+  onRemove: () => void;
+}
+
+const CartItemCard = ({
+  item,
+  onIncrease,
+  onDecrease,
+  onRemove,
+}: CartItemCardProps) => {
+  const locale = useLocale() as Locale;
+  const t = useTranslations("cart");
+
+  return (
+    <div className="flex flex-col gap-4 rounded-lg bg-white p-4 shadow-lg ring-1 ring-black/5 sm:flex-row">
+      <div className="relative h-36 w-full overflow-hidden rounded-xl sm:w-40">
+        <Image
+          src={item.image}
+          alt={item.name[locale]}
+          fill
+          className="object-cover"
+        />
+      </div>
+
+      <div className="flex flex-1 flex-col justify-between gap-4">
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <h3 className="text-xl font-bold text-gray-900">
+              {item.name[locale]}
+            </h3>
+            <p className="mt-1 line-clamp-2 text-sm text-gray-500">
+              {item.description[locale]}
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={onRemove}
+            className="text-gray-400 transition hover:text-red-500"
+            aria-label={t("remove")}
+          >
+            <Trash2 size={18} />
+          </button>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <QuantityControl
+            quantity={item.quantity}
+            onIncrease={onIncrease}
+            onDecrease={onDecrease}
+          />
+
+          <div className="text-right">
+            <p className="text-sm text-gray-500">{t("subtotal")}</p>
+            <p className="text-lg font-bold text-primary-600">
+              {formatPrice(item.price * item.quantity, locale)}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default CartItemCard;
