@@ -34,6 +34,9 @@ export default getRequestConfig(async ({ locale }) => {
     const wishlist = (
       await import(`../language/${currentLocale}/wishlist.${currentLocale}.json`)
     ).default;
+    const auth = (
+      await import(`../language/${currentLocale}/auth.${currentLocale}.json`)
+    ).default;
 
 
     return {
@@ -45,6 +48,7 @@ export default getRequestConfig(async ({ locale }) => {
         ...contact,
         ...cart,
         ...wishlist,
+        ...auth,
       },
     };
   } catch {

@@ -34,6 +34,8 @@ export default async function LocaleLayout({
       .default;
     const wishlist = (await import(`../../language/${locale}/wishlist.${locale}.json`))
       .default;
+    const auth = (await import(`../../language/${locale}/auth.${locale}.json`))
+      .default;
 
 
     messages = {
@@ -43,6 +45,7 @@ export default async function LocaleLayout({
       ...contact,
       ...cart,
       ...wishlist,
+      ...auth,
     };
   } catch {
     notFound();
