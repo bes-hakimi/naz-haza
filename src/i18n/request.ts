@@ -37,6 +37,9 @@ export default getRequestConfig(async ({ locale }) => {
     const auth = (
       await import(`../language/${currentLocale}/auth.${currentLocale}.json`)
     ).default;
+    const authAction = (
+      await import(`../language/${currentLocale}/authAction.${currentLocale}.json`)
+    ).default;
 
 
     return {
@@ -49,6 +52,7 @@ export default getRequestConfig(async ({ locale }) => {
         ...cart,
         ...wishlist,
         ...auth,
+        ...authAction,
       },
     };
   } catch {

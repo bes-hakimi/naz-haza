@@ -8,6 +8,7 @@ import { CartProvider } from "@/src/context/CartContext";
 import FloatingCartButton from "@/src/components/floating/FloatingCartButton";
 import FloatingWishlistButton from "@/src/components/floating/FloatingWishlistButton";
 import { WishlistProvider } from "@/src/context/WishlistContext";
+import { AuthProvider } from "@/src/context/AuthContext";
 
 
 export default async function LocaleLayout({
@@ -36,6 +37,8 @@ export default async function LocaleLayout({
       .default;
     const auth = (await import(`../../language/${locale}/auth.${locale}.json`))
       .default;
+    const authAction = (await import (`../../language/${locale}/authAction.${locale}.json`))
+      .default;
 
 
     messages = {
@@ -46,6 +49,7 @@ export default async function LocaleLayout({
       ...cart,
       ...wishlist,
       ...auth,
+      ...authAction,
     };
   } catch {
     notFound();
@@ -54,19 +58,22 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={locale === "fa" ? "rtl" : "ltr"}>
       <body>
-        <WishlistProvider>
-        <CartProvider>
-        <ThemeProvider>
-          <NextIntlClientProvider locale={locale} messages={messages}>
-            <Navbar />
-            <FloatingCartButton/>
-            <FloatingWishlistButton />
-            <div className="w-[80%] mx-auto py-10 space-y-10">{children}</div>
-            <Footer />
-          </NextIntlClientProvider>
-        </ThemeProvider>
-        </CartProvider>
-        </WishlistProvider>
+        <AuthProvider>
+
+          <WishlistProvider>
+            <CartProvider>
+              <ThemeProvider>
+                <NextIntlClientProvider locale={locale} messages={messages}>
+                  <Navbar />
+                  <FloatingCartButton />
+                  <FloatingWishlistButton />
+                  <div className="w-[80%] mx-auto py-10 space-y-10">{children}</div>
+                  <Footer />
+                </NextIntlClientProvider>
+              </ThemeProvider>
+            </CartProvider>
+          </WishlistProvider>
+        </AuthProvider>
       </body>
     </html>
   );

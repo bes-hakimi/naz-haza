@@ -2,42 +2,36 @@
   "auth": {
     "login": {
       "eyebrow": "Welcome Back",
-      "heroTitle": "Sign In To A Dining Experience With Presence",
-      "heroDescription": "Access your account to manage favorites, continue orders, and enjoy a richer Gull Yakh experience.",
-      "sideBadge": "Cinematic Access",
-      "sideTitle": "Luxury motion, warm color, and a memorable entry flow.",
-      "sideDescription": "This authentication experience is designed to feel editorial, premium, and unmistakably branded.",
+      "heroTitle": "Sign In To Your Account",
+      "heroDescription": "Access your account and continue your experience.",
+
       "form": {
-        "title": "Login",
-        "subtitle": "Enter your details and continue your experience.",
-        "email": "Email Address",
+        "email": "Email",
         "password": "Password",
-        "emailPlaceholder": "Enter your email address",
-        "passwordPlaceholder": "Enter your password",
-        "forgot": "Forgot password?",
+        "emailPlaceholder": "Enter email",
+        "passwordPlaceholder": "Enter password",
         "button": "Sign In",
         "footerText": "Don't have an account?",
-        "footerLink": "Create one"
+        "footerLink": "Sign up"
       }
     },
+
     "signup": {
-      "eyebrow": "Join Gull Yakh",
-      "heroTitle": "Create An Account With A Bold First Impression",
-      "heroDescription": "Sign up to save favorites, move faster through checkout, and unlock a smoother restaurant journey.",
-      "sideBadge": "Distinctive Motion",
-      "sideTitle": "A sign-up page that feels alive, crafted, and premium.",
-      "sideDescription": "Balanced detail, bold composition, and elegant animation tuned to your brand colors.",
+      "eyebrow": "Create Account",
+      "heroTitle": "Join Us",
+      "heroDescription": "Create an account to get started.",
+
       "form": {
-        "title": "Create Account",
-        "subtitle": "Fill in your information and start your journey.",
         "name": "Full Name",
-        "email": "Email Address",
+        "email": "Email",
         "password": "Password",
         "confirmPassword": "Confirm Password",
-        "namePlaceholder": "Enter your full name",
-        "emailPlaceholder": "Enter your email address",
-        "passwordPlaceholder": "Create a password",
-        "confirmPasswordPlaceholder": "Repeat your password",
+
+        "namePlaceholder": "Enter name",
+        "emailPlaceholder": "Enter email",
+        "passwordPlaceholder": "Create password",
+        "confirmPasswordPlaceholder": "Repeat password",
+
         "button": "Create Account",
         "footerText": "Already have an account?",
         "footerLink": "Sign in"

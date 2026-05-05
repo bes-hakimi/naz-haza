@@ -1,0 +1,37 @@
+interface AuthCardProps {
+  eyebrow: string;
+  title: string;
+  description: string;
+  children: React.ReactNode;
+}
+
+const AuthCard = ({
+  eyebrow,
+  title,
+  description,
+  children,
+}: AuthCardProps) => {
+  return (
+    <main className="min-h-screen px-4 py-10">
+      <div className="mx-auto flex min-h-[80vh] max-w-5xl items-center justify-center">
+        <div className="w-full max-w-xl rounded-lg border border-gray-200 bg-white/85 p-6 sm:p-8 lg:p-10">
+          <span className="inline-flex rounded-full border border-primary-200 bg-primary-50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary-700">
+            {eyebrow}
+          </span>
+
+          <h1 className="mt-5 text-3xl font-black tracking-tight text-gray-900 sm:text-4xl">
+            {title}
+          </h1>
+
+          <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">
+            {description}
+          </p>
+
+          <div className="mt-8">{children}</div>
+        </div>
+      </div>
+    </main>
+  );
+};
+
+export default AuthCard;

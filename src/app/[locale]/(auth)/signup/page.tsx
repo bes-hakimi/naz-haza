@@ -1,24 +1,18 @@
-// src/app/[locale]/(auth)/signup/page.tsx
 import { getTranslations } from "next-intl/server";
-import AuthShell from "../components/AuthShell";
+import AuthCard from "../components/AuthCard";
 import SignupForm from "../components/SignupForm";
 
 const SignupPage = async () => {
   const t = await getTranslations("auth.signup");
 
   return (
-    <AuthShell
+    <AuthCard
       eyebrow={t("eyebrow")}
       title={t("heroTitle")}
       description={t("heroDescription")}
-      sideBadge={t("sideBadge")}
-      sideTitle={t("sideTitle")}
-      sideDescription={t("sideDescription")}
     >
       <SignupForm
         t={{
-          title: t("form.title"),
-          subtitle: t("form.subtitle"),
           name: t("form.name"),
           email: t("form.email"),
           password: t("form.password"),
@@ -32,7 +26,7 @@ const SignupPage = async () => {
           footerLink: t("form.footerLink"),
         }}
       />
-    </AuthShell>
+    </AuthCard>
   );
 };
 

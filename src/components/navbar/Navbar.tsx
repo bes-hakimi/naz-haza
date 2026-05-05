@@ -6,6 +6,7 @@ import LangSwitcher from "../LangSwitcher";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
+import AuthActionButton from "./AuthActionButton";
 
 const Navbar = () => {
   const t = useTranslations("Navbar");
@@ -56,6 +57,7 @@ const Navbar = () => {
         />
         <LangSwitcher />
         <ThemeToggle />
+        <AuthActionButton />
       </div>
 
       {/* Menu */}
