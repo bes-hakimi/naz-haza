@@ -37,8 +37,11 @@ export default async function LocaleLayout({
       .default;
     const auth = (await import(`../../language/${locale}/auth.${locale}.json`))
       .default;
-    const authAction = (await import (`../../language/${locale}/authAction.${locale}.json`))
+    const authAction = (await import(`../../language/${locale}/authAction.${locale}.json`))
       .default;
+    const profile = (await import(`../../language/${locale}/profile.${locale}.json`))
+    .default;
+
 
 
     messages = {
@@ -50,6 +53,7 @@ export default async function LocaleLayout({
       ...wishlist,
       ...auth,
       ...authAction,
+      ...profile,
     };
   } catch {
     notFound();

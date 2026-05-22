@@ -53,7 +53,7 @@ const MenuFilters = ({
   labels,
 }: MenuFiltersProps) => {
   return (
-    <div className="mt-8 rounded-xl border border-white/70 bg-white/85 p-4 shadow-xl backdrop-blur sm:p-6 relative z-50">
+    <div className="mt-8 rounded-xl border border-gray-200 bg-white/85 p-4 sm:p-6 relative z-50">
       <div className="mb-5 flex items-center gap-2 text-gray-900">
         <SlidersHorizontal className="h-5 w-5 text-primary-600" />
         <h2 className="text-lg font-bold sm:text-xl">{labels.title}</h2>

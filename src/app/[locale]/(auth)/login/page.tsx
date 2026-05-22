@@ -5,11 +5,14 @@ import LoginForm from "../components/LoginForm";
 export default async function LoginPage({
   params,
 }: {
-  params: { locale: "en" | "fa" };
+  params: Promise<{ locale: "en" | "fa" }>;
 }) {
-  const { locale } = params;
+  const { locale } = await params;
 
-  const t = await getTranslations("auth.login");
+  const t = await getTranslations({
+    locale,
+    namespace: "auth.login",
+  });
 
   return (
     <AuthCard

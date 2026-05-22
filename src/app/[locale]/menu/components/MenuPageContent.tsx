@@ -121,8 +121,8 @@ const MenuPageContent = () => {
     }, [search, type, category, onlyNew, sort, locale]);
 
     return (
-       <main className="min-h-screen bg-[linear-gradient(to_bottom,#fff8f1_0%,#ffffff_35%,#fef2f2_100%)]">
-            <section className="mx-auto w-full ">
+       <main className="">
+            <section className="w-full ">
                 <MenuHero
                     badge={t("badge")}
                     title={t("title")}

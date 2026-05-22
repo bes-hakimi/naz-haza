@@ -16,8 +16,8 @@ const AboutPageContent = () => {
   const locale = useLocale() as Locale;
 
   return (
-    <main className="min-h-screen">
-      <div className="mx-auto w-full space-y-8 px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+    <main className="">
+      <div className="w-full space-y-8">
         <AboutHero
           badge={t("hero.badge")}
           title={t("hero.title")}

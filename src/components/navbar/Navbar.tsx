@@ -1,23 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
-import LangSwitcher from "../LangSwitcher";
-import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
+
+import LangSwitcher from "../LangSwitcher";
 import ThemeToggle from "./ThemeToggle";
 import AuthActionButton from "./AuthActionButton";
+import NavbarMenu from "./NavbarMenu";
 
 const Navbar = () => {
-  const t = useTranslations("Navbar");
-
-  const menuItems = [
-    { key: "home", href: "/" },
-    { key: "menu", href: "/menu" },
-    { key: "about", href: "/about" },
-    { key: "contact", href: "/contact" },
-  ];
-
   const [show, setShow] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
 
@@ -27,10 +18,8 @@ const Navbar = () => {
 
       if (currentScrollY < 10) {
         setShow(true);
-      } else if (currentScrollY < lastScrollY) {
-        setShow(true);
       } else {
-        setShow(false);
+        setShow(currentScrollY < lastScrollY);
       }
 
       setLastScrollY(currentScrollY);
@@ -38,41 +27,41 @@ const Navbar = () => {
 
     window.addEventListener("scroll", handleScroll);
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () =>
+      window.removeEventListener("scroll", handleScroll);
   }, [lastScrollY]);
 
   return (
     <nav
-      className={`fixed top-0 left-0 w-full bg-white shadow-md py-4 px-8 flex justify-between items-center z-50 transition-transform duration-300 ${
-        show ? "translate-y-0" : "-translate-y-full"
-      }`}
+      className={`
+        fixed top-0 left-0 w-full z-50
+        border-b border-gray-100
+        bg-white/90 backdrop-blur-md
+        transition-transform duration-300
+        ${show ? "translate-y-0" : "-translate-y-full"}
+      `}
     >
-      {/* Logo + Language */}
-      <div className="flex items-center gap-4">
-        <Image
-          src="/images/logo/logo.png"
-          alt="Gull Yakh logo"
-          width={60}
-          height={48}
-        />
-        <LangSwitcher />
-        <ThemeToggle />
+      <div className="w-[90%] mx-auto h-20 flex items-center justify-between">
+        {/* Left */}
+        <div className="flex items-center gap-4">
+          <Image
+            src="/images/logo/logo.png"
+            alt="Gull Yakh logo"
+            width={60}
+            height={48}
+            priority
+          />
+
+          <LangSwitcher />
+          <ThemeToggle />
+        </div>
+
+        {/* Center */}
+        <NavbarMenu />
+
+        {/* Right */}
         <AuthActionButton />
       </div>
-
-      {/* Menu */}
-      <ul className="flex gap-6 text-gray-700">
-        {menuItems.map((item) => (
-          <li key={item.key}>
-            <Link
-              href={item.href}
-              className="hover:text-primary-500 transition"
-            >
-              {t(item.key)}
-            </Link>
-          </li>
-        ))}
-      </ul>
     </nav>
   );
 };

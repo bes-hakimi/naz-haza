@@ -13,7 +13,7 @@ const AboutStats = ({ items, locale }: AboutStatsProps) => {
       {items.map((item) => (
         <div
           key={item.id}
-          className="rounded-xl bg-white p-6 text-center shadow-lg ring-1 ring-black/5"
+          className="rounded-xl bg-white p-6 text-center border border-gray-200"
         >
           <div className="text-3xl font-extrabold text-primary-600">
             {item.value}

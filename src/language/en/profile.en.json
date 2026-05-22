@@ -1,0 +1,27 @@
+
+{
+  "profile": {
+    "badge": "My Account",
+    "title": "Your Gull Yakh Profile",
+    "description": "Manage your account details, review your activity, and quickly access your favorites and cart.",
+    "sections": {
+      "personalInfo": "Personal Information",
+      "accountOverview": "Account Overview",
+      "actions": "Quick Actions"
+    },
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "location": "Location",
+      "joined": "Member Since",
+      "orders": "Orders",
+      "favorites": "Favorites"
+    },
+    "actions": {
+      "viewCart": "View Cart",
+      "viewWishlist": "View Wishlist",
+      "logout": "Logout"
+    }
+  }
+}
