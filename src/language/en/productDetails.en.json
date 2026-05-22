@@ -1,0 +1,11 @@
+
+{
+  "productDetails": {
+    "new": "New",
+    "category": "Category",
+    "price": "Price",
+    "addToCart": "Add To Cart",
+    "wishlist": "Save To Wishlist",
+    "buyNow": "Buy Now"
+  }
+}

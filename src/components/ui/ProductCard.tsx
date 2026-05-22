@@ -29,7 +29,7 @@ const ProductCard = ({ item }: Props) => {
 
   return (
     <div
-      onClick={() => router.push(`/items/${item.id}`)}
+      onClick={() => router.push(`/${locale}/menu/${item.id}`)}
       className="cursor-pointer bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition relative"
     >
       {/* Image */}

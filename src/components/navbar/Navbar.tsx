@@ -7,6 +7,7 @@ import LangSwitcher from "../LangSwitcher";
 import ThemeToggle from "./ThemeToggle";
 import AuthActionButton from "./AuthActionButton";
 import NavbarMenu from "./NavbarMenu";
+import ProfileButton from "./ProfileButton";
 
 const Navbar = () => {
   const [show, setShow] = useState(true);
@@ -60,7 +61,10 @@ const Navbar = () => {
         <NavbarMenu />
 
         {/* Right */}
-        <AuthActionButton />
+        <div className="flex items-center gap-4">
+          <AuthActionButton />
+          <ProfileButton />
+        </div>
       </div>
     </nav>
   );
