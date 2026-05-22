@@ -18,7 +18,7 @@ const GalleryItemCard = ({ item }: Props) => {
         alt={item.title?.[locale] || "gallery image"}
         width={500}
         height={400}
-        className="w-full h-60 object-cover group-hover:scale-110 transition duration-500"
+        className="w-full h-32 md:h-60 object-cover group-hover:scale-110 transition duration-500"
       />
 
       {/* Overlay */}

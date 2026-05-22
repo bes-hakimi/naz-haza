@@ -39,7 +39,7 @@ const ProductCard = ({ item }: Props) => {
           alt={item.name[locale]}
           width={400}
           height={300}
-          className="w-full h-48 object-cover"
+          className="w-full h-28 md:h-48 object-cover"
         />
 
         {item.isNew && (
@@ -50,17 +50,17 @@ const ProductCard = ({ item }: Props) => {
       </div>
 
       {/* Content */}
-      <div className="p-4">
-        <h3 className="text-lg font-semibold text-gray-800">
+      <div className="p-2 md:p-4">
+        <h3 className="text-base md:text-lg font-semibold text-gray-800">
           {item.name[locale]}
         </h3>
 
-        <p className="text-sm text-gray-500 mt-1 line-clamp-2">
+        <p className="text-xsmd:text-sm text-gray-500 mt-1 line-clamp-2">
           {item.description[locale]}
         </p>
 
         <div className="flex items-center justify-between mt-4">
-          <span className="text-primary-600 font-bold">
+          <span className="text-sm md:text-base text-primary-600 font-bold">
             {formatPrice(item.price, locale)}
           </span>
 

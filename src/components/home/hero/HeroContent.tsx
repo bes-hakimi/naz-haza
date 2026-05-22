@@ -21,20 +21,20 @@ const HeroContent = () => {
       >
 
         {/* Title */}
-        <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+        <h1 className="text-xl md:text-2xl xl:text-5xl font-extrabold text-white leading-tight">
           {t("title")}
         </h1>
 
         {/* Subtitle */}
-        <p className="mt-5 text-white/70 text-base md:text-lg">
+        <p className="mt-2 md:mt-5 text-white/70 text-lg md:text-xl">
           {t("subtitle")}
         </p>
 
         {/* CTA Buttons */}
-        <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+        <div className="mt-4 md:mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button
             variant="primary"
-            className="px-6 py-3 text-lg shadow-lg hover:scale-105 transition"
+            className="w-fit"
           >
             {t("button")}
           </Button>

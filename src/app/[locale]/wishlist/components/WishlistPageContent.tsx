@@ -27,25 +27,25 @@ const WishlistPageContent = () => {
 
   return (
     <main className="min-h-screen">
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+      <div className="mx-auto max-w-7xl py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mt-20">
-          <h1 className="text-4xl font-extrabold tracking-tight text-gray-900">
+          <h1 className="text-xl xl:text-4xl font-extrabold tracking-tight text-gray-900">
             {t("title")}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-600  sm:text-base">
+          <p className="mt-2 md:mt-3 max-w-2xl text-sm leading-7 text-gray-600  sm:text-base">
             {t("description")}
           </p>
         </div>
 
         {message ? (
-          <div className="mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
             {message}
           </div>
         ) : null}
 
-        <section className="mt-8">
+        <section className="mt-4 md:mt-8">
           {items.length ? (
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-2 xl:grid-cols-3 gap-4 md:gap-6">
               {items.map((item) => (
                 <WishlistItemCard
                   key={item.id}

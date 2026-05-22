@@ -1,6 +1,8 @@
+
 {
-  "authAction": {
+  "authProfile": {
     "login": "ورود",
+    "profile": "پروفایل",
     "logout": "خروج"
   }
 }

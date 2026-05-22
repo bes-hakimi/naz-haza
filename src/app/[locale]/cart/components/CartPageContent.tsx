@@ -38,26 +38,26 @@ const CartPageContent = () => {
 
   return (
     <main className="min-h-screen">
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+      <div className="mx-auto max-w-7xl px-2 md:px-4 md:py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mt-20">
-          <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
+          <h1 className="text-xl md:text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
             {t("title")}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
+          <p className="md:mt-3 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
             {t("description")}
           </p>
         </div>
 
         {purchaseMessage ? (
-          <div className="mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
             {purchaseMessage}
           </div>
         ) : null}
 
-        <section className="mt-8">
+        <section className="mt-4 md:mt-8">
           {items.length ? (
-            <div className="grid gap-8 xl:grid-cols-[1.2fr_0.8fr]">
-              <div className="space-y-5">
+            <div className="grid gap-4 xl:gap-8 xl:grid-cols-[1.2fr_0.8fr]">
+              <div className="grid grid-cols-2 gap-3 xl:gap-0 xl:grid-cols-1 xl:space-y-5">
                 {items.map((item) => (
                   <CartItemCard
                     key={item.id}

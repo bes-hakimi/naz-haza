@@ -17,17 +17,17 @@ const QuantityControl = ({
       <button
         type="button"
         onClick={onDecrease}
-        className="px-4 py-2 text-lg text-gray-700 transition hover:bg-gray-50"
+        className="px-2 py-1 md:px-4 md:py-2 text-sm md:text-lg text-gray-700 transition hover:bg-gray-50"
       >
         -
       </button>
-      <span className="min-w-10 text-center text-sm font-semibold text-gray-900">
+      <span className="min-w-6 md:min-w-10 text-center text-xs md:text-sm font-semibold text-gray-900">
         {quantity}
       </span>
       <button
         type="button"
         onClick={onIncrease}
-        className="px-4 py-2 text-lg text-gray-700 transition hover:bg-gray-50"
+        className="px-2 py-1 md:px-4 md:py-2 text-sm md:text-lg text-gray-700 transition hover:bg-gray-50"
       >
         +
       </button>

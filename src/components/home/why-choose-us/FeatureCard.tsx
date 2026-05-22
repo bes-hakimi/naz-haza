@@ -25,8 +25,8 @@ const FeatureCard = ({ feature }: Props) => {
   const Icon = icons[feature.icon as keyof typeof icons];
 
   return (
-    <div className="bg-white p-6 rounded-xl hover:shadow-xl shadow-primary-700 transition text-center">
-      <div className="flex justify-center mb-4 text-primary-600">
+    <div className="bg-white p-3 md:p-6 rounded-xl hover:shadow-xl shadow-primary-700 transition text-center">
+      <div className="flex justify-center mb-2 md:mb-4 text-primary-600">
         <Icon size={32} />
       </div>
 

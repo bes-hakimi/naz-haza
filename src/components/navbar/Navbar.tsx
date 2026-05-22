@@ -5,9 +5,10 @@ import { useEffect, useState } from "react";
 
 import LangSwitcher from "../LangSwitcher";
 import ThemeToggle from "./ThemeToggle";
-import AuthActionButton from "./AuthActionButton";
+import AuthActionButton from "./AuthProfileButton";
 import NavbarMenu from "./NavbarMenu";
-import ProfileButton from "./ProfileButton";
+import ProfileButton from "./AuthProfileButton";
+import AuthProfileButton from "./AuthProfileButton";
 
 const Navbar = () => {
   const [show, setShow] = useState(true);
@@ -62,8 +63,7 @@ const Navbar = () => {
 
         {/* Right */}
         <div className="flex items-center gap-4">
-          <AuthActionButton />
-          <ProfileButton />
+          <AuthProfileButton />
         </div>
       </div>
     </nav>

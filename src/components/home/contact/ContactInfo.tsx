@@ -7,7 +7,7 @@ const ContactInfo = () => {
   const t = useTranslations("ContactInfo");
 
   return (
-    <div className="space-y-6 bg-secondary-500 p-6 rounded-2xl text-white flex flex-col justify-center">
+    <div className="w-full space-y-6 bg-secondary-500 p-3 md:p-6 rounded-xl md:rounded-2xl text-white flex flex-col justify-center">
 
       {/* Phone */}
       <div className="flex items-center gap-3">

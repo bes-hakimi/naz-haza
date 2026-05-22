@@ -25,10 +25,10 @@ const CartSummary = ({
   const t = useTranslations("cart");
 
   return (
-    <aside className="rounded-lg bg-white p-6 shadow-xl ring-1 ring-black/5">
-      <h2 className="text-2xl font-bold text-gray-900">{t("summary.title")}</h2>
+    <aside className="rounded-lg bg-white p-3 md:p-6 md:shadow-xl ring-1 ring-black/7">
+      <h2 className="text-xl md:text-2xl font-bold text-gray-900">{t("summary.title")}</h2>
 
-      <div className="mt-6 space-y-4">
+      <div className="mt-3 md:mt-6 space-y-2 md:space-y-4">
         <div className="flex items-center justify-between text-sm text-gray-600">
           <span>{t("summary.items")}</span>
           <span>{itemCount}</span>

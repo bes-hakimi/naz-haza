@@ -1,0 +1,10 @@
+
+{
+  "mobileNav": {
+    "home": "Home",
+    "menu": "Menu",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "profile": "Profile"
+  }
+}

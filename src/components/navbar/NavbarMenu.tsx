@@ -8,7 +8,7 @@ const NavbarMenu = () => {
   const t = useTranslations("Navbar");
 
   return (
-    <ul className="flex items-center gap-2">
+    <ul className="hidden md:flex items-center gap-2">
       {NAVBAR_ITEMS.map((item) => (
         <li key={item.key}>
           <NavbarItem

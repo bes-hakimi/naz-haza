@@ -13,8 +13,8 @@ const WishlistEmpty = ({
   buttonLabel,
 }: WishlistEmptyProps) => {
   return (
-    <div className="rounded-xl bg-white px-6 py-16 text-center shadow-xl ring-1 ring-black/5 ">
-      <h2 className="text-3xl font-bold text-gray-900 ">
+    <div className="rounded-xl bg-white p-4 xl:px-6 xl:py-16 text-center xl:shadow-xl ring-1 ring-black/8 ">
+      <h2 className="text-lg xl:text-3xl font-bold text-gray-900 ">
         {title}
       </h2>
 

@@ -13,7 +13,7 @@ const TestimonialCard = ({ item }: Props) => {
     const locale = useLocale() as "en" | "fa";
 
     return (
-        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition relative">
+        <div className="bg-white p-3 md:p-6 rounded-xl md:shadow-md hover:shadow-xl transition relative">
             {/* Rating */}
             <div className="flex gap-1 text-yellow-500 mb-3">
                 {Array.from({ length: item.rating }).map((_, i) => (

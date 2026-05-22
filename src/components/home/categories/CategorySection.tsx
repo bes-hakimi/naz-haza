@@ -8,8 +8,8 @@ const CategorySection = () => {
   const t = useTranslations("category");
 
   return (
-    <section className="overflow-hidden py-10">
-      <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">
+    <section className="overflow-hidden py-5 md:py-10">
+      <h2 className="text-lg md:text-2xl font-bold mb-4 md:mb-8 text-center">
         {t("categories")}
       </h2>
 
@@ -22,7 +22,7 @@ const CategorySection = () => {
 
         <div className="marquee flex gap-4 w-max">
           {[...categories, ...categories].map((cat, index) => (
-            <div key={index} className="w-40 md:w-52 shrink-0">
+            <div key={index} className="w-28 md:w-52 shrink-0">
               <CategoryCard
                 category={cat}
                 onClick={() => console.log(cat.id)}

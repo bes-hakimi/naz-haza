@@ -10,8 +10,8 @@ const Gallery = () => {
   return (
     <section className="">
       {/* Header */}
-      <div className="text-center mb-10">
-        <h2 className="text-3xl font-bold">
+      <div className="text-center mb-5 md:mb-10">
+        <h2 className="text-lg md:text-2xl font-bold">
           {t("gallery")}
         </h2>
         <p className="text-gray-500 mt-2">

@@ -62,7 +62,7 @@ const CustomSelect = ({
   return (
     <div ref={containerRef} className={clsx("relative", className)}>
       {label ? (
-        <label className="mb-2 block text-sm font-medium text-gray-700">
+        <label className="mb-1 md:mb-2 block text-xs md:text-sm font-medium text-gray-700">
           {label}
         </label>
       ) : null}
@@ -72,7 +72,7 @@ const CustomSelect = ({
         disabled={disabled}
         onClick={() => setIsOpen((prev) => !prev)}
         className={clsx(
-          "flex h-12 w-full items-center justify-between rounded-xl border bg-white px-4 text-sm text-gray-800 shadow-sm transition",
+          "flex h-10 md:h-12 w-full items-center justify-between rounded-lg md:rounded-xl border bg-white px-4 text-sm text-gray-800 shadow-sm transition",
           "focus:outline-none focus:ring-2 focus:ring-primary-500/20",
           disabled
             ? "cursor-not-allowed border-gray-200 bg-gray-100 text-gray-400"
