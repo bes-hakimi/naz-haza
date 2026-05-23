@@ -11,10 +11,10 @@ const WhyChooseUs = () => {
     <section className="py-5 md:py-10 px-3 md:px-6 bg-primary-600 rounded-lg">
       {/* Title */}
       <div className="text-center mb-6 md:mb-12">
-        <h2 className="text-lg md:text-2xl font-bold text-white">
+        <h2 className="text-base sm:text-lg md:text-2xl font-bold text-white">
           {t("whyChooseUs")}
         </h2>
-        <p className="text-gray-100 mt-2">
+        <p className="text-sm md:text-base text-gray-100 mt-1 md:mt-2">
           {t("whyChooseUsDesc")}
         </p>
       </div>

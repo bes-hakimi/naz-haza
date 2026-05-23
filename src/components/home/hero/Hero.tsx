@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <section className="relative w-full h-60 md:h-[70vh] overflow-hidden rounded-2xl">
+    <section className="relative w-full h-40 md:h-[70vh] overflow-hidden rounded-lg md:rounded-2xl">
 
       {/* Background Image */}
       <motion.div

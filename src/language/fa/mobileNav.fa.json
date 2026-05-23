@@ -1,10 +1,11 @@
-
 {
   "mobileNav": {
     "home": "خانه",
     "menu": "منو",
     "wishlist": "علاقه‌مندی",
     "cart": "سبد",
+    "about": "درباره",
+    "contact": "تماس",
     "profile": "پروفایل"
   }
 }

@@ -30,7 +30,7 @@ const ProductCard = ({ item }: Props) => {
   return (
     <div
       onClick={() => router.push(`/${locale}/menu/${item.id}`)}
-      className="cursor-pointer bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition relative"
+      className="cursor-pointer bg-white rounded-lg md:rounded-xl shadow-md overflow-hidden hover:shadow-xl transition relative"
     >
       {/* Image */}
       <div className="relative">
@@ -51,16 +51,16 @@ const ProductCard = ({ item }: Props) => {
 
       {/* Content */}
       <div className="p-2 md:p-4">
-        <h3 className="text-base md:text-lg font-semibold text-gray-800">
+        <h3 className="text-sm sm:text-base md:text-lg font-semibold text-gray-800">
           {item.name[locale]}
         </h3>
 
-        <p className="text-xsmd:text-sm text-gray-500 mt-1 line-clamp-2">
+        <p className="text-xs md:text-sm text-gray-500 mt-1 line-clamp-2">
           {item.description[locale]}
         </p>
 
         <div className="flex items-center justify-between mt-4">
-          <span className="text-sm md:text-base text-primary-600 font-bold">
+          <span className="text-xs sm:text-sm md:text-base text-primary-600 font-bold">
             {formatPrice(item.price, locale)}
           </span>
 

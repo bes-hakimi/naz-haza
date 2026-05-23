@@ -1,10 +1,11 @@
-
 {
   "mobileNav": {
     "home": "Home",
     "menu": "Menu",
     "wishlist": "Wishlist",
     "cart": "Cart",
+    "about": "About",
+    "contact": "Contact",
     "profile": "Profile"
   }
 }

@@ -13,7 +13,7 @@ const ContactInfo = () => {
       <div className="flex items-center gap-3">
         <Phone className="text-primary-500" />
         <div>
-          <p className="font-semibold">+93 700 123 456</p>
+          <p className="text-sm md:text-base font-semibold">+93 700 123 456</p>
           <p className="text-sm text-gray-100">
             {t("call")}
           </p>
@@ -24,7 +24,7 @@ const ContactInfo = () => {
       <div className="flex items-center gap-3">
         <MapPin className="text-primary-500" />
         <div>
-          <p className="font-semibold">Kabul, Afghanistan</p>
+          <p className="text-sm md:text-base font-semibold">Kabul, Afghanistan</p>
           <p className="text-sm text-gray-100">
             {t("location")}
           </p>
@@ -35,7 +35,7 @@ const ContactInfo = () => {
       <div className="flex items-center gap-3">
         <Clock className="text-primary-500" />
         <div>
-          <p className="font-semibold">9AM - 11PM</p>
+          <p className="text-sm md:text-base font-semibold">9AM - 11PM</p>
           <p className="text-sm text-gray-100">
             {t("hours")}
           </p>

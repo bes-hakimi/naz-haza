@@ -11,10 +11,10 @@ const Gallery = () => {
     <section className="">
       {/* Header */}
       <div className="text-center mb-5 md:mb-10">
-        <h2 className="text-lg md:text-2xl font-bold">
+        <h2 className="text-base sm:text-lg md:text-2xl font-bold">
           {t("gallery")}
         </h2>
-        <p className="text-gray-500 mt-2">
+        <p className="text-sm md:text-base text-gray-500 mt-1 md:mt-2">
           {t("galleryDesc")}
         </p>
       </div>

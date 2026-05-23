@@ -30,11 +30,11 @@ const FeatureCard = ({ feature }: Props) => {
         <Icon size={32} />
       </div>
 
-      <h3 className="text-lg font-bold text-gray-800">
+      <h3 className="text-sm md:text-lg font-bold text-gray-800">
         {feature.title[locale]}
       </h3>
 
-      <p className="text-sm text-gray-500 mt-2">
+      <p className="text-sm text-gray-500 mt-1 md:mt-2">
         {feature.description[locale]}
       </p>
     </div>

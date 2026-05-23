@@ -26,7 +26,7 @@ const GalleryItemCard = ({ item }: Props) => {
 
       {/* Text */}
       {item.title && (
-        <div className="absolute bottom-3 left-3 text-white">
+        <div className="absolute bottom-2 left-2 md:bottom-3 md:left-3 text-white">
           <h3 className="text-sm font-semibold">
             {item.title[locale]}
           </h3>

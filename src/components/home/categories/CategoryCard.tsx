@@ -15,7 +15,7 @@ const CategoryCard = ({ category, onClick }: Props) => {
   return (
     <div
       onClick={onClick}
-      className="relative w-full aspect-4/3 cursor-pointer rounded-xl overflow-hidden group shadow-md hover:shadow-xl transition"
+      className="relative w-full aspect-4/3 cursor-pointer rounded-lg md:rounded-xl overflow-hidden group shadow-md hover:shadow-xl transition"
     >
       {/* Image */}
       <Image
@@ -29,7 +29,7 @@ const CategoryCard = ({ category, onClick }: Props) => {
       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition" />
 
       {/* Text */}
-      <div className="absolute bottom-3 left-3 text-white">
+      <div className="absolute bottom-2 left-2 md:bottom-3 md:left-3 text-white">
         <h3 className="text-sm md:text-lg font-bold">
           {category.title[locale]}
         </h3>

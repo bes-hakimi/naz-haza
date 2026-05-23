@@ -21,12 +21,12 @@ const HeroContent = () => {
       >
 
         {/* Title */}
-        <h1 className="text-xl md:text-2xl xl:text-5xl font-extrabold text-white leading-tight">
+        <h1 className="text-lg md:text-2xl xl:text-5xl font-extrabold text-white leading-tight">
           {t("title")}
         </h1>
 
         {/* Subtitle */}
-        <p className="mt-2 md:mt-5 text-white/70 text-lg md:text-xl">
+        <p className="sm:mt-2 md:mt-5 text-white/70 text-base md:text-xl">
           {t("subtitle")}
         </p>
 

@@ -22,7 +22,7 @@ const TestimonialCard = ({ item }: Props) => {
             </div>
 
             {/* Message */}
-            <p className="text-gray-600 text-sm leading-6">
+            <p className="text-gray-600 text-xs sm:text-sm leading-6">
                 “{item.message[locale]}”
             </p>
 
@@ -41,7 +41,7 @@ const TestimonialCard = ({ item }: Props) => {
                 )}
 
                 <div>
-                    <h4 className="font-semibold text-gray-800">
+                    <h4 className="text-sm md:text-basefont-semibold text-gray-800">
                         {item.name}
                     </h4>
 
