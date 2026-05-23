@@ -26,7 +26,7 @@ const CartItemCard = ({
   const t = useTranslations("cart");
 
   return (
-    <div className="flex flex-col gap-2 md:gap-4 rounded-lg md:rounded-xl bg-white md:p-4 ring-1 ring-black/7 sm:flex-row">
+    <div className="flex flex-col gap-2 md:gap-4 rounded-lg md:rounded-xl bg-white dark:bg-gray-800 md:p-4 ring-1 ring-black/7 sm:flex-row h-fit">
       <div className="relative h-36 w-full overflow-hidden rounded-t-lg md:rounded-t-xl sm:w-40">
         <Image
           src={item.image}
@@ -36,13 +36,13 @@ const CartItemCard = ({
         />
       </div>
 
-      <div className="flex flex-1 flex-col justify-between gap-4">
+      <div className="flex flex-1 flex-col justify-between gap-4 px-2 pb-2">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <h3 className="text-base md:text-xl font-bold text-gray-900">
+            <h3 className="text-base md:text-xl font-bold text-gray-900 dark:text-gray-300">
               {item.name[locale]}
             </h3>
-            <p className="mt-1 line-clamp-2 text-sm text-gray-500">
+            <p className="mt-1 line-clamp-2 text-sm text-gray-500 dark:text-gray-400">
               {item.description[locale]}
             </p>
           </div>
@@ -65,7 +65,7 @@ const CartItemCard = ({
           />
 
           <div className="text-right">
-            <p className="text-xs md:text-sm text-gray-500">{t("subtotal")}</p>
+            <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400">{t("subtotal")}</p>
             <p className="text-xs md:text-lg font-bold text-primary-600 text-center">
               {formatPrice(item.price * item.quantity, locale)}
             </p>

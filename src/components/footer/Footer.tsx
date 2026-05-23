@@ -8,7 +8,7 @@ import ScrollToTopButton from "./ScrollToTopButton";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300 md:mt-16">
+    <footer className="bg-gray-900 text-gray-300 md:mt-16 pb-24 md:pb-0">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-6 py-12 md:grid-cols-3 md:gap-6 xl:gap-10">
         <FooterBrand />
 

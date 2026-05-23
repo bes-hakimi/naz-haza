@@ -11,8 +11,8 @@ interface AboutGalleryProps {
 
 const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
   return (
-    <section className="rounded-xl bg-white p-6 ring-1 ring-black/5 md:p-8">
-      <h2 className="text-3xl font-bold tracking-tight text-gray-900">
+    <section className="rounded-xl bg-white dark:bg-black p-6 ring-1 ring-black/5 dark:ring-gray-700 md:p-8">
+      <h2 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-300">
         {title}
       </h2>
 
@@ -20,7 +20,7 @@ const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
         {items.map((item) => (
           <div
             key={item.id}
-            className="overflow-hidden rounded-xl bg-gray-50 shadow-md"
+            className="overflow-hidden rounded-xl bg-gray-50 dark:bg-gray-800 dark:shadow-md"
           >
             <div className="relative h-72 w-full">
               <Image
@@ -31,7 +31,7 @@ const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
               />
             </div>
             <div className="p-4">
-              <h3 className="text-lg font-semibold text-gray-800">
+              <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-300">
                 {item.title[locale]}
               </h3>
             </div>

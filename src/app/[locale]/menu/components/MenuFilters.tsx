@@ -53,10 +53,10 @@ const MenuFilters = ({
   labels,
 }: MenuFiltersProps) => {
   return (
-    <div className="mt-4 md:mt-8 rounded-xl border border-gray-200 bg-white/85 p-3 sm:p-6 relative z-50">
+    <div className="mt-4 md:mt-8 rounded-xl border border-gray-200 bg-white/85 dark:bg-black dark:border dark:border-gray-700 p-3 sm:p-6 relative z-50">
       <div className="mb-3 md:mb-5 flex items-center gap-2 text-gray-900">
         <SlidersHorizontal className="h-5 w-5 text-primary-600" />
-        <h2 className="text-lg font-bold sm:text-xl">{labels.title}</h2>
+        <h2 className="text-lg font-bold sm:text-xl dark:text-gray-300">{labels.title}</h2>
       </div>
 
       <div className="grid grid-cols-2 gap-3 md:gap-4 md:grid-cols-2 xl:grid-cols-5">
@@ -97,7 +97,7 @@ const MenuFilters = ({
           onChange={onOnlyNewChange}
         />
 
-        <p className="text-sm font-medium text-gray-500">{resultText}</p>
+        <p className="text-sm font-medium text-gray-500 dark:text-gray-300">{resultText}</p>
       </div>
     </div>
   );

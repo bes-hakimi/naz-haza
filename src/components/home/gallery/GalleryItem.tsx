@@ -12,7 +12,7 @@ const GalleryItemCard = ({ item }: Props) => {
   const locale = useLocale() as "en" | "fa";
 
   return (
-    <div className="relative group cursor-pointer overflow-hidden rounded-xl">
+    <div className="relative group cursor-pointer overflow-hidden rounded-xl dark:border dark:border-gray-700">
       <Image
         src={item.image}
         alt={item.title?.[locale] || "gallery image"}

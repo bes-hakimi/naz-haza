@@ -15,14 +15,20 @@ const CategorySection = () => {
 
       <div className="relative w-full overflow-hidden">
         {/* Gradient fade left */}
-        <div className="pointer-events-none absolute left-0 top-0 h-full w-12 bg-linear-to-r from-white to-transparent z-10" />
+        <div className="pointer-events-none absolute left-0 top-0 h-full w-12 bg-linear-to-r from-white to-transparent dark:from-black dark:to-transparent z-10" />
 
         {/* Gradient fade right */}
-        <div className="pointer-events-none absolute right-0 top-0 h-full w-12 bg-linear-to-l from-white to-transparent z-10" />
+        <div className="pointer-events-none absolute right-0 top-0 h-full w-12 bg-linear-to-l from-white to-transparent dark:from-black dark:to-transparent z-10" />
 
-        <div className="marquee flex gap-4 w-max">
+        <div
+          dir="ltr"
+          className="marquee flex w-max gap-4"
+        >
           {[...categories, ...categories].map((cat, index) => (
-            <div key={index} className="w-28 md:w-52 shrink-0">
+            <div
+              key={`${cat.id}-${index}`}
+              className="w-28 shrink-0 md:w-52"
+            >
               <CategoryCard
                 category={cat}
                 onClick={() => console.log(cat.id)}

@@ -13,7 +13,7 @@ const TestimonialCard = ({ item }: Props) => {
     const locale = useLocale() as "en" | "fa";
 
     return (
-        <div className="bg-white p-3 md:p-6 rounded-xl md:shadow-md hover:shadow-xl transition relative">
+        <div className="bg-white dark:bg-gray-800 dark:border dark:border-gray-700 p-3 md:p-6 rounded-xl md:shadow-md hover:shadow-xl transition relative">
             {/* Rating */}
             <div className="flex gap-1 text-yellow-500 mb-3">
                 {Array.from({ length: item.rating }).map((_, i) => (
@@ -22,7 +22,7 @@ const TestimonialCard = ({ item }: Props) => {
             </div>
 
             {/* Message */}
-            <p className="text-gray-600 text-xs sm:text-sm leading-6">
+            <p className="text-gray-600 text-xs sm:text-sm leading-6 dark:text-gray-400">
                 “{item.message[locale]}”
             </p>
 
@@ -41,12 +41,12 @@ const TestimonialCard = ({ item }: Props) => {
                 )}
 
                 <div>
-                    <h4 className="text-sm md:text-basefont-semibold text-gray-800">
+                    <h4 className="text-sm md:text-basefont-semibold text-gray-800 dark:text-gray-300">
                         {item.name}
                     </h4>
 
                     {item.role && (
-                        <p className="text-xs text-gray-500">
+                        <p className="text-xs text-gray-500 dark:text-gray-400">
                             {item.role[locale]}
                         </p>
                     )}

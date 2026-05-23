@@ -10,7 +10,7 @@ const Input = ({ label, ...props }: Props) => {
   return (
     <div className="w-full space-y-1">
       {label && (
-        <label className="text-sm text-gray-600">{label}</label>
+        <label className="text-sm text-gray-600 dark:text-gray-400">{label}</label>
       )}
 
       <input

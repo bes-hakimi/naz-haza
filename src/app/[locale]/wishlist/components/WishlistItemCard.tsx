@@ -27,7 +27,7 @@ const WishlistItemCard = ({
   const router = useRouter();
 
   return (
-    <div className="overflow-hidden rounded-lg md:rounded-xl bg-white shadow-lg ring-1 ring-black/5">
+    <div className="overflow-hidden rounded-lg md:rounded-xl bg-white dark:bg-gray-800 shadow-lg ring-1 ring-black/5">
 
       {/* IMAGE */}
       <div
@@ -64,7 +64,7 @@ const WishlistItemCard = ({
       <div className="space-y-1 md:space-y-2 xl:space-y-4 p-3 md:p-5">
 
         <div>
-          <h3 className="text-base md:text-xl font-bold text-gray-900">
+          <h3 className="text-base md:text-xl font-bold text-gray-900 dark:text-gray-300">
             {item.name[locale]}
           </h3>
 
@@ -94,6 +94,7 @@ const WishlistItemCard = ({
             leftIcon={<ShoppingCart size={16} />}
             onClick={onAddToCart}
             fullWidth
+            className="dark:text-gray-300 dark:hover:bg-gray-700 dark:border-gray-700"
           >
             {t("addToCart")}
           </Button>

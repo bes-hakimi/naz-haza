@@ -33,7 +33,7 @@ const ContactForm = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white p-3 md:p-6 rounded-xl md:rounded-2xl shadow-md space-y-4"
+      className="bg-white dark:bg-black dark:border dark:border-gray-700 p-3 md:p-6 rounded-xl md:rounded-2xl shadow-md space-y-4"
     >
       {/* Input */}
       <Input

@@ -25,7 +25,7 @@ const ThemeToggle = () => {
           sm:h-10 sm:w-10
           md:h-11 md:w-11
           rounded-full
-          border border-gray-200
+          border border-gray-200 
           bg-white text-gray-700
         "
       >
@@ -56,10 +56,10 @@ const ThemeToggle = () => {
         border
         transition-all duration-300
         hover:scale-105
-        active:scale-95
+        active:scale-95 
         `,
         "border-gray-200 bg-white text-gray-700 hover:border-primary-400 hover:text-primary-600",
-        "dark:border-white/10 dark:bg-neutral-900 dark:text-gray-100 dark:hover:border-primary-500"
+        "dark:border-gray-500 dark:bg-neutral-900 dark:text-gray-100 dark:hover:border-primary-500"
       )}
     >
       {isDark ? (

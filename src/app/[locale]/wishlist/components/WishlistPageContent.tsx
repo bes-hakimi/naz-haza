@@ -29,16 +29,16 @@ const WishlistPageContent = () => {
     <main className="min-h-screen">
       <div className="mx-auto max-w-7xl py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mt-20">
-          <h1 className="text-xl xl:text-4xl font-extrabold tracking-tight text-gray-900">
+          <h1 className="text-xl xl:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-gray-300">
             {t("title")}
           </h1>
-          <p className="mt-2 md:mt-3 max-w-2xl text-sm leading-7 text-gray-600  sm:text-base">
+          <p className="mt-2 md:mt-3 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
             {t("description")}
           </p>
         </div>
 
         {message ? (
-          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700 dark:text-green-400">
             {message}
           </div>
         ) : null}

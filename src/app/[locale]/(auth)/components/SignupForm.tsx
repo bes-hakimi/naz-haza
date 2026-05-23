@@ -79,7 +79,7 @@ const SimpleSignupForm = ({ t }: Props) => {
         {t.button}
       </Button>
 
-      <p className="text-center text-sm text-gray-500">
+      <p className="text-center text-sm text-gray-500 dark:text-gray-400">
         {t.footerText}{" "}
         <Link
           href={`/${locale}/login`}

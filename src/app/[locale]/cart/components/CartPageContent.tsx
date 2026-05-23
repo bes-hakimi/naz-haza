@@ -40,16 +40,16 @@ const CartPageContent = () => {
     <main className="min-h-screen">
       <div className="mx-auto max-w-7xl md:px-4 md:py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mt-20">
-          <h1 className="text-xl md:text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
+          <h1 className="text-xl md:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-gray-300 sm:text-5xl">
             {t("title")}
           </h1>
-          <p className="md:mt-3 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
+          <p className="md:mt-3 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
             {t("description")}
           </p>
         </div>
 
         {purchaseMessage ? (
-          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+          <div className="mt-3 md:mt-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700 dark:text-green-400">
             {purchaseMessage}
           </div>
         ) : null}

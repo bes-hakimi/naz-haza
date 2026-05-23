@@ -9,20 +9,20 @@ interface ContactInfoCardProps {
 
 const ContactInfoCard = ({ title, value, href }: ContactInfoCardProps) => {
   return (
-    <div className="rounded-xl border border-gray-200 bg-white p-5">
-      <h3 className="text-sm font-semibold uppercase tracking-wide text-primary-600">
+    <div className="rounded-xl border border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 p-5">
+      <h3 className="text-sm font-semibold uppercase tracking-wide text-primary-600 dark:text-primary-400">
         {title}
       </h3>
 
       {href ? (
         <Link
           href={href}
-          className="mt-3 block text-base font-medium text-gray-800 transition hover:text-primary-600"
+          className="mt-3 block text-base font-medium text-gray-800 dark:text-gray-300 transition hover:text-primary-600"
         >
           {value}
         </Link>
       ) : (
-        <p className="mt-3 text-base font-medium text-gray-800">{value}</p>
+        <p className="mt-3 text-base font-medium text-gray-800 dark:text-gray-400">{value}</p>
       )}
     </div>
   );

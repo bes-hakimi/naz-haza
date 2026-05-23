@@ -13,7 +13,7 @@ const FooterBrand = () => {
           alt="logo"
           width={60}
           height={40}
-          className="h-auto w-8 sm:w-10 md:w-12 lg:w-14"
+          className="h-auto w-8 sm:w-10 md:w-12"
         />
       </div>
 

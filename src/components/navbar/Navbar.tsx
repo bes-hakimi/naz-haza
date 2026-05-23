@@ -35,8 +35,8 @@ const Navbar = () => {
     <nav
       className={`
       fixed top-0 left-0 w-full z-50
-      border-b border-gray-100
-      bg-white/90 backdrop-blur-md
+      border-b border-gray-100 dark:border-gray-700
+      bg-white/90 dark:bg-black backdrop-blur-md
       transition-transform duration-300
       ${show ? "translate-y-0" : "-translate-y-full"}
     `}

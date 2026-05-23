@@ -24,7 +24,7 @@ export default function LangSwitcher() {
       className="
         flex items-center gap-1
         rounded-full
-        border border-gray-200
+        border border-gray-200 dark:border-gray-500
         bg-white/5
         p-0.5 sm:p-1
         backdrop-blur-xl
@@ -55,7 +55,7 @@ export default function LangSwitcher() {
               `,
               active
                 ? "scale-105 bg-primary-600 text-white"
-                : "text-black/70 hover:text-primary-600"
+                : "text-black/70 dark:text-gray-300 hover:text-primary-600"
             )}
           >
             {lang.toUpperCase()}

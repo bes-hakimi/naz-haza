@@ -20,7 +20,7 @@ const SearchInput = ({
 }: SearchInputProps) => {
   return (
     <div className={className}>
-      <label className="mb-1 md:mb-2 block text-xs md:text-sm font-medium text-gray-700">
+      <label className="mb-1 md:mb-2 block text-xs md:text-sm font-medium text-gray-700 dark:text-gray-300">
         {label}
       </label>
 
@@ -31,7 +31,7 @@ const SearchInput = ({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}
-          className="h-10 md:h-12 w-full rounded-lg md:rounded-xl border border-gray-200 bg-white pl-10 pr-4 text-sm text-gray-800 outline-none transition focus:border-primary-500"
+          className="h-10 md:h-12 w-full rounded-lg md:rounded-xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 pl-10 pr-4 text-sm text-gray-800 outline-none transition focus:border-primary-500 dark:focus:border-gray-500 dark:text-gray-300"
         />
       </div>
     </div>

@@ -12,12 +12,12 @@ const ProfileInfoList = ({ items }: ProfileInfoListProps) => {
       {items.map((item) => (
         <div
           key={item.label}
-          className="rounded-lg border border-gray-200 bg-gray-50 p-4"
+          className="rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 p-4"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gray-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gray-400 dark:text-gray-300">
             {item.label}
           </p>
-          <p className="mt-2 text-base font-semibold text-gray-900">
+          <p className="mt-2 text-base font-semibold text-gray-900 dark:text-gray-400">
             {item.value}
           </p>
         </div>

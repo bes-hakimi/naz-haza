@@ -13,7 +13,7 @@ const ThemeProvider = ({ children }: Props) => {
     <NextThemesProvider
       attribute="class"
       defaultTheme="light"
-      enableSystem
+      enableSystem={false}
       disableTransitionOnChange
     >
       {children}

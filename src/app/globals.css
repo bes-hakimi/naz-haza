@@ -1,5 +1,5 @@
 @import "tailwindcss";
-
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* fc0570 */
 
@@ -67,40 +67,20 @@
 
 
 .marquee {
-  animation: marquee-ltr 40s linear infinite;
   will-change: transform;
+  animation: marquee 40s linear infinite;
 }
 
 .marquee:hover {
   animation-play-state: paused;
 }
 
-/* انگلیسی (LTR) */
-html[dir="ltr"] .marquee {
-  animation-name: marquee-ltr;
-}
-
-/* فارسی (RTL) */
-html[dir="rtl"] .marquee {
-  animation-name: marquee-rtl;
-}
-
-/* حرکت برای LTR */
-@keyframes marquee-ltr {
-  0% {
-    transform: translateX(0%);
+@keyframes marquee {
+  from {
+    transform: translateX(0);
   }
-  100% {
-    transform: translateX(-50%);
-  }
-}
 
-/* حرکت برای RTL */
-@keyframes marquee-rtl {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(50%);
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
   }
 }

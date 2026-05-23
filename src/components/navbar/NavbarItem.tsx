@@ -37,7 +37,7 @@ const NavbarItem = ({ href, label }: Props) => {
               scale-[1.02]
             `
             : `
-              text-gray-600
+              text-gray-600 dark:text-gray-300
               hover:text-primary-600
               hover:bg-primary-50
               hover:rounded-lg

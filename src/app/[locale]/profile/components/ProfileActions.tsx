@@ -30,7 +30,7 @@ const ProfileActions = () => {
         {t("actions.viewWishlist")}
       </Button>
 
-      <Button variant="outline" onClick={handleLogout}>
+      <Button variant="outline" onClick={handleLogout} className="dark:bg-gray-800 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-700">
         {t("actions.logout")}
       </Button>
     </div>

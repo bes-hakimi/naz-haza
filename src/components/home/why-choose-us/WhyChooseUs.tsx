@@ -8,7 +8,7 @@ const WhyChooseUs = () => {
   const t = useTranslations("whyChooseUs");
 
   return (
-    <section className="py-5 md:py-10 px-3 md:px-6 bg-primary-600 rounded-lg">
+    <section className="py-5 md:py-10 px-3 md:px-6 bg-primary-600 dark:bg-black dark:border dark:border-gray-700 rounded-lg">
       {/* Title */}
       <div className="text-center mb-6 md:mb-12">
         <h2 className="text-base sm:text-lg md:text-2xl font-bold text-white">
