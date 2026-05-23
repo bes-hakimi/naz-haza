@@ -38,7 +38,7 @@ const CartPageContent = () => {
 
   return (
     <main className="min-h-screen">
-      <div className="mx-auto max-w-7xl px-2 md:px-4 md:py-8 sm:px-6 lg:px-8 lg:py-12">
+      <div className="mx-auto max-w-7xl md:px-4 md:py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mt-20">
           <h1 className="text-xl md:text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
             {t("title")}

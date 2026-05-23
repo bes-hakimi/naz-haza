@@ -33,7 +33,7 @@ export default async function LocaleLayout({
                 <FloatingCartButton />
                 <FloatingWishlistButton />
                 <MobileBottomNav />
-                <div className="mx-auto w-[95%] md:w-[80%] space-y-5 md:space-y-10 py-5 md:py-10 md:pb-10">
+                <div className="mx-auto w-[95%] md:w-[80%] space-y-5 md:space-y-10 pb-5 md:py-10 md:pb-10">
                   {children}
                 </div>
                 <Footer />

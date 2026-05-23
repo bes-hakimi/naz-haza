@@ -26,7 +26,7 @@ const CartItemCard = ({
   const t = useTranslations("cart");
 
   return (
-    <div className="flex flex-col gap-2 md:gap-4 rounded-lg md:rounded-xl bg-white p-2 md:p-4 ring-1 ring-black/7 sm:flex-row">
+    <div className="flex flex-col gap-2 md:gap-4 rounded-lg md:rounded-xl bg-white md:p-4 ring-1 ring-black/7 sm:flex-row">
       <div className="relative h-36 w-full overflow-hidden rounded-t-lg md:rounded-t-xl sm:w-40">
         <Image
           src={item.image}
