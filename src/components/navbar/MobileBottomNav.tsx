@@ -32,7 +32,7 @@ const MobileBottomNav = () => {
   );
 
   return (
-    <nav className="fixed inset-x-0 bottom-4 z-120 px-4 md:hidden">
+    <nav className="fixed inset-x-0 bottom-4 z-120 px-2 md:hidden">
       <div className="mx-auto max-w-2xl rounded-2xl border border-white/60 bg-white/85 p-2 shadow-[0_20px_60px_rgba(252,5,112,0.18)] backdrop-blur-2xl">
         <ul className="grid grid-cols-7">
           {items.map((item) => {
@@ -48,9 +48,9 @@ const MobileBottomNav = () => {
                 <Link
                   href={item.href}
                   className={clsx(
-                    "relative flex flex-col items-center justify-center gap-1 rounded-xl p-2 transition-all duration-300",
+                    "relative flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 transition-all duration-300",
                     isActive
-                      ? "bg-[linear-gradient(135deg,var(--color-primary-500)_0%,var(--color-secondary-500)_100%)] text-white shadow-lg"
+                      ? "bg-[linear-gradient(135deg,var(--color-primary-500)_0%,var(--color-primary-700)_100%)] text-white shadow-lg"
                       : "text-gray-500 hover:bg-primary-50 hover:text-primary-600"
                   )}
                 >

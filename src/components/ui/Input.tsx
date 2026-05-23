@@ -15,7 +15,7 @@ const Input = ({ label, ...props }: Props) => {
 
       <input
         {...props}
-        className="w-full ring ring-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-primary-500"
+        className="h-10 md:h-12 w-full ring ring-gray-300 rounded-md md:rounded-lg p-3 outline-none focus:ring-2 focus:ring-primary-500"
       />
     </div>
   );

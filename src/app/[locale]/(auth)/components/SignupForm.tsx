@@ -41,7 +41,7 @@ const SimpleSignupForm = ({ t }: Props) => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} className="space-y-3 md:space-y-5">
       <Input
         label={t.name}
         value={form.name}

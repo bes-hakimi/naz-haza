@@ -35,7 +35,7 @@ const AuthProfileButton = () => {
           variant="primary"
           size="sm"
           leftIcon={<LogIn size={16} />}
-          className="rounded-full px-5"
+         
         >
           {t("login")}
         </Button>
@@ -57,7 +57,7 @@ const AuthProfileButton = () => {
             className={clsx("transition-transform", open && "rotate-180")}
           />
         }
-        className="rounded-full border-primary-200 px-5 text-primary-600 hover:bg-primary-50"
+        
       >
         {t("profile")}
       </Button>

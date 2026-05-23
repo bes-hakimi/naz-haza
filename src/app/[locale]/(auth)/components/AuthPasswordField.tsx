@@ -22,13 +22,13 @@ const AuthPasswordField = ({
     <div className="space-y-2">
       <label className="text-sm text-gray-600">{label}</label>
 
-      <div className="flex items-center rounded-lg bg-white overflow-hidden ring-1 ring-gray-300 transition focus-within:ring-2 focus-within:ring-primary-500">
+      <div className="flex items-center rounded-md md:rounded-lg bg-white overflow-hidden ring-1 ring-gray-300 transition focus-within:ring-2 focus-within:ring-primary-500">
         <input
           type={show ? "text" : "password"}
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}
-          className="h-12 w-full bg-transparent px-3 text-sm text-gray-800 outline-none placeholder:text-gray-400"
+          className="h-10 md:h-12 w-full bg-transparent px-3 text-sm text-gray-800 outline-none placeholder:text-gray-400"
         />
         <button
           type="button"

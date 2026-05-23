@@ -1,4 +1,3 @@
-// src/app/[locale]/wishlist/components/WishlistItemCard.tsx
 "use client";
 
 import Image from "next/image";
@@ -28,7 +27,9 @@ const WishlistItemCard = ({
   const router = useRouter();
 
   return (
-    <div className="overflow-hidden rounded-lg bg-white shadow-xl ring-1 ring-black/5">
+    <div className="overflow-hidden rounded-lg md:rounded-xl bg-white shadow-lg ring-1 ring-black/5">
+
+      {/* IMAGE */}
       <div
         className="relative h-32 md:h-40 xl:h-60 cursor-pointer overflow-hidden"
         onClick={() => router.push(`/items/${item.id}`)}
@@ -40,11 +41,11 @@ const WishlistItemCard = ({
           className="object-cover transition duration-500 hover:scale-105"
         />
 
-        {item.isNew ? (
+        {item.isNew && (
           <span className="absolute left-2 top-2 md:left-3 md:top-3 rounded-full bg-primary-600 px-2 md:px-3 py-1 text-xs font-semibold text-white">
             {t("new")}
           </span>
-        ) : null}
+        )}
 
         <button
           type="button"
@@ -59,38 +60,55 @@ const WishlistItemCard = ({
         </button>
       </div>
 
-      <div className="space-y-2 md:space-y-4 p-2 md:p-5">
+      {/* CONTENT */}
+      <div className="space-y-1 md:space-y-2 xl:space-y-4 p-3 md:p-5">
+
         <div>
-          <h3 className="text-base md:text-xl font-bold text-gray-900 ">
+          <h3 className="text-base md:text-xl font-bold text-gray-900">
             {item.name[locale]}
           </h3>
-          <p className="md:mt-2 line-clamp-2 text-sm leading-7 text-gray-500">
+
+          <p className="sm:mt-1 md:mt-2 line-clamp-2 text-sm leading-6 md:leading-7 text-gray-500">
             {item.description[locale]}
           </p>
         </div>
 
+        {/* PRICE + STATUS */}
         <div className="flex items-center justify-between">
           <span className="text-sm md:text-lg font-extrabold text-primary-600">
             {formatPrice(item.price, locale)}
           </span>
 
-          <div className="flex items-center gap-1 md:gap-2 text-sm text-gray-400">
-            <Heart size={16} className="fill-current text-red-500" />
+          <div className="flex items-center gap-1 text-xs md:text-sm text-gray-400">
+            <Heart size={16} className="text-red-500 fill-current" />
             {t("saved")}
           </div>
         </div>
 
-        <div className="grid gap-2 md:gap-3 sm:grid-cols-2">
+        {/* ACTIONS */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-3">
+
           <Button
             variant="outline"
+            size="sm"
             leftIcon={<ShoppingCart size={16} />}
             onClick={onAddToCart}
+            fullWidth
           >
             {t("addToCart")}
           </Button>
 
-          <Button onClick={onBuyNow}>{t("buyNow")}</Button>
+          <Button
+            size="sm"
+            variant="primary"
+            onClick={onBuyNow}
+            fullWidth
+          >
+            {t("buyNow")}
+          </Button>
+
         </div>
+
       </div>
     </div>
   );
