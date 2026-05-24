@@ -13,9 +13,9 @@ const AboutStats = ({ items, locale }: AboutStatsProps) => {
       {items.map((item) => (
         <div
           key={item.id}
-          className="rounded-xl bg-white dark:bg-gray-800 p-6 text-center border border-gray-200 dark:border-gray-700"
+          className="rounded-lg md:rounded-xl bg-white dark:bg-gray-800 p-3 md:p-6 text-center border border-gray-200 dark:border-gray-700"
         >
-          <div className="text-3xl font-extrabold text-primary-600">
+          <div className="text-xl md:text-3xl font-extrabold text-primary-600">
             {item.value}
           </div>
           <p className="mt-2 text-sm font-medium text-gray-600 dark:text-gray-300">

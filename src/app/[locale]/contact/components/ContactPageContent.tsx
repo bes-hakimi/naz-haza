@@ -15,7 +15,7 @@ const ContactPageContent = () => {
 
   return (
     <main className="">
-      <div className="w-full space-y-8">
+      <div className="w-full space-y-4 md:space-y-8">
         <ContactHero
           badge={t("hero.badge")}
           title={t("hero.title")}

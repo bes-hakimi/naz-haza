@@ -6,7 +6,7 @@ interface ContactHeroProps {
 
 const ContactHero = ({ badge, title, description }: ContactHeroProps) => {
   return (
-    <section className="mt-20 overflow-hidden rounded-xl bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.18),transparent_35%),linear-gradient(135deg,#7f1d1d_0%,#b91c1c_45%,#f59e0b_100%)] p-4 xl:px-6 xl:py-12 text-white sm:px-10 lg:px-14 lg:py-16 shadow-2xl">
+    <section className="mt-20 overflow-hidden rounded-xl bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.18),transparent_35%),linear-gradient(135deg,#7f1d1d_0%,#b91c1c_45%,#f59e0b_100%)] p-4 xl:px-6 xl:py-12 text-white sm:px-10 lg:px-14 lg:py-16">
 
       <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-2 md:px-4 py-1 text-xs md:text-sm font-medium backdrop-blur">
         {badge}

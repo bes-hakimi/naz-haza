@@ -9,7 +9,7 @@ interface ContactInfoCardProps {
 
 const ContactInfoCard = ({ title, value, href }: ContactInfoCardProps) => {
   return (
-    <div className="rounded-xl border border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 p-5">
+    <div className="rounded-lg md:rounded-xl border border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 p-3 md:p-5">
       <h3 className="text-sm font-semibold uppercase tracking-wide text-primary-600 dark:text-primary-400">
         {title}
       </h3>

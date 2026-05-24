@@ -65,22 +65,36 @@
   --color-link-900: #1e3a8a;
 }
 
-
+/* category animation */
 .marquee {
-  will-change: transform;
-  animation: marquee 40s linear infinite;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
 }
 
-.marquee:hover {
+.marquee-track {
+  display: flex;
+  width: max-content;
+  direction: ltr;
+  animation: scroll 35s linear infinite;
+}
+
+.marquee-track:hover {
   animation-play-state: paused;
 }
 
-@keyframes marquee {
+.marquee-content {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1rem;
+}
+
+@keyframes scroll {
   from {
     transform: translateX(0);
   }
 
   to {
-    transform: translateX(calc(-50% - 0.5rem));
+    transform: translateX(-50%);
   }
 }

@@ -9,32 +9,41 @@ const CategorySection = () => {
 
   return (
     <section className="overflow-hidden py-5 md:py-10">
-      <h2 className="text-lg md:text-2xl font-bold mb-4 md:mb-8 text-center">
+      <h2 className="mb-4 text-center text-lg font-bold md:mb-8 md:text-2xl">
         {t("categories")}
       </h2>
 
-      <div className="relative w-full overflow-hidden">
-        {/* Gradient fade left */}
-        <div className="pointer-events-none absolute left-0 top-0 h-full w-12 bg-linear-to-r from-white to-transparent dark:from-black dark:to-transparent z-10" />
+      <div className="relative">
+        {/* fade left */}
+        <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-16 bg-linear-to-r from-white to-transparent dark:from-black" />
 
-        {/* Gradient fade right */}
-        <div className="pointer-events-none absolute right-0 top-0 h-full w-12 bg-linear-to-l from-white to-transparent dark:from-black dark:to-transparent z-10" />
+        {/* fade right */}
+        <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-16 bg-linear-to-l from-white to-transparent dark:from-black" />
 
-        <div
-          dir="ltr"
-          className="marquee flex w-max gap-4"
-        >
-          {[...categories, ...categories].map((cat, index) => (
-            <div
-              key={`${cat.id}-${index}`}
-              className="w-28 shrink-0 md:w-52"
-            >
-              <CategoryCard
-                category={cat}
-                onClick={() => console.log(cat.id)}
-              />
+        <div className="marquee" dir="ltr">
+          <div className="marquee-track">
+            <div className="marquee-content">
+              {categories.map((cat) => (
+                <div
+                  key={cat.id}
+                  className="w-28 shrink-0 md:w-52"
+                >
+                  <CategoryCard category={cat} />
+                </div>
+              ))}
             </div>
-          ))}
+
+            <div className="marquee-content">
+              {categories.map((cat) => (
+                <div
+                  key={`copy-${cat.id}`}
+                  className="w-28 shrink-0 md:w-52"
+                >
+                  <CategoryCard category={cat} />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

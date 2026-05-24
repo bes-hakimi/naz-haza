@@ -11,8 +11,8 @@ interface AboutGalleryProps {
 
 const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
   return (
-    <section className="rounded-xl bg-white dark:bg-black p-6 ring-1 ring-black/5 dark:ring-gray-700 md:p-8">
-      <h2 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-300">
+    <section className="rounded-lg md:rounded-xl bg-white dark:bg-black p-4 ring-1 ring-black/5 dark:ring-gray-700 md:p-8">
+      <h2 className="text-lg md:text-xl xl:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-300">
         {title}
       </h2>
 
@@ -20,9 +20,9 @@ const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
         {items.map((item) => (
           <div
             key={item.id}
-            className="overflow-hidden rounded-xl bg-gray-50 dark:bg-gray-800 dark:shadow-md"
+            className="overflow-hidden rounded-lg md:rounded-xl bg-gray-50 dark:bg-gray-800 dark:shadow-md"
           >
-            <div className="relative h-72 w-full">
+            <div className="relative h-44 sm:h-52 md:h-72 w-full">
               <Image
                 src={item.image}
                 alt={item.title[locale]}
@@ -30,8 +30,8 @@ const AboutGallery = ({ title, items, locale }: AboutGalleryProps) => {
                 className="object-cover transition duration-500 hover:scale-105"
               />
             </div>
-            <div className="p-4">
-              <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-300">
+            <div className="p-3 md:p-4">
+              <h3 className="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-300">
                 {item.title[locale]}
               </h3>
             </div>
