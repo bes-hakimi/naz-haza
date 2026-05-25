@@ -15,7 +15,7 @@ const AuthCard = ({
     <main className="md:min-h-screen md:px-4 md:py-10">
       <div className="mx-auto flex min-h-[80vh] max-w-5xl items-center justify-center">
         <div className="w-full max-w-xl rounded-lg border border-gray-200 dark:border-gray-700 bg-white/85 dark:bg-black p-3 md:p-6 sm:p-8 lg:p-10">
-          <span className="inline-flex rounded-full border border-primary-200 dark:border-gray-700 bg-primary-50 dark:bg-gray-800 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary-700">
+          <span className="inline-flex rounded-full border border-primary-200 dark:border-gray-700 bg-primary-50 dark:bg-gray-800 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary-700 dark:text-primary-200">
             {eyebrow}
           </span>
 

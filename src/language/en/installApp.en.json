@@ -1,0 +1,37 @@
+{
+    "installApp": {
+        "install": "Install App",
+        "installed": "Installed",
+        "action": "Download App",
+        "popover": {
+            "default": {
+                "title": "Check app installation",
+                "description": "If installation is available on your device, you can add this app for faster access and keep it alongside your other apps."
+            },
+            "installable": {
+                "title": "Install the app",
+                "description": "By installing the app, you get faster access to the site and it can appear alongside your other apps."
+            },
+            "installed": {
+                "title": "App installed",
+                "description": "The application was installed successfully and is now available on your device."
+            },
+            "alreadyInstalled": {
+                "title": "Already installed",
+                "description": "You have already installed this app on your device."
+            },
+            "unsupported": {
+                "title": "Installation unavailable",
+                "description": "App installation is not available on this browser or device right now."
+            },
+            "dismissed": {
+                "title": "Installation canceled",
+                "description": "The install request was closed before completing the process."
+            },
+            "error": {
+                "title": "Installation failed",
+                "description": "The app could not be installed. Please try again."
+            }
+        }
+    }
+}

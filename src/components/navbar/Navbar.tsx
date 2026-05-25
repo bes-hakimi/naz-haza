@@ -7,6 +7,7 @@ import LangSwitcher from "../LangSwitcher";
 import ThemeToggle from "./ThemeToggle";
 import NavbarMenu from "./NavbarMenu";
 import AuthProfileButton from "./AuthProfileButton";
+import InstallAppButton from "@/src/components/pwa/InstallAppButton";
 
 const Navbar = () => {
   const [show, setShow] = useState(true);
@@ -27,59 +28,51 @@ const Navbar = () => {
 
     window.addEventListener("scroll", handleScroll);
 
-    return () =>
-      window.removeEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, [lastScrollY]);
 
   return (
     <nav
       className={`
-      fixed top-0 left-0 w-full z-50
-      border-b border-gray-100 dark:border-gray-700
-      bg-white/90 dark:bg-black backdrop-blur-md
-      transition-transform duration-300
-      ${show ? "translate-y-0" : "-translate-y-full"}
-    `}
+        fixed top-0 left-0 z-50 w-full
+        border-b border-gray-100 bg-white/90 backdrop-blur-md
+        transition-transform duration-300
+        dark:border-gray-700 dark:bg-black/90
+        ${show ? "translate-y-0" : "-translate-y-full"}
+      `}
     >
-      <div className="w-[90%] mx-auto h-14 md:h-20 flex items-center justify-between">
+      <div className="mx-auto w-[92%]">
+        <div className="flex h-14 items-center justify-between md:h-20">
+          <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
+            <Image
+              src="/images/logo/logo.png"
+              alt="Gull Yakh logo"
+              width={60}
+              height={48}
+              priority
+              className="h-auto w-10 sm:w-12 md:w-14 lg:w-16"
+            />
 
-        {/* LEFT */}
-        <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
-          <Image
-            src="/images/logo/logo.png"
-            alt="Gull Yakh logo"
-            width={60}
-            height={48}
-            priority
-            className="h-auto w-10 sm:w-12 md:w-14 lg:w-16"
-          />
-
-          {/* Desktop only: Lang + Theme */}
-          <div className="hidden md:flex items-center gap-3">
-            <LangSwitcher />
-            <ThemeToggle />
-          </div>
-        </div>
-
-        {/* CENTER */}
-        <div className="flex items-center">
-          {/* Mobile center */}
-          <div className="flex md:hidden items-center gap-3 absolute left-1/2 -translate-x-1/2">
-            <LangSwitcher />
-            <ThemeToggle />
+            <div className="hidden md:flex items-center gap-3">
+              <LangSwitcher />
+              <ThemeToggle />
+            </div>
           </div>
 
-          {/* Desktop menu */}
-          <div className="hidden md:flex">
+          <div className="hidden md:flex items-center">
             <NavbarMenu />
           </div>
+
+          <div className="flex items-center gap-2 sm:gap-3">
+            <InstallAppButton />
+            <AuthProfileButton />
+          </div>
         </div>
 
-        {/* RIGHT */}
-        <div className="flex items-center gap-4">
-          <AuthProfileButton />
+        <div className="flex items-center justify-center border-t pt-2 border-t-gray-300 gap-3 pb-3 md:hidden">
+          <LangSwitcher />
+          <ThemeToggle />
         </div>
-
       </div>
     </nav>
   );

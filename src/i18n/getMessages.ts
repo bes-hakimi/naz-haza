@@ -12,6 +12,7 @@ export async function getMessages(locale: string) {
     const profile = (await import(`../language/${locale}/profile.${locale}.json`)).default;
     const productDetails = (await import(`../language/${locale}/productDetails.${locale}.json`)).default;
     const mobileNav = (await import(`../language/${locale}/mobileNav.${locale}.json`)).default;
+    const installApp = (await import(`../language/${locale}/installApp.${locale}.json`)).default;
 
     return {
       ...home,
@@ -25,6 +26,7 @@ export async function getMessages(locale: string) {
       ...profile,
       ...productDetails,
       ...mobileNav,
+      ...installApp,
     };
   } catch (error) {
     console.error("getMessages error:", locale, error);

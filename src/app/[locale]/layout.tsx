@@ -10,6 +10,7 @@ import { WishlistProvider } from "@/src/context/WishlistContext";
 import { AuthProvider } from "@/src/context/AuthContext";
 import MobileBottomNav from "@/src/components/navbar/MobileBottomNav";
 import { getMessages } from "@/src/i18n/getMessages";
+import RegisterServiceWorker from "@/src/components/pwa/RegisterServiceWorker";
 
 export default async function LocaleLayout({
   children,
@@ -29,6 +30,7 @@ export default async function LocaleLayout({
           <ThemeProvider>
             <NextIntlClientProvider locale={locale} messages={messages}>
               <div dir={locale === "fa" ? "rtl" : "ltr"}>
+                <RegisterServiceWorker />
                 <Navbar />
                 <FloatingCartButton />
                 <FloatingWishlistButton />
