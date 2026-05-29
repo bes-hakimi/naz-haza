@@ -80,18 +80,18 @@ const InstallAppPopover = ({
   return (
     <div
       className={clsx(
-        "absolute top-full z-200 mt-3 w-[320px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-lg border border-white/70 dark:border-gray-700 bg-white/95 dark:bg-gray-800 p-4 shadow-[0_20px_60px_rgba(0,0,0,0.14)] backdrop-blur-xl",
+        "absolute top-full z-200 mt-3 w-64 md:w-[320px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-lg border border-white/70 dark:border-gray-700 bg-white/95 dark:bg-gray-800 p-2 md:p-4 shadow-[0_20px_60px_rgba(0,0,0,0.14)] backdrop-blur-xl",
         isRTL ? "left-0" : "right-0"
       )}
       dir={isRTL ? "rtl" : "ltr"}
     >
-      <div className={`rounded-lg border p-4 ${config.tone}`}>
+      <div className={`rounded-lg border p-2 md:p-4 ${config.tone}`}>
         <div className="flex items-start gap-3">
           <div className="mt-0.5 shrink-0">{config.icon}</div>
 
           <div className="min-w-0">
-            <h3 className="text-sm font-bold">{title}</h3>
-            <p className="mt-1 text-sm leading-6">{description}</p>
+            <h3 className="text-xs md:text-sm font-bold">{title}</h3>
+            <p className="mt-1 text-xs md:text-sm leading-6">{description}</p>
 
             {status === "error" && errorMessage ? (
               <p className="mt-2 text-xs opacity-80">{errorMessage}</p>

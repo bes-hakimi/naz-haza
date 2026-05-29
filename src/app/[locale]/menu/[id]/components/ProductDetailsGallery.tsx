@@ -15,8 +15,8 @@ const ProductDetailsGallery = ({
   newLabel,
 }: ProductDetailsGalleryProps) => {
   return (
-    <div className="relative overflow-hidden rounded-2rem bg-white shadow-xl ring-1 ring-black/5">
-      <div className="relative h-80 w-full sm:h-40 lg:h-full">
+    <div className="relative overflow-hidden rounded-lg bg-white shadow-xl ring-1 ring-black/5">
+      <div className="relative h-52 md:h-80 w-full sm:h-40 lg:h-full">
         <Image src={image} alt={alt} fill className="object-cover" />
       </div>
 

@@ -24,7 +24,7 @@ const FloatingActionDock = ({
     <Link
       href={href}
       className={clsx(
-        "group hidden md:flex md:absolute right-4 top-1/2 z-120 -translate-y-1/2 items-center",
+        "group hidden md:flex md:fixed right-4 top-1/2 z-120 -translate-y-1/2 items-center",
         className
       )}
     >

@@ -85,7 +85,7 @@ const InstallAppButton = () => {
           />
         }
         className={clsx(
-          "rounded-full md:px-5",
+          "rounded-full gap-1 md:gap-2",
           !isInstalled && "border-primary-200 text-primary-600 hover:bg-primary-50 dark:border-gray-700 dark:text-primary-300 dark:hover:bg-gray-800"
         )}
       >
