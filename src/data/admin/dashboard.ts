@@ -1,0 +1,182 @@
+
+import {
+  FiShoppingBag,
+  FiUsers,
+  FiDollarSign,
+  FiShoppingCart,
+  FiPackage,
+  FiStar,
+} from 'react-icons/fi';
+import { StatsCardData, OrderItem, ProductItem, ActivityItem, ChartData } from '@/src/types/admin/dashboard';
+
+export const statsCardsData: StatsCardData[] = [
+  {
+    id: '1',
+    title: 'مجموع فروش',
+    value: '۱۲۵,۴۳۰,۰۰۰',
+    change: 18.5,
+    changeType: 'increase',
+    icon: FiDollarSign,
+    iconColor: 'text-primary-500',
+    bgColor: 'bg-primary-50',
+  },
+  {
+    id: '2',
+    title: 'تعداد سفارشات',
+    value: 1247,
+    change: 12.3,
+    changeType: 'increase',
+    icon: FiShoppingCart,
+    iconColor: 'text-secondary-500',
+    bgColor: 'bg-secondary-50',
+  },
+  {
+    id: '3',
+    title: 'محصولات فروخته شده',
+    value: 5842,
+    change: 8.2,
+    changeType: 'increase',
+    icon: FiPackage,
+    iconColor: 'text-success-500',
+    bgColor: 'bg-success-50',
+  },
+  {
+    id: '4',
+    title: 'کاربران جدید',
+    value: 342,
+    change: -3.5,
+    changeType: 'decrease',
+    icon: FiUsers,
+    iconColor: 'text-link-500',
+    bgColor: 'bg-link-50',
+  },
+  {
+    id: '5',
+    title: 'میانگین ارزش سفارش',
+    value: '۱۰۲,۵۰۰',
+    change: 5.2,
+    changeType: 'increase',
+    icon: FiStar,
+    iconColor: 'text-secondary-500',
+    bgColor: 'bg-secondary-50',
+  },
+  {
+    id: '6',
+    title: 'نرخ بازگشت مشتری',
+    value: '۶۸٪',
+    change: 2.1,
+    changeType: 'increase',
+    icon: FiUsers,
+    iconColor: 'text-success-500',
+    bgColor: 'bg-success-50',
+  },
+];
+
+export const recentOrdersData: OrderItem[] = [
+  {
+    id: '1',
+    orderNumber: 'ORD-1001',
+    customerName: 'احمد رضایی',
+    totalAmount: 1250000,
+    status: 'delivered',
+    createdAt: '۱۴۰۳/۰۸/۱۵',
+    paymentMethod: 'online',
+  },
+  {
+    id: '2',
+    orderNumber: 'ORD-1002',
+    customerName: 'سارا محمدی',
+    totalAmount: 850000,
+    status: 'processing',
+    createdAt: '۱۴۰۳/۰۸/۱۵',
+    paymentMethod: 'card',
+  },
+  {
+    id: '3',
+    orderNumber: 'ORD-1003',
+    customerName: 'علی کریمی',
+    totalAmount: 2300000,
+    status: 'shipped',
+    createdAt: '۱۴۰۳/۰۸/۱۴',
+    paymentMethod: 'online',
+  },
+  {
+    id: '4',
+    orderNumber: 'ORD-1004',
+    customerName: 'مریم حسینی',
+    totalAmount: 450000,
+    status: 'pending',
+    createdAt: '۱۴۰۳/۰۸/۱۴',
+    paymentMethod: 'cash',
+  },
+  {
+    id: '5',
+    orderNumber: 'ORD-1005',
+    customerName: 'رضا احمدی',
+    totalAmount: 1780000,
+    status: 'delivered',
+    createdAt: '۱۴۰۳/۰۸/۱۳',
+    paymentMethod: 'online',
+  },
+];
+
+export const topProductsData: ProductItem[] = [
+  { id: '1', name: 'کیف چرم دستباف', price: 1250000, sales: 234, revenue: 292500000, growth: 12.5 },
+  { id: '2', name: 'ساعت هوشمند', price: 3500000, sales: 187, revenue: 654500000, growth: 8.3 },
+  { id: '3', name: 'عطر لوکس', price: 890000, sales: 156, revenue: 138840000, growth: -2.1 },
+  { id: '4', name: 'هدست بی‌سیم', price: 2450000, sales: 98, revenue: 240100000, growth: 15.7 },
+  { id: '5', name: 'کفش اسپرت', price: 1890000, sales: 87, revenue: 164430000, growth: 5.4 },
+];
+
+export const activityData: ActivityItem[] = [
+  {
+    id: '1',
+    type: 'order',
+    title: 'سفارش جدید',
+    description: 'سفارش شماره ORD-1006 به مبلغ ۱,۲۵۰,۰۰۰ تومان ثبت شد',
+    time: '۵ دقیقه پیش',
+    isRead: false,
+  },
+  {
+    id: '2',
+    type: 'user',
+    title: 'کاربر جدید',
+    description: 'کاربر محمد احمدی به سایت اضافه شد',
+    time: '۲۵ دقیقه پیش',
+    isRead: false,
+  },
+  {
+    id: '3',
+    type: 'product',
+    title: 'محصول جدید',
+    description: 'محصول هدفون حرفه‌ای به فروشگاه اضافه شد',
+    time: '۱ ساعت پیش',
+    isRead: true,
+  },
+  {
+    id: '4',
+    type: 'review',
+    title: 'دیدگاه جدید',
+    description: 'کاربر سارا محمدی به محصول کیف چرم امتیاز ۵ داد',
+    time: '۲ ساعت پیش',
+    isRead: true,
+  },
+  {
+    id: '5',
+    type: 'payment',
+    title: 'پرداخت موفق',
+    description: 'پرداخت سفارش ORD-1005 با موفقیت انجام شد',
+    time: '۳ ساعت پیش',
+    isRead: true,
+  },
+];
+
+export const chartData: ChartData[] = [
+  { name: 'شنبه', sales: 12500000, orders: 45, visitors: 320 },
+  { name: 'یکشنبه', sales: 15800000, orders: 52, visitors: 410 },
+  { name: 'دوشنبه', sales: 14200000, orders: 48, visitors: 380 },
+  { name: 'سه‌شنبه', sales: 18900000, orders: 61, visitors: 490 },
+  { name: 'چهارشنبه', sales: 16700000, orders: 55, visitors: 450 },
+  { name: 'پنجشنبه', sales: 20300000, orders: 68, visitors: 520 },
+  { name: 'جمعه', sales: 22500000, orders: 74, visitors: 580 },
+];

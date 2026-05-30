@@ -32,8 +32,8 @@ const MobileBottomNav = () => {
   );
 
   return (
-    <nav className="fixed inset-x-0 bottom-4 z-120 px-2 md:hidden">
-      <div className="mx-auto max-w-2xl rounded-2xl border border-white/60 bg-white/85 dark:bg-black/70 dark:border dark:border-gray-700 p-2 shadow-[0_20px_60px_rgba(252,5,112,0.18)] backdrop-blur-2xl">
+    <nav className="fixed inset-x-0 bottom-0 z-120 md:hidden">
+      <div className="mx-auto max-w-2xl border-t border-white/60 bg-white/85 dark:bg-black/70 dark:border dark:border-gray-700 p-2 shadow-[0_20px_60px_rgba(252,5,112,0.18)] backdrop-blur-2xl">
         <ul className="grid grid-cols-7">
           {items.map((item) => {
             const Icon = item.icon;
