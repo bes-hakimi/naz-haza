@@ -8,6 +8,7 @@ import ThemeToggle from "./ThemeToggle";
 import NavbarMenu from "./NavbarMenu";
 import AuthProfileButton from "./AuthProfileButton";
 import InstallAppButton from "@/src/components/pwa/InstallAppButton";
+import AdminPanelButton from "./AdminPanelButton";
 
 const Navbar = () => {
   const [show, setShow] = useState(true);
@@ -64,6 +65,7 @@ const Navbar = () => {
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3">
+            <AdminPanelButton />
             <InstallAppButton />
             <AuthProfileButton />
           </div>
