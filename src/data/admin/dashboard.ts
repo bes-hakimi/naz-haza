@@ -133,7 +133,7 @@ export const activityData: ActivityItem[] = [
     id: '1',
     type: 'order',
     title: 'سفارش جدید',
-    description: 'سفارش شماره ORD-1006 به مبلغ ۱,۲۵۰,۰۰۰ تومان ثبت شد',
+    description: 'سفارش شماره ORD-1006 به مبلغ ۱,۲۵۰,۰۰۰ $ ثبت شد',
     time: '۵ دقیقه پیش',
     isRead: false,
   },

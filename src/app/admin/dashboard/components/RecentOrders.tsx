@@ -11,7 +11,7 @@ interface RecentOrdersProps {
 
 export default function RecentOrders({ orders }: RecentOrdersProps) {
   const formatPrice = (price: number) => {
-    return price.toLocaleString('fa-IR') + ' تومان';
+    return price.toLocaleString('fa-IR') + ' $';
   };
 
   const getPaymentIcon = (method: string) => {

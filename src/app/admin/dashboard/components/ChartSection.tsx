@@ -51,7 +51,7 @@ export default function ChartSection({ data }: ChartSectionProps) {
   const getChartLabel = () => {
     switch (activeChart) {
       case 'sales':
-        return 'فروش (تومان)';
+        return 'فروش ($)';
       case 'orders':
         return 'تعداد سفارشات';
       case 'visitors':

@@ -10,7 +10,7 @@ interface TopProductsProps {
 
 export default function TopProducts({ products }: TopProductsProps) {
   const formatPrice = (price: number) => {
-    return price.toLocaleString('fa-IR') + ' تومان';
+    return price.toLocaleString('fa-IR') + ' $';
   };
 
   const formatRevenue = (revenue: number) => {
@@ -68,7 +68,7 @@ export default function TopProducts({ products }: TopProductsProps) {
         <div className="flex items-center justify-between text-sm">
           <span className="text-gray-500">مجموع درآمد</span>
           <span className="font-semibold text-gray-800">
-            {formatRevenue(products.reduce((sum, p) => sum + p.revenue, 0))} تومان
+            {formatRevenue(products.reduce((sum, p) => sum + p.revenue, 0))} $
           </span>
         </div>
       </div>
