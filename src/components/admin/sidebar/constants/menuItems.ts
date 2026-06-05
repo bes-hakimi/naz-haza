@@ -18,11 +18,10 @@ export interface MenuItem {
 
 export const menuItems: MenuItem[] = [
   { title: 'داشبورد', path: '/admin', icon: FiHome },
-  { title: 'سفارشات', path: '/admin/orders', icon: FiClipboard },
+  { title: 'سفارشات', path: '/admin/orders/list', icon: FiClipboard },
   { title: 'محصولات', path: '/admin/product/list', icon: FiShoppingBag },
   { title: 'دسته‌بندی‌ها', path: '/admin/categories/list', icon: FiTag },
-  { title: 'کاربران', path: '/admin/users', icon: FiUsers },
-  { title: 'گزارشات', path: '/admin/reports', icon: FiBarChart2 },
-  { title: 'پیام‌ها', path: '/admin/messages', icon: FiMessageSquare },
-  { title: 'تنظیمات', path: '/admin/settings', icon: FiSettings },
+  { title: 'کاربران', path: '/admin/users/list', icon: FiUsers },
+  { title: 'گزارشات', path: '/admin/report', icon: FiBarChart2 },
+  { title: 'پیام‌ها', path: '/admin/messages/list', icon: FiMessageSquare },
 ];

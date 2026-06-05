@@ -1,0 +1,107 @@
+// src/app/admin/messages/data/message.data.ts
+import { Message, MessageSummary } from '@/src/types/admin/messages/message';
+
+export const messagesData: Message[] = [
+  {
+    id: '1',
+    name: 'احمد رضایی',
+    email: 'ahmad.rezaei@example.com',
+    phone: '+93 78 123 4567',
+    subject: 'سوال در مورد روش ارسال',
+    message: 'سلام، میخواستم بپرسم روش ارسال به هرات چند روز طول میکشد؟ آیا امکان ارسال فوری هم دارید؟',
+    status: 'unread',
+    priority: 'high',
+    createdAt: '۲۰۲۴-۰۱-۱۵ ۱۰:۳۰',
+    ipAddress: '192.168.1.1',
+    userAgent: 'Chrome/120.0.0.0 - Windows',
+  },
+  {
+    id: '2',
+    name: 'فاطمه حسینی',
+    email: 'fatima.hosseini@example.com',
+    phone: '+93 79 234 5678',
+    subject: 'درخواست برگشت کالا',
+    message: 'سلام، من یک کیف خریداری کردم اما اندازه آن مناسب من نیست. چگونه میتوانم آن را برگشت بدهم؟',
+    status: 'read',
+    priority: 'medium',
+    createdAt: '۲۰۲۴-۰۱-۱۴ ۱۴:۲۰',
+    repliedAt: '۲۰۲۴-۰۱-۱۴ ۱۶:۰۰',
+    ipAddress: '192.168.1.2',
+    userAgent: 'Safari/17.0 - Mac',
+  },
+  {
+    id: '3',
+    name: 'محمد کریمی',
+    email: 'mohammad.karimi@example.com',
+    phone: '+93 78 345 6789',
+    subject: 'تخفیف ویژه برای خرید عمده',
+    message: 'سلام، ما یک فروشگاه داریم و میخواهیم محصولات شما را به صورت عمده خریداری کنیم. آیا تخفیف ویژه دارید؟',
+    status: 'replied',
+    priority: 'high',
+    createdAt: '۲۰۲۴-۰۱-۱۳ ۰۹:۱۵',
+    repliedAt: '۲۰۲۴-۰۱-۱۳ ۱۱:۳۰',
+    ipAddress: '192.168.1.3',
+    userAgent: 'Firefox/121.0 - Windows',
+  },
+  {
+    id: '4',
+    name: 'نسیم احمدی',
+    email: 'nasim.ahmadi@example.com',
+    phone: '+93 79 456 7890',
+    subject: 'مشکل در پرداخت آنلاین',
+    message: 'سلام، چند بار تلاش کردم پرداخت کنم اما موفق نشدم. کارت من مشکل دارد یا سایت؟',
+    status: 'unread',
+    priority: 'high',
+    createdAt: '۲۰۲۴-۰۱-۱۲ ۱۸:۴۵',
+    ipAddress: '192.168.1.4',
+    userAgent: 'Chrome/120.0.0.0 - Android',
+  },
+  {
+    id: '5',
+    name: 'رحیم الله عارفی',
+    email: 'rahim.arefi@example.com',
+    phone: '+93 78 567 8901',
+    subject: 'تشکر از خدمات خوبتان',
+    message: 'سلام، میخواستم تشکر کنم بابت کیفیت خوب محصولات و ارسال سریع. حتما دوباره خرید خواهم کرد.',
+    status: 'read',
+    priority: 'low',
+    createdAt: '۲۰۲۴-۰۱-۱۱ ۱۱:۰۰',
+    ipAddress: '192.168.1.5',
+    userAgent: 'Safari/17.0 - iPhone',
+  },
+  {
+    id: '6',
+    name: 'New User',
+    email: 'spam@example.com',
+    phone: '+93 78 111 2222',
+    subject: 'Buy cheap products',
+    message: 'Get amazing deals on our website. Click here to visit.',
+    status: 'spam',
+    priority: 'low',
+    createdAt: '۲۰۲۴-۰۱-۱۰ ۰۳:۲۰',
+    ipAddress: '45.67.89.10',
+    userAgent: 'Unknown',
+  },
+];
+
+export const messageSummary: MessageSummary = {
+  total: messagesData.length,
+  unread: messagesData.filter(m => m.status === 'unread').length,
+  replied: messagesData.filter(m => m.status === 'replied').length,
+  spam: messagesData.filter(m => m.status === 'spam').length,
+};
+
+export const statusOptions = [
+  { label: 'همه', value: '' },
+  { label: 'نخوانده', value: 'unread' },
+  { label: 'خوانده شده', value: 'read' },
+  { label: 'پاسخ داده شده', value: 'replied' },
+  { label: 'اسپم', value: 'spam' },
+];
+
+export const priorityOptions = [
+  { label: 'همه', value: '' },
+  { label: 'بالا', value: 'high' },
+  { label: 'متوسط', value: 'medium' },
+  { label: 'پایین', value: 'low' },
+];
