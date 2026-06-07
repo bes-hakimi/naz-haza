@@ -12,7 +12,7 @@ export default function StatsCard({ data }: StatsCardProps) {
   const isPositive = data.changeType === 'increase';
 
   return (
-    <div className="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-shadow duration-200">
+    <div className="bg-white rounded-lg shadow-sm p-6 hover:shadow-md transition-shadow duration-200">
       <div className="flex items-center justify-between mb-4">
         <div className={`p-3 rounded-lg ${data.bgColor}`}>
           <data.icon className={`w-6 h-6 ${data.iconColor}`} />

@@ -58,7 +58,7 @@ const CustomSelect = ({
   };
 
   return (
-    <div ref={containerRef} className={clsx("relative", className)}>
+    <div ref={containerRef} className={clsx("relative")}>
       {label && (
         <label className="mb-1 md:mb-2 block text-xs md:text-sm font-medium text-gray-700 dark:text-gray-300">
           {label}
@@ -70,13 +70,16 @@ const CustomSelect = ({
         disabled={disabled}
         onClick={() => setIsOpen((prev) => !prev)}
         className={clsx(
-          "flex h-10 md:h-12 w-full items-center justify-between rounded-lg md:rounded-xl border dark:border-gray-600 bg-white dark:bg-gray-800 px-4 text-sm text-gray-800 dark:text-gray-300 shadow-sm transition",
+          "flex h-0 md:h-12 w-full items-center justify-between rounded-lg border dark:border-gray-600 bg-white dark:bg-gray-800 px-4 text-sm text-gray-800 dark:text-gray-300 shadow-sm transition",
           "focus:outline-none focus:ring-2 focus:ring-primary-500/20 dark:focus:ring-gray-500",
+
           disabled
             ? "cursor-not-allowed border-gray-200 bg-gray-100 text-gray-400"
             : "border-gray-200 hover:border-primary-400 dark:hover:border-gray-500",
+
           isOpen &&
-            "border-primary-500 dark:border-gray-800 ring-2 ring-primary-500/10"
+          "border-primary-500 dark:border-gray-800 ring-2 ring-primary-500/10",
+          className
         )}
       >
         <span className={clsx("truncate", !selectedOption && "text-gray-400")}>
@@ -93,7 +96,7 @@ const CustomSelect = ({
 
       <div
         className={clsx(
-          "absolute z-100 mt-2 w-full overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-xl transition-all duration-200",
+          "absolute z-100 mt-2 w-full overflow-hidden rounded-lg border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-xl transition-all duration-200",
           isOpen
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-1 opacity-0"

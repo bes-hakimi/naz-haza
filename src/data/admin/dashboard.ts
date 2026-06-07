@@ -125,7 +125,6 @@ export const topProductsData: ProductItem[] = [
   { id: '2', name: 'ساعت هوشمند', price: 3500000, sales: 187, revenue: 654500000, growth: 8.3 },
   { id: '3', name: 'عطر لوکس', price: 890000, sales: 156, revenue: 138840000, growth: -2.1 },
   { id: '4', name: 'هدست بی‌سیم', price: 2450000, sales: 98, revenue: 240100000, growth: 15.7 },
-  { id: '5', name: 'کفش اسپرت', price: 1890000, sales: 87, revenue: 164430000, growth: 5.4 },
 ];
 
 export const activityData: ActivityItem[] = [

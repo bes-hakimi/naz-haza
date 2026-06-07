@@ -51,6 +51,9 @@ export interface ChartData {
   visitors: number;
 }
 
+export type ChartType = 'sales' | 'orders' | 'visitors';
+export type ChartFilter = 'day' | 'week' | 'month' | 'year';
+
 export type OrderStatus = 'pending' | 'processing' | 'shipped' | 'delivered' | 'cancelled';
 
 export const orderStatusConfig: Record<OrderStatus, { label: string; color: string; bgColor: string }> = {
