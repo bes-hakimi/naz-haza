@@ -1,9 +1,9 @@
-// src/app/admin/layout.tsx
 'use client';
 
 import { useState } from 'react';
 import TopBar from '@/src/components/admin/topbar/TopBar';
 import Sidebar from '@/src/components/admin/sidebar/Sidebar';
+import MobileBottomNav from '@/src/components/admin/mobile-nav/MobileBottomNav';
 
 export default function AdminLayout({
   children,
@@ -14,18 +14,31 @@ export default function AdminLayout({
 
   return (
     <div className="min-h-screen bg-gray-100" dir="rtl">
-      {/* TopBar */}
-      <TopBar onMenuClick={() => setSidebarOpen(!sidebarOpen)} />
-      
-      {/* Sidebar + Main Content */}
-      <div className="flex pt-16">
+      <TopBar
+        onMenuClick={() => setSidebarOpen(!sidebarOpen)}
+      />
+
+      {/* Desktop Sidebar */}
+      <div className="hidden md:block">
         <Sidebar isOpen={sidebarOpen} />
-        
-        {/* Main Content */}
-        <main className={`flex-1 transition-all duration-300 ${sidebarOpen ? 'mr-64' : 'mr-0'} p-6`}>
-          {children}
-        </main>
       </div>
+
+      {/* Mobile Bottom Navigation */}
+      <MobileBottomNav />
+
+      {/* Main Content */}
+      <main
+        className={`
+          pt-20
+          p-4 md:p-6
+          pb-24
+          transition-all duration-300
+          md:pb-6 md:pt-20
+          ${sidebarOpen ? 'md:mr-64' : 'md:mr-0'}
+        `}
+      >
+        {children}
+      </main>
     </div>
   );
 }

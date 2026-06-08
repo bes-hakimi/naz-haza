@@ -1,4 +1,4 @@
-import { FiMenu } from "react-icons/fi";
+import { FiMenu } from 'react-icons/fi';
 
 interface SidebarToggleButtonProps {
   onClick: () => void;
@@ -10,7 +10,7 @@ export default function SidebarToggleButton({
   return (
     <button
       onClick={onClick}
-      className="p-2 rounded-lg hover:bg-gray-100 transition-colors"
+      className="flex p-2 rounded-lg hover:bg-gray-100 transition-colors"
     >
       <FiMenu className="w-5 h-5 text-gray-600" />
     </button>

@@ -70,7 +70,7 @@ const CustomSelect = ({
         disabled={disabled}
         onClick={() => setIsOpen((prev) => !prev)}
         className={clsx(
-          "flex h-0 md:h-12 w-full items-center justify-between rounded-lg border dark:border-gray-600 bg-white dark:bg-gray-800 px-4 text-sm text-gray-800 dark:text-gray-300 shadow-sm transition",
+          "flex h-10 md:h-12 w-full items-center justify-between rounded-lg border dark:border-gray-600 bg-white dark:bg-gray-800 px-4 text-sm text-gray-800 dark:text-gray-300 shadow-sm transition",
           "focus:outline-none focus:ring-2 focus:ring-primary-500/20 dark:focus:ring-gray-500",
 
           disabled
