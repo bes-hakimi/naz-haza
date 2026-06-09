@@ -34,7 +34,7 @@ export default function PageHeader({ title, description, icon, breadcrumbs, acti
       )}
 
       {/* کارت هدر */}
-      <div className="group relative overflow-hidden rounded-lg bg-white p-3 md:p-6 border border-gray-200">
+      <div className="group relative rounded-lg bg-white p-3 md:p-6 border border-gray-200">
         {/* افکت هور (Glow effect) */}
         <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
           <div className="absolute inset-0 bg-linear-to-r from-primary-500/5 to-secondary-500/5" />
@@ -44,7 +44,7 @@ export default function PageHeader({ title, description, icon, breadcrumbs, acti
           <div className="flex items-center gap-4">
             {/* آیکون */}
             {icon && (
-              <div className="hidden md:flex w-14 h-14 bg-linear-to-br from-primary-500 to-secondary-500 rounded-2xl items-center justify-center text-white shadow-lg shadow-primary-200">
+              <div className="hidden md:flex w-10 h-10 border border-primary-200  rounded-lg items-center justify-center text-primary-500">
                 {icon}
               </div>
             )}
@@ -54,7 +54,7 @@ export default function PageHeader({ title, description, icon, breadcrumbs, acti
                 {title}
               </h1>
               {description && (
-                <p className="text-gray-500 mt-1 text-sm">{description}</p>
+                <p className="text-gray-500 text-sm">{description}</p>
               )}
             </div>
           </div>

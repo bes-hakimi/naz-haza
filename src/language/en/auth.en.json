@@ -12,7 +12,8 @@
         "passwordPlaceholder": "Enter password",
         "button": "Sign In",
         "footerText": "Don't have an account?",
-        "footerLink": "Sign up"
+        "footerLink": "Sign up",
+        "googleButton":"Login with google"
       }
     },
 

@@ -15,10 +15,12 @@ import OrdersChart from './components/OrdersChart';
 import VisitorsChart from './components/VisitorsChart';
 import SalesChart from './components/SalesChart';
 import PageHeader from '@/src/components/admin/page-header/PageHeader';
+import DataLoading from '@/src/components/ui/DataLoading';
 
 export default function DashboardPage() {
   return (
     <div className="space-y-4">
+     
       {/* Header */}
       <PageHeader
         title="داشبورد مدیریت"

@@ -78,7 +78,7 @@ export default function ProductSEO({ seo, productTitle, onChange }: ProductSEOPr
             label="عنوان سئو (Meta Title)"
             value={seo.metaTitle}
             onChange={(e) => updateSEO('metaTitle', e.target.value)}
-            placeholder={`${productTitle} | فروشگاه شما`}
+            placeholder={`${productTitle} | گل یخ`}
           />
           <div className="flex justify-end mt-1">
             <span className="text-xs text-gray-400">

@@ -3,12 +3,11 @@
 
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { FiSearch, FiShoppingBag } from 'react-icons/fi';
+import { FiShoppingBag } from 'react-icons/fi';
 import OrdersTable from '../components/OrdersTable';
-import Button from '@/src/components/ui/Button';
-import Input from '@/src/components/ui/Input';
-import CustomSelect from '@/src/components/ui/CustomSelect';
 import PageHeader from '@/src/components/admin/page-header/PageHeader';
+import StatsCards from './components/StatsCards';
+import OrderFilters from './components/OrderFilters';
 import { ordersData, orderSummary, statusOptions, paymentMethodOptions } from '@/src/data/admin/orders/order';
 import type { Order } from '@/src/types/admin/orders/order';
 
@@ -49,12 +48,28 @@ export default function OrdersListPage() {
     setOrders(orders.map(o => o.id === id ? { ...o, status: newStatus } : o));
   };
 
+  const clearFilters = () => {
+    setSearch('');
+    setStatusFilter('');
+    setPaymentFilter('');
+  };
+
+  // داده‌های کارت‌های آمار
+  const statsCards = [
+    { label: 'کل سفارشات', value: orderSummary.totalOrders },
+    { label: 'مجموع فروش', value: formatCurrency(orderSummary.totalRevenue), color: 'success' },
+    { label: 'در انتظار', value: orderSummary.pendingOrders, color: 'warning' },
+    { label: 'تکمیل شده', value: orderSummary.completedOrders, color: 'success' },
+    { label: 'میانگین سفارش', value: formatCurrency(orderSummary.averageOrderValue), color: 'primary', prefix: '$' },
+  ];
+
   return (
     <div className="space-y-6" dir="rtl">
-      {/* PageHeader شیک */}
+      {/* PageHeader */}
       <PageHeader
         title="سفارشات"
         description="مدیریت سفارشات مشتریان"
+        icon={<FiShoppingBag className="w-5 h-5" />}
         breadcrumbs={[
           { label: 'داشبورد', href: '/admin/dashboard' },
           { label: 'سفارشات' }
@@ -62,58 +77,20 @@ export default function OrdersListPage() {
       />
 
       {/* کارت‌های آمار */}
-      <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">کل سفارشات</p>
-          <p className="text-2xl font-bold text-gray-800">{orderSummary.totalOrders}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">مجموع فروش</p>
-          <p className="text-2xl font-bold text-success-600">{formatCurrency(orderSummary.totalRevenue)}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">در انتظار</p>
-          <p className="text-2xl font-bold text-yellow-600">{orderSummary.pendingOrders}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">تکمیل شده</p>
-          <p className="text-2xl font-bold text-green-600">{orderSummary.completedOrders}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">میانگین سفارش</p>
-          <p className="text-2xl font-bold text-primary-600">{formatCurrency(orderSummary.averageOrderValue)}</p>
-        </div>
-      </div>
+      <StatsCards cards={statsCards} />
 
       {/* فیلترها */}
-      <div className="bg-white rounded-xl shadow-sm p-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-          <div className="relative">
-            <FiSearch className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400" />
-            <Input
-              placeholder="جستجوی سفارش، مشتری..."
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              className="pr-10"
-            />
-          </div>
-          <CustomSelect
-            value={statusFilter}
-            onChange={setStatusFilter}
-            options={statusOptions}
-            placeholder="همه وضعیت‌ها"
-          />
-          <CustomSelect
-            value={paymentFilter}
-            onChange={setPaymentFilter}
-            options={paymentMethodOptions}
-            placeholder="همه روش‌های پرداخت"
-          />
-          <Button variant="ghost" onClick={() => { setSearch(''); setStatusFilter(''); setPaymentFilter(''); }}>
-            پاک کردن فیلترها
-          </Button>
-        </div>
-      </div>
+      <OrderFilters
+        search={search}
+        onSearchChange={setSearch}
+        statusFilter={statusFilter}
+        onStatusChange={setStatusFilter}
+        paymentFilter={paymentFilter}
+        onPaymentChange={setPaymentFilter}
+        statusOptions={statusOptions}
+        paymentOptions={paymentMethodOptions}
+        onClearFilters={clearFilters}
+      />
 
       {/* جدول سفارشات */}
       <OrdersTable

@@ -8,6 +8,7 @@ export interface User {
   city: string;
   address: string;
   postalCode: string;
+  role: 'admin' | 'user' | 'manager';
   status: 'active' | 'inactive';
   avatar?: string;
   lastLogin: string;

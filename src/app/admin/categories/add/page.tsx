@@ -3,11 +3,13 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { FiTag } from 'react-icons/fi';
 import ImageUpload from '@/src/components/ui/FileUpload/ImageUpload';
 import type { UploadedFile } from '@/src/components/ui/FileUpload/types';
 import Input from '@/src/components/ui/Input';
 import Button from '@/src/components/ui/Button';
 import CustomSelect from '@/src/components/ui/CustomSelect';
+import PageHeader from '@/src/components/admin/page-header/PageHeader';
 import { getMainCategories } from '@/src/data/admin/categories/categories';
 
 interface CategoryFormData {
@@ -59,13 +61,18 @@ export default function AddCategoryPage() {
   };
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-800">افزودن دسته‌بندی جدید</h1>
-        <p className="text-gray-500 mt-1">
-          {formData.parentId ? 'افزودن زیردسته' : 'افزودن دسته‌بندی اصلی'}
-        </p>
-      </div>
+    <div className="space-y-6" dir="rtl">
+      {/* PageHeader */}
+      <PageHeader
+        title="افزودن دسته‌بندی جدید"
+        description={formData.parentId ? 'افزودن زیردسته جدید' : 'افزودن دسته‌بندی اصلی جدید'}
+        icon={<FiTag className="w-5 h-5" />}
+        breadcrumbs={[
+          { label: 'داشبورد', href: '/admin/dashboard' },
+          { label: 'دسته‌بندی‌ها', href: '/admin/categories' },
+          { label: 'افزودن دسته‌بندی' }
+        ]}
+      />
 
       <form onSubmit={handleSubmit} className="bg-white rounded-xl shadow-sm p-6 space-y-6">
         {/* نام دسته‌بندی */}
@@ -83,7 +90,7 @@ export default function AddCategoryPage() {
           value={formData.parentId || ''}
           onChange={(value) => setFormData({ ...formData, parentId: value })}
           options={[
-            { label: 'دسته‌بندی اصلی', value: '' },
+            { label: 'دسته‌بندی اصلی (بدون والد)', value: '' },
             ...mainCategories,
           ]}
         />

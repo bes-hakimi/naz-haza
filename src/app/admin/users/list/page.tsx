@@ -4,10 +4,12 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
-import { FiEye, FiUserX, FiTrash2 } from 'react-icons/fi';
+import { FiEye, FiUserX, FiTrash2, FiUsers } from 'react-icons/fi';
 import DataTable from '@/src/components/ui/DataTable';
 import type { Column } from '@/src/components/ui/DataTable/types';
-import Button from '@/src/components/ui/Button';
+import PageHeader from '@/src/components/admin/page-header/PageHeader';
+import StatsCards from '@/src/components/admin/stats/StatsCards';
+import UserFilters from './components/UserFilters';
 import { usersData, countries } from '@/src/data/admin/users/user';
 import type { User } from '@/src/types/admin/users/user';
 
@@ -21,9 +23,25 @@ const statusLabels = {
   inactive: 'غیرفعال',
 };
 
+const roleOptions = [
+  { label: 'همه نقش‌ها', value: '' },
+  { label: 'مدیر', value: 'admin' },
+  { label: 'مدیر فروش', value: 'manager' },
+  { label: 'کاربر', value: 'user' },
+];
+
+const statusFilterOptions = [
+  { label: 'همه وضعیت‌ها', value: '' },
+  { label: 'فعال', value: 'active' },
+  { label: 'غیرفعال', value: 'inactive' },
+];
+
 export default function UsersListPage() {
   const router = useRouter();
   const [users, setUsers] = useState<User[]>(usersData);
+  const [search, setSearch] = useState('');
+  const [roleFilter, setRoleFilter] = useState('');
+  const [statusFilter, setStatusFilter] = useState('');
 
   const getCountryName = (code: string) => {
     if (!code) return '-';
@@ -49,6 +67,29 @@ export default function UsersListPage() {
     if (!price && price !== 0) return '۰ $';
     return price.toLocaleString('fa-IR') + ' $';
   };
+
+  // فیلتر کردن کاربران
+  const filteredUsers = users.filter(user => {
+    let matches = true;
+    
+    if (search) {
+      matches = matches && (
+        user.name.toLowerCase().includes(search.toLowerCase()) ||
+        user.email.toLowerCase().includes(search.toLowerCase()) ||
+        user.phone.includes(search)
+      );
+    }
+    
+    if (roleFilter) {
+      matches = matches && user.role === roleFilter;
+    }
+    
+    if (statusFilter) {
+      matches = matches && user.status === statusFilter;
+    }
+    
+    return matches;
+  });
 
   const columns: Column<User>[] = [
     {
@@ -92,6 +133,26 @@ export default function UsersListPage() {
       render: (value: string) => (
         <span className="text-sm">{getCountryName(value)}</span>
       ),
+    },
+    {
+      key: 'role',
+      title: 'نقش',
+      sortable: true,
+      filterable: true,
+      filterType: 'select',
+      filterOptions: roleOptions.filter(opt => opt.value !== ''),
+      render: (value: string) => {
+        const roleLabels: Record<string, string> = {
+          admin: 'مدیر',
+          manager: 'مدیر فروش',
+          user: 'کاربر',
+        };
+        return (
+          <span className="inline-flex px-2 py-1 text-xs rounded-full bg-gray-100 text-gray-600">
+            {roleLabels[value] || value}
+          </span>
+        );
+      },
     },
     {
       key: 'ordersCount',
@@ -169,40 +230,55 @@ export default function UsersListPage() {
   const inactiveUsers = users.filter(u => u.status === 'inactive').length;
   const totalOrders = users.reduce((sum, u) => sum + (u.ordersCount || 0), 0);
 
+  const statsCards = [
+    { label: 'کل کاربران', value: totalUsers },
+    { label: 'کاربران فعال', value: activeUsers, color: 'success' as const },
+    { label: 'کاربران غیرفعال', value: inactiveUsers, color: 'error' as const },
+    { label: 'کل سفارشات', value: totalOrders, color: 'primary' as const },
+  ];
+
+  const clearFilters = () => {
+    setSearch('');
+    setRoleFilter('');
+    setStatusFilter('');
+  };
+
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-800">کاربران</h1>
-        <p className="text-gray-500 mt-1">مدیریت کاربران فروشگاه</p>
-      </div>
+    <div className="space-y-6" dir="rtl">
+      {/* PageHeader */}
+      <PageHeader
+        title="کاربران"
+        description="مدیریت کاربران فروشگاه"
+        icon={<FiUsers className="w-5 h-5" />}
+        breadcrumbs={[
+          { label: 'داشبورد', href: '/admin/dashboard' },
+          { label: 'کاربران' }
+        ]}
+      />
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">کل کاربران</p>
-          <p className="text-2xl font-bold text-gray-800">{totalUsers}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">کاربران فعال</p>
-          <p className="text-2xl font-bold text-success-600">{activeUsers}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">کاربران غیرفعال</p>
-          <p className="text-2xl font-bold text-gray-500">{inactiveUsers}</p>
-        </div>
-        <div className="bg-white rounded-xl shadow-sm p-4">
-          <p className="text-sm text-gray-500">کل سفارشات</p>
-          <p className="text-2xl font-bold text-primary-600">{totalOrders}</p>
-        </div>
-      </div>
+      {/* Stats Cards */}
+      <StatsCards cards={statsCards} />
 
+      {/* Filters */}
+      <UserFilters
+        search={search}
+        onSearchChange={setSearch}
+        roleFilter={roleFilter}
+        onRoleChange={setRoleFilter}
+        statusFilter={statusFilter}
+        onStatusChange={setStatusFilter}
+        roleOptions={roleOptions}
+        statusOptions={statusFilterOptions}
+        onClear={clearFilters}
+      />
+
+      {/* Data Table */}
       <DataTable
-        data={users}
+        data={filteredUsers}
         columns={columns}
         rowKey="id"
-        searchable
-        searchPlaceholder="جستجوی کاربران..."
-        searchFields={['name', 'email', 'phone']}
-        filterable
+        searchable={false}
+        filterable={false}
         sortable
         pagination
         pageSize={10}

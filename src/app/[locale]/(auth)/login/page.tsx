@@ -29,6 +29,7 @@ export default async function LoginPage({
           button: t("form.button"),
           footerText: t("form.footerText"),
           footerLink: t("form.footerLink"),
+          googleButton:t("form.googleButton")
         }}
       />
     </AuthCard>

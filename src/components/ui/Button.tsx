@@ -93,7 +93,7 @@ const Button: React.FC<ButtonProps> = ({
         sizes[size],
         fullWidth && "w-full",
         (disabled || loading) && "opacity-50 cursor-not-allowed",
-        "active:scale-95", // 👈 حس کلیک حرفه‌ای
+        "active:scale-95", 
         className
       )}
       disabled={disabled || loading}

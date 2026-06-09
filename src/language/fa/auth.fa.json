@@ -11,7 +11,8 @@
         "passwordPlaceholder": "رمز عبور خود را وارد کنید",
         "button": "ورود",
         "footerText": "حساب ندارید؟",
-        "footerLink": "ثبت نام"
+        "footerLink": "ثبت نام",
+        "googleButton": "ورود با گوگل"
       }
     },
     "signup": {

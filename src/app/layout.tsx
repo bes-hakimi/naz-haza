@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata = {
   manifest: "/favicon/manifest.webmanifest",
-  title: "فروشگاه شما",
+  title: "گل یخ",
   description: "بهترین فروشگاه آنلاین",
 };
 
