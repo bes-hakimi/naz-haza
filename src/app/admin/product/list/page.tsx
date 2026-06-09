@@ -9,6 +9,7 @@ import { FiPlus, FiEdit2, FiTrash2, FiEye, FiCopy, FiPackage } from 'react-icons
 import DataTable from '@/src/components/ui/DataTable';
 import type { Column } from '@/src/components/ui/DataTable/types';
 import Button from '@/src/components/ui/Button';
+import PageHeader from '@/src/components/admin/page-header/PageHeader';
 import { productsData, categoriesForFilter } from '@/src/data/admin/product/list';
 import type { Product } from '@/src/types/admin/product/list';
 
@@ -36,7 +37,6 @@ export default function ProductsListPage() {
   const [loading, setLoading] = useState(false);
   const [selectedRowKeys, setSelectedRowKeys] = useState<string[]>([]);
 
-  // تابع فرمت قیمت با بررسی کامل
   const formatPrice = (price: number | undefined | null) => {
     if (price === undefined || price === null) return '۰ $';
     return price.toLocaleString('fa-IR') + ' $';
@@ -81,7 +81,6 @@ export default function ProductsListPage() {
     ));
   };
 
-  // تعریف ستون‌های جدول
   const columns: Column<Product>[] = [
     {
       key: 'image',
@@ -195,19 +194,18 @@ export default function ProductsListPage() {
     },
   ];
 
-  // اکشن‌های جدول
   const actions = [
     {
       key: 'details',
       label: 'جزئیات',
       icon: <FiEye className="w-4 h-4" />,
-      onClick: (record: Product) => router.push(`/admin/products/${record.id}/details`),
+      onClick: (record: Product) => router.push(`/admin/product/${record.id}/details`),
     },
     {
       key: 'edit',
       label: 'ویرایش',
       icon: <FiEdit2 className="w-4 h-4" />,
-      onClick: (record: Product) => router.push(`/admin/products/${record.id}/edit`),
+      onClick: (record: Product) => router.push(`/admin/product/${record.id}/edit`),
     },
     {
       key: 'duplicate',
@@ -226,29 +224,30 @@ export default function ProductsListPage() {
 
   return (
     <div className="space-y-6">
-      {/* هدر */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-gray-800">محصولات</h1>
-          <p className="text-gray-500 mt-1">مدیریت محصولات فروشگاه</p>
-        </div>
-        <div className="flex items-center gap-3">
-          {selectedRowKeys.length > 0 && (
-            <Button
-              variant="error"
-              onClick={handleDeleteMultiple}
-            >
-              حذف انتخابی ({selectedRowKeys.length})
-            </Button>
-          )}
-          <Link href="/admin/product/add">
-            <Button variant="primary">
-              <FiPlus className="ml-2 w-4 h-4" />
-              محصول جدید
-            </Button>
-          </Link>
-        </div>
-      </div>
+      {/* PageHeader جدید و شیک */}
+      <PageHeader
+        title="محصولات"
+        description="مدیریت محصولات فروشگاه"
+        breadcrumbs={[
+          { label: 'داشبورد', href: '/admin/dashboard' },
+          { label: 'محصولات' }
+        ]}
+        actions={
+          <div className="flex items-center gap-2">
+            {selectedRowKeys.length > 0 && (
+              <Button variant="error" size="sm" onClick={handleDeleteMultiple}>
+                حذف انتخابی ({selectedRowKeys.length})
+              </Button>
+            )}
+            <Link href="/admin/product/add">
+              <Button variant="primary" size="sm">
+                <FiPlus className="ml-1 w-4 h-4" />
+                محصول جدید
+              </Button>
+            </Link>
+          </div>
+        }
+      />
 
       {/* آمار سریع */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">

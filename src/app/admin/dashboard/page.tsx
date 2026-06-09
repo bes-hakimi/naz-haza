@@ -10,20 +10,20 @@ import {
   recentOrdersData,
   topProductsData,
   activityData,
-  chartData,
 } from '@/src/data/admin/dashboard';
 import OrdersChart from './components/OrdersChart';
 import VisitorsChart from './components/VisitorsChart';
 import SalesChart from './components/SalesChart';
+import PageHeader from '@/src/components/admin/page-header/PageHeader';
 
 export default function DashboardPage() {
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       {/* Header */}
-      <div>
-        <h2 className="text-2xl font-bold text-gray-800">داشبورد مدیریت</h2>
-        <p className="text-gray-500 mt-1">به پنل مدیریت خوش آمدید</p>
-      </div>
+      <PageHeader
+        title="داشبورد مدیریت"
+        description="به پنل مدیریت خوش آمدید"
+      />
 
       {/* Stats Cards Grid */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

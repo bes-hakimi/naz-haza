@@ -19,7 +19,7 @@ export default function StatsCard({ data }: StatsCardProps) {
         </div>
         <div className="text-right">
           <p className="text-xs text-gray-500">{data.title}</p>
-          <p className="text-2xl font-bold text-gray-800 mt-1">{data.value}</p>
+          <p className="text-xl font-bold text-gray-800 mt-1">{data.value}</p>
         </div>
       </div>
       

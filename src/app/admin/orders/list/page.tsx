@@ -3,11 +3,12 @@
 
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { FiSearch } from 'react-icons/fi';
+import { FiSearch, FiShoppingBag } from 'react-icons/fi';
 import OrdersTable from '../components/OrdersTable';
 import Button from '@/src/components/ui/Button';
 import Input from '@/src/components/ui/Input';
 import CustomSelect from '@/src/components/ui/CustomSelect';
+import PageHeader from '@/src/components/admin/page-header/PageHeader';
 import { ordersData, orderSummary, statusOptions, paymentMethodOptions } from '@/src/data/admin/orders/order';
 import type { Order } from '@/src/types/admin/orders/order';
 
@@ -50,10 +51,15 @@ export default function OrdersListPage() {
 
   return (
     <div className="space-y-6" dir="rtl">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-800">سفارشات</h1>
-        <p className="text-gray-500 mt-1">مدیریت سفارشات مشتریان</p>
-      </div>
+      {/* PageHeader شیک */}
+      <PageHeader
+        title="سفارشات"
+        description="مدیریت سفارشات مشتریان"
+        breadcrumbs={[
+          { label: 'داشبورد', href: '/admin/dashboard' },
+          { label: 'سفارشات' }
+        ]}
+      />
 
       {/* کارت‌های آمار */}
       <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
