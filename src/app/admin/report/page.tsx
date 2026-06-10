@@ -45,7 +45,7 @@ export default function ReportsPage() {
   }, [period]);
 
   const formatCurrency = (amount: number) => {
-    return amount.toLocaleString('fa-IR') + ' تومان';
+    return amount.toLocaleString('fa-IR') + ' $';
   };
 
   if (loading) {

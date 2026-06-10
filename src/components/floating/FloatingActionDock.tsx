@@ -31,17 +31,17 @@ const FloatingActionDock = ({
       <div className="relative">
         <div
           className={clsx(
-            "relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-xl border border-white/20 bg-linear-to-br text-white shadow-[0_20px_60px_rgba(0,0,0,0.25)] backdrop-blur-xl transition-all duration-500 group-hover:h-18 group-hover:w-20",
+            "relative flex h-14 w-14 items-center justify-center overflow-hidden rounded-xl border border-primary-700 text-white backdrop-blur-xl transition-all duration-500 group-hover:h-15 group-hover:w-16",
             accentClassName
           )}
         >
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.35),transparent_45%)]" />
-          <div className="relative z-10 transition-transform duration-500 group-hover:scale-110">
+          <div className="absolute inset-0 bg-primary-500" />
+          <div className="relative z-10 transition-transform duration-500 group-hover:scale-105">
             {icon}
           </div>
         </div>
 
-        <div className="absolute -right-1 -top-1 flex h-7 min-w-7 items-center justify-center rounded-full border-2 border-white bg-gray-950 px-2 text-xs font-bold text-white shadow-lg">
+        <div className="absolute -right-2 -top-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-primary-500 px-2 text-xs font-bold text-white shadow-lg">
           {count}
         </div>
 

@@ -5,7 +5,7 @@ const FooterBottom = () => {
 
   return (
     <div className="border-t border-gray-800 py-4 text-center text-sm text-gray-500">
-      © {new Date().getFullYear()} Gull Yakh. {t("rights")}
+      © {new Date().getFullYear()} Naz Haza. {t("rights")}
     </div>
   );
 };

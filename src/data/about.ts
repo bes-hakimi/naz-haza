@@ -66,8 +66,8 @@ export const aboutValues: AboutValue[] = [
       fa: "فضای صمیمی",
     },
     description: {
-      en: "Gull Yakh is more than a restaurant. It is a warm place for family, friends, and meaningful moments.",
-      fa: "گل یخ فقط یک رستورانت نیست؛ فضایی گرم و صمیمی برای خانواده، دوستان و لحظه‌های شیرین است.",
+      en: "Naz Haza is more than a restaurant. It is a warm place for family, friends, and meaningful moments.",
+      fa: "ناز هازا فقط یک رستورانت نیست؛ فضایی گرم و صمیمی برای خانواده، دوستان و لحظه‌های شیرین است.",
     },
   },
 ];

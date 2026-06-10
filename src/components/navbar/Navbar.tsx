@@ -9,6 +9,7 @@ import NavbarMenu from "./NavbarMenu";
 import AuthProfileButton from "./AuthProfileButton";
 import InstallAppButton from "@/src/components/pwa/InstallAppButton";
 import AdminPanelButton from "./AdminPanelButton";
+import Logo from "../ui/logo/logo";
 
 const Navbar = () => {
   const [show, setShow] = useState(true);
@@ -45,14 +46,7 @@ const Navbar = () => {
       <div className="mx-auto w-[92%]">
         <div className="flex h-14 items-center justify-between md:h-20">
           <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
-            <Image
-              src="/images/logo/logo.png"
-              alt="Gull Yakh logo"
-              width={60}
-              height={48}
-              priority
-              className="h-auto w-10 sm:w-12 md:w-14 lg:w-16"
-            />
+            <Logo />
 
             <div className="hidden md:flex items-center gap-3">
               <LangSwitcher />

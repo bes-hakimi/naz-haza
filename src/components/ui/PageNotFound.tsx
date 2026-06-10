@@ -49,7 +49,7 @@ export default function PageNotFound() {
 
         {/* فوتر */}
         <p className="mt-8 text-xs text-gray-400">
-          گل یخ | همه حقوق محفوظ است
+          ناز هازا | همه حقوق محفوظ است
         </p>
       </div>
     </div>
