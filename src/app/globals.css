@@ -110,7 +110,6 @@
 .marquee-content {
   display: flex;
   flex-shrink: 0;
-  gap: 1rem;
 }
 
 @keyframes scroll {

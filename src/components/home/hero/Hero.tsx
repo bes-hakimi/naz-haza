@@ -16,7 +16,7 @@ const Hero = () => {
         className="absolute inset-0"
       >
         <Image
-          src="/images/hero/hero.jpg"
+          src="/images/hero/hero-1.png"
           alt="Hero background"
           fill
           className="object-cover"
@@ -25,22 +25,8 @@ const Hero = () => {
       </motion.div>
 
       {/* Cinematic overlays */}
-      <div className="absolute inset-0 bg-black/50" />
-      <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
-
-      {/* Floating lights */}
-      <motion.div
-        className="absolute w-96 h-96 bg-orange-500/20 blur-3xl rounded-full -top-25 -left-25"
-        animate={{ y: [0, 40, 0] }}
-        transition={{ duration: 8, repeat: Infinity }}
-      />
-
-      <motion.div
-        className="absolute w-120 h-125 bg-yellow-400/10 blur-3xl rounded-full -bottom-37 -right-37"
-        animate={{ y: [0, -50, 0] }}
-        transition={{ duration: 10, repeat: Infinity }}
-      />
-
+      <div className="absolute inset-0 bg-black/10" />
+      <div className="absolute inset-0 bg-linear-to-t from-primary-500/60 to-transparent" />
       {/* Content */}
       <HeroContent />
     </section>

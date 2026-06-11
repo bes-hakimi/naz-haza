@@ -18,6 +18,7 @@ export default function Logo() {
       width={80}
       height={48}
       priority
+      className="w-8 md:w-16"
     />
   );
 }

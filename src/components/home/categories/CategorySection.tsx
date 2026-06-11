@@ -20,9 +20,9 @@ const CategorySection = () => {
         {/* fade right */}
         <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-16 bg-linear-to-l from-white to-transparent dark:from-black" />
 
-        <div className="marquee" dir="ltr">
-          <div className="marquee-track">
-            <div className="marquee-content">
+        <div className="marquee " dir="ltr">
+          <div className="marquee-track gap-4">
+            <div className="marquee-content gap-4">
               {categories.map((cat) => (
                 <div
                   key={cat.id}

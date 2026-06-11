@@ -5,7 +5,7 @@ import Link from "next/link";
 import { NAVBAR_ITEMS } from "@/src/components/navbar/constant/navbar";
 
 const FooterLinks = () => {
-  const t = useTranslations("Navbar");
+  const t = useTranslations("Footer");
 
   return (
     <div>
