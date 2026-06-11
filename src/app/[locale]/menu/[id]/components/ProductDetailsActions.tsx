@@ -3,7 +3,7 @@
 
 import { Heart, ShoppingCart } from "lucide-react";
 import Button from "@/src/components/ui/Button";
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 import { useCart } from "@/src/context/CartContext";
 import { useWishlist } from "@/src/context/WishlistContext";
 

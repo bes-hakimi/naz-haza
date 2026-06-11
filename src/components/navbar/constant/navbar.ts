@@ -4,7 +4,7 @@ export const NAVBAR_ITEMS = [
     href: "/",
   },
   {
-    key: "menu",
+    key: "shop",
     href: "/menu",
   },
   {

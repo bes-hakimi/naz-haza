@@ -4,33 +4,33 @@
   },
   "Navbar": {
     "home": "Home",
-    "menu": "Menu",
+    "shop": "Shop",
     "about": "About",
     "contact": "Contact"
   },
   "Hero": {
     "title": "Welcome to Naz Haza",
-    "subtitle": "Taste the best traditional Afghan food in Kabul",
-    "button": "View Menu"
+    "subtitle": "Discover authentic Hazara & Afghan clothing, silver jewelry, and Khojeri gemstones",
+    "button": "Shop Now"
   },
   "category": {
-    "categories": "Categories"
+    "categories": "Shop by Category"
   },
   "Sections": {
-    "newDrinks": "New Drinks",
-    "newFoods": "New Foods"
+    "newProducts": "New Arrivals",
+    "popularProducts": "Popular Products"
   },
   "whyChooseUs": {
-    "whyChooseUs": "Why Choose Us",
-    "whyChooseUsDesc": "We provide the best dining experience with quality, speed, and tradition."
+    "whyChooseUs": "Why Choose Naz Haza",
+    "whyChooseUsDesc": "Authentic craftsmanship, high-quality materials, and designs that honor Hazara and Afghan heritage."
   },
   "gallery": {
     "gallery": "Our Gallery",
-    "galleryDesc": "Take a look at our delicious food and cozy restaurant atmosphere."
+    "galleryDesc": "Explore our collection of traditional clothing, silver jewelry, and handcrafted gemstones."
   },
   "testimonials": {
     "testimonials": "What Our Customers Say",
-    "testimonialsDesc": "Real feedback from our happy customers who love our food and service."
+    "testimonialsDesc": "Real feedback from customers who love our authentic products and service."
   },
   "Contact": {
     "title": "Contact Us",
@@ -46,7 +46,7 @@
     "hours": "Open daily"
   },
   "Footer": {
-    "description": "Experience authentic Afghan cuisine made with love and tradition.",
+    "description": "Discover authentic Hazara and Afghan clothing, silver jewelry, and Khojeri gemstones. Each piece tells a story of heritage and craftsmanship.",
     "quickLinks": "Quick Links",
     "contact": "Contact",
     "rights": "All rights reserved."

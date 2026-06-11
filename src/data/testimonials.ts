@@ -3,42 +3,42 @@ import { Testimonial } from "@/src/types/testimonials";
 export const testimonials: Testimonial[] = [
   {
     id: "1",
-    name: "Ahmad Khan",
+    name: "Fatima Karimi",
     role: {
-      en: "Regular Customer",
-      fa: "مشتری ثابت",
+      en: "Loyal Customer",
+      fa: "مشتری وفادار",
     },
     message: {
-      en: "The best Afghan food I have ever tasted. The kabab is perfectly grilled and the service is amazing. I always come back with my family.",
-      fa: "بهترین غذای افغانی که تا حالا خورده‌ام. کباب‌ها عالی پخته شده‌اند و خدمات بسیار خوب است. همیشه با خانواده‌ام اینجا می‌آیم.",
+      en: "I bought a traditional Hazara dress and silver necklace for my sister's wedding. The quality is amazing and the embroidery is gorgeous. Highly recommend Naz Haza!",
+      fa: "برای عروسی خواهرم یک لباس هزارگی سنتی و گردنبند نقره خریدم. کیفیت فوق‌العاده است و گلدوزی بسیار زیبا. ناز هازا را به شدت توصیه می‌کنم!",
     },
     rating: 5,
     image: "/images/users/user-1.jpg",
   },
   {
     id: "2",
-    name: "Fatima Noor",
+    name: "Mohammad Reza",
     role: {
-      en: "Food Blogger",
-      fa: "بلاگر غذا",
+      en: "Jewelry Collector",
+      fa: "کلکسیونر جواهرات",
     },
     message: {
-      en: "Beautiful atmosphere and delicious food. I especially love their mantu and fresh drinks. Highly recommended for everyone in Kabul.",
-      fa: "فضای بسیار زیبا و غذای خوشمزه. مخصوصاً منتو و نوشیدنی‌های تازه‌شان را خیلی دوست دارم. به همه در کابل پیشنهاد می‌کنم.",
+      en: "The silver jewelry from Naz Haza is authentic and handcrafted beautifully. I bought a turquoise bracelet and the details are perfect. Will definitely buy again.",
+      fa: "جواهرات نقره ناز هازا اصیل و دست‌ساخت زیبایی هستند. یک دستبند فیروزه خریدم و جزییات آن عالی است. قطعاً دوباره خرید خواهم کرد.",
     },
     rating: 5,
     image: "/images/users/user-2.jpg",
   },
   {
     id: "3",
-    name: "John Smith",
+    name: "Sara Hussaini",
     role: {
-      en: "Tourist",
-      fa: "گردشگر",
+      en: "Fashion Designer",
+      fa: "طراح لباس",
     },
     message: {
-      en: "As a visitor to Kabul, I was impressed by the authentic taste and hospitality. This restaurant is truly a hidden gem.",
-      fa: "به عنوان یک گردشگر در کابل، از طعم اصیل و مهمان‌نوازی بسیار تحت تأثیر قرار گرفتم. این رستوران واقعاً یک جواهر پنهان است.",
+      en: "I love the traditional Hazara embroidery and modern designs. The fabric quality is excellent and shipping was fast. Naz Haza is my go-to for Afghan clothing.",
+      fa: "عاشق گلدوزی سنتی هزارگی و طرح‌های مدرن هستم. کیفیت پارچه عالی و ارسال سریع بود. ناز هازا اولین انتخاب من برای لباس‌های افغانی است.",
     },
     rating: 5,
     image: "/images/users/user-3.jpg",

@@ -30,7 +30,7 @@ const CategoryCard = ({ category, onClick }: Props) => {
 
       {/* Text */}
       <div className="absolute bottom-2 left-2 md:bottom-3 md:left-3 text-white">
-        <h3 className="text-sm md:text-lg font-bold">
+        <h3 className="text-sm md:text-base font-bold">
           {category.title[locale]}
         </h3>
       </div>

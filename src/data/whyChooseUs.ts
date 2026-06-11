@@ -4,49 +4,49 @@ export const whyChooseUs: WhyFeature[] = [
   {
     id: "1",
     title: {
-      en: "Fresh Ingredients",
-      fa: "مواد تازه",
+      en: "Authentic Craftsmanship",
+      fa: "صنایع‌دستی اصیل",
     },
     description: {
-      en: "We use only fresh and high-quality ingredients sourced daily to ensure the best taste and health for our customers.",
-      fa: "ما فقط از مواد تازه و باکیفیت استفاده می‌کنیم که روزانه تهیه می‌شوند تا بهترین طعم و سلامت را برای مشتریان فراهم کنیم.",
+      en: "Each piece is handcrafted by skilled artisans using traditional Hazara and Afghan techniques passed down through generations.",
+      fa: "هر قطعه توسط صنعتگران ماهر با استفاده از تکنیک‌های سنتی هزارگی و افغانی که نسل به نسل منتقل شده، دست‌ساخت است.",
     },
-    icon: "leaf",
+    icon: "gem",
   },
   {
     id: "2",
     title: {
-      en: "Traditional Recipes",
-      fa: "رسپی‌های سنتی",
+      en: "High Quality Materials",
+      fa: "مواد با کیفیت بالا",
     },
     description: {
-      en: "Our dishes are prepared using authentic Afghan traditional recipes passed down through generations.",
-      fa: "غذاهای ما با استفاده از دستورهای سنتی و اصیل افغانی تهیه می‌شوند که نسل به نسل منتقل شده‌اند.",
+      en: "We use only premium quality silver, natural gemstones, and authentic fabrics to ensure durability and beauty.",
+      fa: "ما فقط از نقره با کیفیت بالا، سنگ‌های قیمتی طبیعی و پارچه‌های اصیل استفاده می‌کنیم تا دوام و زیبایی را تضمین کنیم.",
     },
-    icon: "book-open",
+    icon: "diamond",
   },
   {
     id: "3",
     title: {
-      en: "Fast Service",
-      fa: "سرویس سریع",
+      en: "Unique Designs",
+      fa: "طرح‌های منحصربه‌فرد",
     },
     description: {
-      en: "We ensure quick and efficient service so you can enjoy your meal without long waiting times.",
-      fa: "ما سرویس سریع و منظم ارائه می‌دهیم تا بدون انتظار طولانی از غذای خود لذت ببرید.",
+      en: "Our collections feature exclusive designs that honor Hazara and Afghan heritage while embracing modern elegance.",
+      fa: "مجموعه‌های ما دارای طرح‌های اختصاصی هستند که میراث هزارگی و افغانی را گرامی می‌دارند و در عین حال زیبایی مدرن را پذیرفته‌اند.",
     },
-    icon: "timer",
+    icon: "sparkles",
   },
   {
     id: "4",
     title: {
-      en: "Clean & Hygienic",
-      fa: "تمیز و بهداشتی",
+      en: "Heritage & Tradition",
+      fa: "میراث و سنت",
     },
     description: {
-      en: "We maintain strict hygiene standards in food preparation and restaurant environment.",
-      fa: "ما استانداردهای سختگیرانه بهداشتی را در تهیه غذا و محیط رستوران رعایت می‌کنیم.",
+      en: "Every product tells a story of cultural heritage, preserving the rich history of Hazara and Afghan artistry.",
+      fa: "هر محصول داستانی از میراث فرهنگی را روایت می‌کند و تاریخ غنی هنر هزارگی و افغانی را حفظ می‌نماید.",
     },
-    icon: "shield-check",
+    icon: "landmark",
   },
 ];

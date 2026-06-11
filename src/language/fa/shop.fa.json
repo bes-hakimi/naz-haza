@@ -1,0 +1,46 @@
+{
+  "shop": {
+    "badge": "مجموعه ناز هازا",
+    "title": "لباس‌های سنتی هزارگی و افغانی",
+    "description": "کشف کنید لباس‌های اصیل هزارگی و افغانی، جواهرات نقره و غجیری را. هر قطعه داستانی از میراث و هنر را روایت می‌کند.",
+    "filters": {
+      "title": "فیلتر محصولات",
+      "search": "جستجو",
+      "searchPlaceholder": "جستجو در لباس، جواهرات یا اکسسوری...",
+      "type": "نوع محصول",
+      "category": "دسته‌بندی",
+      "sort": "مرتب‌سازی",
+      "onlyNew": "فقط محصولات جدید",
+      "allCategories": "همه دسته‌بندی‌ها",
+      "categories": {
+        "Women's Clothing": "لباس زنانه",
+        "Men's Clothing": "لباس مردانه",
+        "Children's Clothing": "لباس کودک",
+        "Silver Jewelry": "جواهرات نقره",
+        "Khojeri (Gemstones)": "غجیری (سنگ‌های قیمتی)",
+        "Accessories": "اکسسوری"
+      },
+      "types": {
+        "all": "همه",
+        "clothing": "لباس",
+        "jewelry": "جواهرات",
+        "accessories": "اکسسوری"
+      },
+      "sortOptions": {
+        "default": "پیش‌فرض",
+        "priceLow": "قیمت: از کم به زیاد",
+        "priceHigh": "قیمت: از زیاد به کم",
+        "newest": "جدیدترین"
+      }
+    },
+    "results": "{count} محصول پیدا شد",
+    "empty": {
+      "title": "محصولی پیدا نشد",
+      "description": "لطفاً فیلترها یا متن جستجو را تغییر دهید."
+    }
+  },
+  "ProductCard": {
+    "viewDetails": "مشاهده جزئیات",
+    "addToCart": "افزودن به سبد خرید"
+  }
+}

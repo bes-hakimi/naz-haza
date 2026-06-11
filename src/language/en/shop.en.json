@@ -1,0 +1,46 @@
+{
+  "shop": {
+    "badge": "Naz Haza Collection",
+    "title": "Traditional Hazara & Afghan Clothing",
+    "description": "Discover authentic Hazara and Afghan clothing, silver jewelry, and Khojeri gemstones. Each piece tells a story of heritage and craftsmanship.",
+    "filters": {
+      "title": "Filter Products",
+      "search": "Search",
+      "searchPlaceholder": "Search clothing, jewelry or accessories...",
+      "type": "Product Type",
+      "category": "Category",
+      "sort": "Sort",
+      "onlyNew": "Only new arrivals",
+      "allCategories": "All categories",
+      "categories": {
+        "Women's Clothing": "Women's Clothing",
+        "Men's Clothing": "Men's Clothing",
+        "Children's Clothing": "Children's Clothing",
+        "Silver Jewelry": "Silver Jewelry",
+        "Khojeri (Gemstones)": "Khojeri (Gemstones)",
+        "Accessories": "Accessories"
+      },
+      "types": {
+        "all": "All",
+        "clothing": "Clothing",
+        "jewelry": "Jewelry",
+        "accessories": "Accessories"
+      },
+      "sortOptions": {
+        "default": "Default",
+        "priceLow": "Price: Low to High",
+        "priceHigh": "Price: High to Low",
+        "newest": "Newest First"
+      }
+    },
+    "results": "{count} products found",
+    "empty": {
+      "title": "No products found",
+      "description": "Try changing the filters or search text."
+    }
+  },
+  "ProductCard": {
+    "viewDetails": "View Details",
+    "addToCart": "Add to Cart"
+  }
+}

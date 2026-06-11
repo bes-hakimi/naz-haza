@@ -3,50 +3,50 @@ import { GalleryItem } from "@/src/types/gallery";
 export const gallery: GalleryItem[] = [
   {
     id: "1",
-    image: "/images/gallery/gallery-1.jpg",
+    image: "/images/gallery/hazara-dress-1.jpg",
     title: {
-      en: "Fresh Kabab",
-      fa: "کباب تازه",
+      en: "Traditional Hazara Dress",
+      fa: "لباس سنتی هزارگی",
     },
   },
   {
     id: "2",
-    image: "/images/gallery/gallery-2.png",
+    image: "/images/gallery/silver-necklace.jpg",
     title: {
-      en: "Traditional Platter",
-      fa: "غذای سنتی",
+      en: "Handcrafted Silver Necklace",
+      fa: "گردنبند نقره دست‌ساخت",
     },
   },
   {
     id: "3",
-    image: "/images/gallery/gallery-3.jpg",
+    image: "/images/gallery/hazara-embroidery.jpg",
     title: {
-      en: "Family Meal",
-      fa: "غذای خانوادگی",
+      en: "Traditional Hazara Embroidery",
+      fa: "گلدوزی سنتی هزارگی",
     },
   },
   {
     id: "4",
-    image: "/images/gallery/gallery-4.jpg",
+    image: "/images/gallery/khojeri-stones.jpg",
     title: {
-      en: "Grilled Special",
-      fa: "کباب مخصوص",
+      en: "Khojeri Gemstones",
+      fa: "غجیری",
     },
   },
   {
     id: "5",
-    image: "/images/gallery/gallery-5.jpg",
+    image: "/images/gallery/silver-bracelet.jpg",
     title: {
-      en: "Restaurant Interior",
-      fa: "داخل رستوران",
+      en: "Silver Bracelet with Turquoise",
+      fa: "دستبند نقره با فیروزه",
     },
   },
   {
     id: "6",
-    image: "/images/gallery/gallery-6.jpg",
+    image: "/images/gallery/silver-earrings.jpg",
     title: {
-      en: "Fresh Salad",
-      fa: "سالاد تازه",
+      en: "Traditional Silver Earrings",
+      fa: "گوشواره نقره سنتی",
     },
   },
 ];

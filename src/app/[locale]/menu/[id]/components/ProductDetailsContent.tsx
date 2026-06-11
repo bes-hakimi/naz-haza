@@ -3,7 +3,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import type { Locale } from "@/src/types/locale";
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 import ProductDetailsGallery from "./ProductDetailsGallery";
 import ProductDetailsInfo from "./ProductDetailsInfo";
 

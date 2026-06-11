@@ -1,7 +1,7 @@
 
 import { formatPrice } from "@/src/utils/formatPrice";
 import type { Locale } from "@/src/types/locale";
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 import ProductDetailsActions from "./ProductDetailsActions";
 
 interface ProductDetailsInfoProps {

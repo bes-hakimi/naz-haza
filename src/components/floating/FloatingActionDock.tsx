@@ -36,7 +36,7 @@ const FloatingActionDock = ({
           )}
         >
           <div className="absolute inset-0 bg-primary-500" />
-          <div className="relative z-10 transition-transform duration-500 group-hover:scale-105">
+          <div className="relative z-10 transition-transform duration-150 group-hover:scale-105">
             {icon}
           </div>
         </div>

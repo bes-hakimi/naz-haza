@@ -1,8 +1,8 @@
 // src/app/[locale]/menu/page.tsx
-import MenuPageContent from "./components/MenuPageContent";
+import ShopPageContent from "./components/ShopPageContent";
 
 const MenuPage = () => {
-  return <MenuPageContent />;
+  return <ShopPageContent />;
 };
 
 export default MenuPage;

@@ -1,6 +1,6 @@
 "use client";
 
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 import { ShoppingCart, Heart } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useLocale } from "next-intl";

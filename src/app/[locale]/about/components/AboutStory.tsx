@@ -16,7 +16,7 @@ const AboutStory = ({
     <section className="grid gap-4 md:gap-8 rounded-lg md:rounded-xl bg-white dark:bg-black p-3 ring-1 ring-black/5 dark:ring-gray-700 md:grid-cols-2 md:p-8">
       <div className="relative h-40 md:min-h-80 overflow-hidden rounded-lg md:rounded-xl">
         <Image
-          src="/images/about/about-main.jpg"
+          src="/images/about/about.jpg"
           alt={title}
           fill
           className="object-cover"

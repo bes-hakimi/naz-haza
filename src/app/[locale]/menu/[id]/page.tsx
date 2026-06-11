@@ -1,7 +1,7 @@
 // src/app/[locale]/items/[id]/page.tsx
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { foods } from "@/src/data/food";
+import { foods } from "@/src/data/products";
 import { drinks } from "@/src/data/drink";
 import ProductDetailsContent from "./components/ProductDetailsContent";
 

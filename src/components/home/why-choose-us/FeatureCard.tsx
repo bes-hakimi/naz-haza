@@ -3,10 +3,10 @@
 import { WhyFeature } from "@/src/types/whyChooseUs";
 import { useLocale } from "next-intl";
 import {
-  Leaf,
-  BookOpen,
-  Timer,
-  ShieldCheck,
+  Gem,
+  Diamond,
+  Sparkles,
+  Landmark,
 } from "lucide-react";
 
 interface Props {
@@ -14,18 +14,21 @@ interface Props {
 }
 
 const icons = {
-  leaf: Leaf,
-  "book-open": BookOpen,
-  timer: Timer,
-  "shield-check": ShieldCheck,
+  gem: Gem,
+  diamond: Diamond,
+  sparkles: Sparkles,
+  landmark: Landmark,
 };
 
 const FeatureCard = ({ feature }: Props) => {
   const locale = useLocale() as "en" | "fa";
   const Icon = icons[feature.icon as keyof typeof icons];
+  if (!Icon) {
+    return null;
+  }
 
   return (
-    <div className="bg-white dark:bg-gray-800 p-3 md:p-6 rounded-xl dark:hover:shadow-gray-800 hover:shadow-xl shadow-primary-700 transition text-center">
+    <div className="bg-white dark:bg-gray-800 p-2 md:p-4 rounded-lg dark:hover:shadow-gray-800 hover:shadow-xl shadow-primary-700 transition text-center">
       <div className="flex justify-center mb-2 md:mb-4 text-primary-600">
         <Icon size={32} />
       </div>

@@ -2,7 +2,7 @@
 "use client";
 
 import { createContext, ReactNode, useContext, useEffect, useMemo, useState } from "react";
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 
 interface WishlistContextType {
   items: Items[];

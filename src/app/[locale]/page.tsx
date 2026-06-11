@@ -1,12 +1,12 @@
 import Hero from "@/src/components/home/hero/Hero";
-import NewFoods from "@/src/components/home/NewFoods";
-import Newdrinks from "@/src/components/home/NewDrinks";
+import NewProducts from "@/src/components/home/NewProducts";
+import PopularProducts from "@/src/components/home/PopularProducts";
 import CategorySection from "@/src/components/home/categories/CategorySection";
 import WhyChooseUs from "@/src/components/home/why-choose-us/WhyChooseUs";
 import Gallery from "@/src/components/home/gallery/Gallery";
 import Testimonials from "@/src/components/home/testimonials/Testimonials";
 import Contact from "@/src/components/home/contact/Contact";
-import Footer from "@/src/components/footer/Footer";
+
 
 export default function Home() {
   return (
@@ -16,8 +16,8 @@ export default function Home() {
       </div>
       <section className="space-y-5 md:space-y-10">
         <CategorySection />
-        <NewFoods />
-        <Newdrinks />
+        <NewProducts />
+        <PopularProducts />
         <WhyChooseUs />
         <Gallery />
         <Testimonials />

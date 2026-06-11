@@ -2,20 +2,20 @@
   "about": {
     "hero": {
       "badge": "About Naz Haza",
-      "title": "A Warm Afghan Dining Experience With Authentic Flavor",
-      "description": "Naz Haza is a place where tradition, quality, and hospitality come together to create memorable moments around food."
+      "title": "Authentic Hazara & Afghan Heritage",
+      "description": "Naz Haza is where tradition, quality, and craftsmanship come together to celebrate the beauty of Hazara and Afghan culture through clothing and jewelry."
     },
     "story": {
       "title": "Our Story",
-      "paragraphOne": "Naz Haza was created with a simple vision: to share the rich taste of Afghan cuisine in a warm and welcoming environment. Every recipe reflects culture, family, and the joy of gathering around the table.",
-      "paragraphTwo": "From traditional meals to refreshing drinks, we focus on freshness, presentation, and genuine service so every guest feels at home."
+      "paragraphOne": "Naz Haza was created with a simple vision: to share the rich cultural heritage of Hazara and Afghan artistry with the world. Every piece reflects tradition, family, and the joy of preserving our identity.",
+      "paragraphTwo": "From traditional clothing to handcrafted silver jewelry and Khojeri gemstones, we focus on authentic materials, exquisite design, and genuine service so every customer feels valued."
     },
     "valuesTitle": "What Makes Us Special",
-    "galleryTitle": "Inside Naz Haza",
+    "galleryTitle": "Our Collection",
     "cta": {
-      "title": "Ready To Explore Our Menu?",
-      "description": "Discover our signature dishes, traditional Afghan recipes, and refreshing drinks prepared with care.",
-      "button": "View Menu"
+      "title": "Ready to Explore Our Collection?",
+      "description": "Discover our traditional clothing, silver jewelry, and Khojeri gemstones, each piece crafted with care and heritage.",
+      "button": "Shop Now"
     }
   }
 }

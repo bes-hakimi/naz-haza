@@ -5,7 +5,7 @@ import { Heart, ShoppingCart, Trash2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import Button from "@/src/components/ui/Button";
-import { Items } from "@/src/types/item";
+import { Items } from "@/src/types/product";
 import type { Locale } from "@/src/types/locale";
 import { formatPrice } from "@/src/utils/formatPrice";
 

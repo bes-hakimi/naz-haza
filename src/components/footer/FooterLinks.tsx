@@ -1,27 +1,11 @@
+"use client";
+
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import { NAVBAR_ITEMS } from "@/src/components/navbar/constant/navbar";
 
 const FooterLinks = () => {
-  const t = useTranslations("Footer");
-
-  const links = [
-    {
-      label: "Home",
-      href: "/",
-    },
-    {
-      label: "Menu",
-      href: "/menu",
-    },
-    {
-      label: "About",
-      href: "/about",
-    },
-    {
-      label: "Contact",
-      href: "/contact",
-    },
-  ];
+  const t = useTranslations("Navbar");
 
   return (
     <div>
@@ -30,13 +14,13 @@ const FooterLinks = () => {
       </h3>
 
       <ul className="space-y-2 text-sm">
-        {links.map((link) => (
-          <li key={link.href}>
+        {NAVBAR_ITEMS.map((item) => (
+          <li key={item.href}>
             <Link
-              href={link.href}
+              href={item.href}
               className="transition hover:text-primary-500"
             >
-              {link.label}
+              {t(item.key)}
             </Link>
           </li>
         ))}

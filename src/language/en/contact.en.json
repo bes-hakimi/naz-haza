@@ -1,14 +1,13 @@
-
 {
   "contact": {
     "hero": {
       "badge": "Contact Naz Haza",
       "title": "We Would Love To Hear From You",
-      "description": "Whether you want to reserve a table, ask a question, or simply say hello, our team is always ready to welcome you."
+      "description": "Whether you have a question about our products, need help with an order, or simply want to say hello, our team is always ready to assist you."
     },
     "info": {
       "title": "Get In Touch",
-      "description": "Reach out to us through phone, email, or visit our restaurant for a warm and memorable dining experience."
+      "description": "Reach out to us through phone, email, or visit our store to discover the beauty of Hazara and Afghan clothing and jewelry."
     },
     "form": {
       "title": "Send Us A Message",
@@ -29,7 +28,7 @@
     },
     "map": {
       "title": "Find Us",
-      "description": "Visit Naz Haza and enjoy a welcoming atmosphere with authentic Afghan flavors."
+      "description": "Visit Naz Haza and explore our collection of traditional clothing, silver jewelry, and Khojeri gemstones."
     }
   }
 }

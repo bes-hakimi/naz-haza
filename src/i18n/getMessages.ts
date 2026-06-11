@@ -3,7 +3,7 @@ export async function getMessages(locale: string) {
   try {
     const home = (await import(`../language/${locale}/home.${locale}.json`)).default;
     const about = (await import(`../language/${locale}/about.${locale}.json`)).default;
-    const menu = (await import(`../language/${locale}/menu.${locale}.json`)).default;
+    const shop = (await import(`../language/${locale}/shop.${locale}.json`)).default;
     const contact = (await import(`../language/${locale}/contact.${locale}.json`)).default;
     const cart = (await import(`../language/${locale}/cart.${locale}.json`)).default;
     const wishlist = (await import(`../language/${locale}/wishlist.${locale}.json`)).default;
@@ -18,7 +18,7 @@ export async function getMessages(locale: string) {
     return {
       ...home,
       ...about,
-      ...menu,
+      ...shop,
       ...contact,
       ...cart,
       ...wishlist,
