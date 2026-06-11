@@ -6,10 +6,10 @@ import type { Locale } from "@/src/types/locale";
 import { aboutGallery, aboutStats, aboutValues } from "@/src/data/about";
 import AboutCTA from "./AboutCTA";
 import AboutGallery from "./AboutGallery";
-import AboutHero from "./AboutHero";
 import AboutStats from "./AboutStats";
 import AboutStory from "./AboutStory";
 import AboutValues from "./AboutValues";
+import PageHero from "@/src/components/ui/PageHero";
 
 const AboutPageContent = () => {
   const t = useTranslations("about");
@@ -18,7 +18,7 @@ const AboutPageContent = () => {
   return (
     <main className="">
       <div className="w-full space-y-4 md:space-y-8">
-        <AboutHero
+        <PageHero
           badge={t("hero.badge")}
           title={t("hero.title")}
           description={t("hero.description")}

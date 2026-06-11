@@ -25,7 +25,7 @@ const PageHero = ({
         <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <pattern id="hazara-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M20 5 L25 15 L35 15 L28 23 L31 35 L20 28 L9 35 L12 23 L5 15 L15 15 Z" fill="none" stroke="white" strokeWidth="0.9" />
+              <path d="M20 5 L25 15 L35 15 L28 23 L31 35 L20 28 L9 35 L12 23 L5 15 L15 15 Z" fill="none" stroke="white" strokeWidth="1"/>
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#hazara-pattern)" />

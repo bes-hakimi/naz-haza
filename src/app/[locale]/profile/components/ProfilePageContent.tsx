@@ -2,11 +2,11 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import ProfileHero from "./ProfileHero";
 import ProfileCard from "./ProfileCard";
 import ProfileInfoList from "./ProfileInfoList";
 import ProfileActions from "./ProfileActions";
 import { mockProfile } from "@/src/data/profile";
+import PageHero from "@/src/components/ui/PageHero";
 
 const ProfilePageContent = () => {
   const t = useTranslations("profile");
@@ -14,7 +14,7 @@ const ProfilePageContent = () => {
   return (
     <main className="">
       <div className="w-full space-y-8">
-        <ProfileHero
+        <PageHero
           badge={t("badge")}
           title={t("title")}
           description={t("description")}

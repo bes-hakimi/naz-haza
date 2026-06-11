@@ -5,9 +5,9 @@ import { useLocale, useTranslations } from "next-intl";
 import type { Locale } from "@/src/types/locale";
 import { contactInfo } from "@/src/data/contact";
 import ContactForm from "./ContactForm";
-import ContactHero from "./ContactHero";
 import ContactInfoSection from "./ContactInfoSection";
 import ContactMap from "./ContactMap";
+import PageHero from "@/src/components/ui/PageHero";
 
 const ContactPageContent = () => {
   const t = useTranslations("contact");
@@ -16,7 +16,7 @@ const ContactPageContent = () => {
   return (
     <main className="">
       <div className="w-full space-y-4 md:space-y-8">
-        <ContactHero
+        <PageHero
           badge={t("hero.badge")}
           title={t("hero.title")}
           description={t("hero.description")}
