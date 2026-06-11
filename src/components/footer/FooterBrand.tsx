@@ -9,7 +9,7 @@ const FooterBrand = () => {
     <div>
       <div className="w-fit rounded-md bg-white p-2 md:rounded-lg">
         <Image
-          src="/images/logo/logo.png"
+          src="/images/logo/naz-haza-light.png"
           alt="logo"
           width={60}
           height={40}

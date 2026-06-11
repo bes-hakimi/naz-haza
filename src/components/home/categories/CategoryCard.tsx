@@ -22,6 +22,7 @@ const CategoryCard = ({ category, onClick }: Props) => {
         src={category.image}
         alt={category.title[locale]}
         fill
+         sizes="(max-width: 768px) 112px, 208px"
         className="object-cover group-hover:scale-110 transition duration-500"
       />
 
