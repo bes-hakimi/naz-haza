@@ -1,7 +1,9 @@
-
 {
   "productDetails": {
     "new": "New",
+    "color": "Color",
+    "size": "Size",
+    "weight": "Weight",
     "category": "Category",
     "price": "Price",
     "addToCart": "Add To Cart",

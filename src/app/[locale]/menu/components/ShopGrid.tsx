@@ -1,10 +1,8 @@
-// src/components/shop/ShopGrid.tsx
-
 import ProductCard from "@/src/components/ui/ProductCard";
-import { Items } from "@/src/types/product";
+import { Product } from "@/src/types/product";
 
 interface ShopGridProps {
-  items: Items[];
+  items: Product[];
 }
 
 const ShopGrid = ({ items }: ShopGridProps) => {

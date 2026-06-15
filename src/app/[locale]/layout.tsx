@@ -27,7 +27,7 @@ export default async function LocaleLayout({
     <AuthProvider>
       <WishlistProvider>
         <CartProvider>
-          <ThemeProvider>
+          {/* <ThemeProvider> */}
             <NextIntlClientProvider locale={locale} messages={messages}>
               <div dir={locale === "fa" ? "rtl" : "ltr"}>
                 <RegisterServiceWorker />
@@ -41,7 +41,7 @@ export default async function LocaleLayout({
                 <Footer />
               </div>
             </NextIntlClientProvider>
-          </ThemeProvider>
+          {/* </ThemeProvider> */}
         </CartProvider>
       </WishlistProvider>
     </AuthProvider>

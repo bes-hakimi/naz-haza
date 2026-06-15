@@ -1,7 +1,9 @@
-
 {
   "productDetails": {
     "new": "جدید",
+    "color": "رنگ",
+    "size": "اندازه",
+    "weight": "وزن",
     "category": "دسته‌بندی",
     "price": "قیمت",
     "addToCart": "افزودن به سبد خرید",

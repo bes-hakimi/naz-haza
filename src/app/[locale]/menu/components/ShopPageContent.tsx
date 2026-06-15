@@ -83,8 +83,11 @@ const ShopPageContent = () => {
       });
     }
 
-    if (sort === "price-low") items.sort((a, b) => a.price - b.price);
-    if (sort === "price-high") items.sort((a, b) => b.price - a.price);
+    if (sort === "price-low")
+      items.sort((a, b) => a.basePrice - b.basePrice);
+
+    if (sort === "price-high")
+      items.sort((a, b) => b.basePrice - a.basePrice);
     if (sort === "newest") items.sort((a, b) => Number(b.isNew) - Number(a.isNew));
 
     return items;

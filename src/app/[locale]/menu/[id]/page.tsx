@@ -14,11 +14,11 @@ export default async function ProductDetailsPage({
   setRequestLocale(locale);
   await getTranslations("productDetails");
 
-  const item = products.find((entry) => entry.id === id);
+  const product = products.find((entry) => entry.id === id);
 
-  if (!item) {
+  if (!product) {
     notFound();
   }
 
-  return <ProductDetailsContent item={item} />;
+  return <ProductDetailsContent product={product} />;
 }

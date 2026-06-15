@@ -1,158 +1,429 @@
-import { Items } from "@/src/types/product";
+import { Product } from "@/src/types/product";
 
-export const products: Items[] = [
-  // ========== لباس‌های زنانه هزارگی ==========
+export const products: Product[] = [
   {
     id: "1",
+    slug: "hazara-silk-dress",
     name: {
-      en: "Hazara Silk Dress (Naz Haza Signature)",
-      fa: "لباس ابریشمی هزارگی (ناز هازا)",
+      en: "Hazara Silk Dress",
+      fa: "لباس ابریشمی هزارگی",
     },
     description: {
-      en: "Elegant hand-embroidered Hazara dress with silk fabric, traditional mirror work, and colorful floral patterns. Perfect for weddings and celebrations.",
-      fa: "لباس هزارگی ابریشمی با گلدوزی دستی، آینه‌دوزی سنتی و نقش‌های گلدار رنگارنگ. مناسب برای عروسی و جشن‌ها.",
+      en: "Luxury handmade Hazara dress.",
+      fa: "لباس دست‌دوز لوکس هزارگی.",
     },
-    image: "/images/clothes/hazara-dress-1.jpg",
-    price: 3500,
     category: "Women's Clothing",
+    tags: ["dress", "hazara", "wedding"],
+    basePrice: 3500,
+    thumbnail: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=80",
+
+    colors: [
+      {
+        id: "red",
+        name: { en: "Red", fa: "سرخ" },
+        code: "#DC2626",
+        image:
+          "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=80",
+      },
+      {
+        id: "blue",
+        name: { en: "Blue", fa: "آبی" },
+        code: "#2563EB",
+        image:
+          "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=80",
+      },
+    ],
+
+    sizes: [
+      { id: "s", name: "S" },
+      { id: "m", name: "M" },
+      { id: "l", name: "L" },
+      { id: "xl", name: "XL" },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        colorId: "red",
+        sizeId: "s",
+        sku: "HD-R-S",
+        price: 3500,
+        stock: 8,
+      },
+      {
+        id: "v2",
+        colorId: "red",
+        sizeId: "m",
+        sku: "HD-R-M",
+        price: 3700,
+        stock: 5,
+      },
+      {
+        id: "v3",
+        colorId: "blue",
+        sizeId: "m",
+        sku: "HD-B-M",
+        price: 3900,
+        stock: 7,
+      },
+    ],
+
     isNew: true,
     isPopular: true,
-    tags: ["silk", "handmade", "wedding"],
-    sizes: ["XS", "S", "M", "L", "XL"],
+    createdAt: "2026-01-01",
   },
+
   {
     id: "2",
+    slug: "afghan-green-dress",
     name: {
-      en: "Afghan Traditional Green Dress",
-      fa: "لباس سبز سنتی افغانی",
+      en: "Afghan Green Dress",
+      fa: "لباس سبز افغانی",
     },
     description: {
-      en: "Beautiful Afghan dress with intricate gold embroidery, made from high-quality cotton blend. Includes matching headscarf.",
-      fa: "لباس افغانی زیبا با گلدوزی طلایی ظریف، از پارچه کتان با کیفیت بالا. شامل روسری همرنگ.",
+      en: "Traditional Afghan embroidered dress.",
+      fa: "لباس سنتی افغانی با گلدوزی.",
     },
-    image: "/images/clothes/afghan-green-dress.jpg",
-    price: 2800,
     category: "Women's Clothing",
-    isNew: false,
-    isPopular: true,
-    tags: ["embroidery", "cotton", "traditional"],
-    sizes: ["S", "M", "L"],
+    basePrice: 2800,
+    thumbnail:
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80",
+
+    colors: [
+      {
+        id: "green",
+        name: { en: "Green", fa: "سبز" },
+        code: "#16A34A",
+        image:
+          "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80",
+      },
+    ],
+
+    sizes: [
+      { id: "s", name: "S" },
+      { id: "m", name: "M" },
+      { id: "l", name: "L" },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        colorId: "green",
+        sizeId: "s",
+        sku: "AGD-S",
+        price: 2800,
+        stock: 4,
+      },
+      {
+        id: "v2",
+        colorId: "green",
+        sizeId: "m",
+        sku: "AGD-M",
+        price: 3000,
+        stock: 7,
+      },
+    ],
+
+    createdAt: "2026-01-02",
   },
+
   {
     id: "3",
+    slug: "mens-hazara-suit",
     name: {
-      en: "Hazara Boy's Traditional Suit",
-      fa: "لباس پسرانه هزارگی",
+      en: "Hazara Men's Suit",
+      fa: "لباس مردانه هزارگی",
     },
     description: {
-      en: "Handwoven cotton suit for boys, featuring traditional Hazara patterns and comfortable fit. Ideal for Nowruz and family gatherings.",
-      fa: "کتان دست‌بافت پسرانه با نقش‌های سنتی هزارگی و راحتی بالا. مناسب برای نوروز و دورهمی‌های خانوادگی.",
+      en: "Traditional Hazara men's clothing.",
+      fa: "لباس سنتی مردانه هزارگی.",
     },
-    image: "/images/clothes/boy-hazara-suit.jpg",
-    price: 1200,
-    category: "Children's Clothing",
-    isNew: true,
-    isPopular: false,
-    tags: ["handwoven", "cotton", "kids"],
-    sizes: ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+    category: "Men's Clothing",
+    basePrice: 2500,
+    thumbnail:
+      "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1200&q=80",
+
+    colors: [
+      {
+        id: "black",
+        name: { en: "Black", fa: "مشکی" },
+        code: "#111827",
+        image:
+          "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1200&q=80",
+      },
+      {
+        id: "gray",
+        name: { en: "Gray", fa: "خاکستری" },
+        code: "#6B7280",
+        image:
+          "https://images.unsplash.com/photo-1593032465171-8bd63c6fdba4?auto=format&fit=crop&w=1200&q=80",
+      },
+    ],
+
+    sizes: [
+      { id: "m", name: "M" },
+      { id: "l", name: "L" },
+      { id: "xl", name: "XL" },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        colorId: "black",
+        sizeId: "m",
+        sku: "MS-B-M",
+        price: 2500,
+        stock: 12,
+      },
+      {
+        id: "v2",
+        colorId: "gray",
+        sizeId: "xl",
+        sku: "MS-G-XL",
+        price: 2900,
+        stock: 6,
+      },
+    ],
+
+    createdAt: "2026-01-03",
   },
 
   {
     id: "4",
+    slug: "silver-necklace",
     name: {
-      en: "Silver Khetai (Traditional Necklace)",
-      fa: "ختایی نقره (گردنبند سنتی)",
+      en: "Silver Necklace",
+      fa: "گردنبند نقره",
     },
     description: {
-      en: "Authentic Hazara silver necklace with delicate handcrafted detailing and semi-precious stones. 925 sterling silver.",
-      fa: "گردنبند نقره اصیل هزارگی با جزئیات دست‌ساخت ظریف و سنگ‌های نیمه قیمتی. نقره ۹۲۵.",
+      en: "925 sterling silver necklace.",
+      fa: "گردنبند نقره ۹۲۵.",
     },
-    image: "/images/jewelry/silver-khetai.jpg",
-    price: 1800,
     category: "Silver Jewelry",
-    isNew: true,
-    isPopular: true,
-    tags: ["silver", "925", "handmade"],
-    weight: 25,
     material: "Sterling Silver",
+    basePrice: 1800,
+    thumbnail:
+      "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=80",
+
+    weights: [
+      {
+        id: "10g",
+        label: "10 Gram",
+        value: 10,
+        unit: "g",
+      },
+      {
+        id: "20g",
+        label: "20 Gram",
+        value: 20,
+        unit: "g",
+      },
+      {
+        id: "30g",
+        label: "30 Gram",
+        value: 30,
+        unit: "g",
+      },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        weightId: "10g",
+        sku: "SN-10",
+        price: 1800,
+        stock: 8,
+      },
+      {
+        id: "v2",
+        weightId: "20g",
+        sku: "SN-20",
+        price: 3200,
+        stock: 5,
+      },
+      {
+        id: "v3",
+        weightId: "30g",
+        sku: "SN-30",
+        price: 4500,
+        stock: 2,
+      },
+    ],
+
+    createdAt: "2026-01-04",
   },
+
   {
     id: "5",
+    slug: "silver-bracelet",
     name: {
-      en: "Hazara Silver Bracelet with Turquoise",
-      fa: "دستبند نقره هزارگی با فیروزه",
+      en: "Silver Bracelet",
+      fa: "دستبند نقره",
     },
     description: {
-      en: "Beautiful silver bracelet featuring natural turquoise stones, inspired by traditional Hazara designs.",
-      fa: "دستبند نقره زیبا با سنگ‌های فیروزه طبیعی، الهام گرفته از طرح‌های سنتی هزارگی.",
+      en: "Handmade silver bracelet.",
+      fa: "دستبند دست‌ساز نقره.",
     },
-    image: "/images/jewelry/silver-bracelet-turquoise.jpg",
-    price: 950,
     category: "Silver Jewelry",
-    isNew: false,
-    isPopular: true,
-    tags: ["silver", "turquoise", "bracelet"],
-    weight: 12,
     material: "Sterling Silver",
+    basePrice: 950,
+    thumbnail:
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1200&q=80",
+
+    weights: [
+      { id: "8g", label: "8 Gram", value: 8, unit: "g" },
+      { id: "12g", label: "12 Gram", value: 12, unit: "g" },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        weightId: "8g",
+        sku: "SB-8",
+        price: 950,
+        stock: 10,
+      },
+      {
+        id: "v2",
+        weightId: "12g",
+        sku: "SB-12",
+        price: 1450,
+        stock: 6,
+      },
+    ],
+
+    createdAt: "2026-01-05",
   },
 
-  // ========== غجیری (سنگ‌های تزئینی) ==========
   {
     id: "6",
+    slug: "lapis-necklace",
     name: {
-      en: "Khojeri Stone Necklace (Lapis Lazuli)",
-      fa: "گردنبند غجیری",
+      en: "Lapis Lazuli Necklace",
+      fa: "گردنبند لاجورد",
     },
     description: {
-      en: "Natural lapis lazuli beads from Badakhshan, hand-strung with silver accents. Each piece is unique.",
-      fa: "مهره‌های لاپیس لازولی طبیعی از بدخشان، با نگین‌های نقره دست‌بافت. هر قطعه منحصربه‌فرد است.",
+      en: "Natural Badakhshan Lapis Lazuli.",
+      fa: "لاجورد طبیعی بدخشان.",
     },
-    image: "/images/jewelry/khojeri-lapis.jpg",
-    price: 2200,
-    category: "Khojeri (Gemstones)",
-    isNew: true,
-    isPopular: true,
-    tags: ["lapis", "gemstone", "natural"],
-    weight: 40,
+    category: "Gemstones",
     stoneType: "Lapis Lazuli",
-  },
-  {
-    id: "7",
-    name: {
-      en: "Turquoise & Silver Earrings",
-      fa: "گوشواره فیروزه و نقره",
-    },
-    description: {
-      en: "Handcrafted earrings with natural turquoise stones set in 925 silver. Lightweight and elegant for daily wear.",
-      fa: "گوشواره دست‌ساخت با سنگ فیروزه طبیعی در قاب نقره ۹۲۵. سبک و شیک برای استفاده روزانه.",
-    },
-    image: "/images/jewelry/turquoise-earrings.jpg",
-    price: 750,
-    category: "Silver Jewelry",
-    isNew: true,
-    isPopular: false,
-    tags: ["earrings", "turquoise", "silver"],
-    weight: 6,
-    material: "Sterling Silver",
+    basePrice: 2200,
+    thumbnail:
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=80",
+
+    variants: [
+      {
+        id: "v1",
+        sku: "LP-1",
+        price: 2200,
+        stock: 7,
+      },
+    ],
+
+    createdAt: "2026-01-06",
   },
 
-  // ========== اکسسوری ==========
   {
-    id: "8",
+    id: "7",
+    slug: "embroidered-scarf",
     name: {
-      en: "Embroidered Hazara Scarf",
-      fa: "شال گردن گلدوزی شده هزارگی",
+      en: "Embroidered Scarf",
+      fa: "شال گلدوزی شده",
     },
     description: {
-      en: "Soft wool-blend scarf with traditional Hazara embroidery along the edges. Keeps you warm and stylish.",
-      fa: "شال گردن نرم از ترکیب پشم با گلدوزی سنتی هزارگی در لبه‌ها. گرم و شیک.",
+      en: "Traditional Hazara scarf.",
+      fa: "شال سنتی هزارگی.",
     },
-    image: "/images/accessories/hazara-scarf.jpg",
-    price: 650,
     category: "Accessories",
-    isNew: false,
+    basePrice: 650,
+    thumbnail:
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80",
+
+    colors: [
+      {
+        id: "cream",
+        name: { en: "Cream", fa: "کرم" },
+        code: "#F3E8D0",
+        image:
+          "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80",
+      },
+      {
+        id: "brown",
+        name: { en: "Brown", fa: "نسواری" },
+        code: "#78350F",
+        image:
+          "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+      },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        colorId: "cream",
+        sku: "SC-C",
+        price: 650,
+        stock: 15,
+      },
+      {
+        id: "v2",
+        colorId: "brown",
+        sku: "SC-B",
+        price: 700,
+        stock: 11,
+      },
+    ],
+
+    createdAt: "2026-01-07",
+  },
+
+  {
+    id: "8",
+    slug: "hazara-carpet",
+    name: {
+      en: "Handmade Hazara Carpet",
+      fa: "قالین دست‌بافت هزارگی",
+    },
+    description: {
+      en: "Premium handmade carpet.",
+      fa: "قالین دست‌بافت درجه یک.",
+    },
+    category: "Carpets",
+    basePrice: 12000,
+    thumbnail:
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+
+    sizes: [
+      { id: "2x3", name: "2 × 3 m" },
+      { id: "3x4", name: "3 × 4 m" },
+      { id: "4x5", name: "4 × 5 m" },
+    ],
+
+    variants: [
+      {
+        id: "v1",
+        sizeId: "2x3",
+        sku: "CP-23",
+        price: 12000,
+        stock: 3,
+      },
+      {
+        id: "v2",
+        sizeId: "3x4",
+        sku: "CP-34",
+        price: 18000,
+        stock: 2,
+      },
+      {
+        id: "v3",
+        sizeId: "4x5",
+        sku: "CP-45",
+        price: 25000,
+        stock: 1,
+      },
+    ],
+
     isPopular: true,
-    tags: ["scarf", "wool", "embroidery"],
-    sizes: ["One Size"],
+    createdAt: "2026-01-08",
   },
 ];

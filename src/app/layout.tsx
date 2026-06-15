@@ -31,7 +31,7 @@ export default function RootLayout({
   children: ReactNode;
 }) {
   return (
-    <html lang="fa" dir="rtl">
+    <html lang="fa" dir="rtl" suppressHydrationWarning>
       <body>
         <Suspense fallback={<PageLoading />}>
           <LayoutWrapper>

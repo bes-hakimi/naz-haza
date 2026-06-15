@@ -1,6 +1,7 @@
-// src/types/cart.ts
-import { Items } from "@/src/types/product";
+import { Product, ProductVariant } from "@/src/types/product";
 
-export interface CartItem extends Items {
+export interface CartItem {
+  product: Product;
+  variant?: ProductVariant;
   quantity: number;
 }
