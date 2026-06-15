@@ -1,21 +1,23 @@
-
 "use client";
 
 import { Heart, ShoppingCart } from "lucide-react";
 import Button from "@/src/components/ui/Button";
-import { Items } from "@/src/types/product";
+import { Product, ProductVariant } from "@/src/types/product";
 import { useCart } from "@/src/context/CartContext";
 import { useWishlist } from "@/src/context/WishlistContext";
 
 interface ProductDetailsActionsProps {
-  item: Items;
+  product: Product;
+  selectedVariant?: ProductVariant;
+
   addToCartLabel: string;
   wishlistLabel: string;
   buyNowLabel: string;
 }
 
 const ProductDetailsActions = ({
-  item,
+  product,
+  selectedVariant,
   addToCartLabel,
   wishlistLabel,
   buyNowLabel,
@@ -23,21 +25,32 @@ const ProductDetailsActions = ({
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
 
-  const liked = isInWishlist(item.id);
+  const liked = isInWishlist(product.id);
 
   return (
     <div className="flex flex-col gap-3 sm:flex-row">
       <Button
-        onClick={() => addToCart(item)}
+        onClick={() =>
+          addToCart({
+            product,
+            variant: selectedVariant,
+          })
+        }
         leftIcon={<ShoppingCart size={18} />}
         className="rounded-full"
+        disabled={!selectedVariant}
       >
         {addToCartLabel}
       </Button>
 
       <Button
         variant="outline"
-        onClick={() => toggleWishlist(item)}
+        onClick={() =>
+          toggleWishlist({
+            product,
+            variant: selectedVariant,
+          })
+        }
         leftIcon={<Heart size={18} fill={liked ? "currentColor" : "none"} />}
         className="rounded-full border-primary-200 text-primary-600 hover:bg-primary-50"
       >

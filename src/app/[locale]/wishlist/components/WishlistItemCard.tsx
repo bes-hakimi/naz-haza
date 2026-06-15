@@ -5,12 +5,12 @@ import { Heart, ShoppingCart, Trash2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import Button from "@/src/components/ui/Button";
-import { Items } from "@/src/types/product";
+import { WishlistItem } from "@/src/types/wishlist";
 import type { Locale } from "@/src/types/locale";
 import { formatPrice } from "@/src/utils/formatPrice";
 
 interface WishlistItemCardProps {
-  item: Items;
+  item: WishlistItem;
   onRemove: () => void;
   onAddToCart: () => void;
   onBuyNow: () => void;
@@ -32,16 +32,19 @@ const WishlistItemCard = ({
       {/* IMAGE */}
       <div
         className="relative h-32 md:h-40 xl:h-60 cursor-pointer overflow-hidden"
-        onClick={() => router.push(`/items/${item.id}`)}
+        onClick={() => router.push(`/menu/${item.product.slug}`)}
       >
         <Image
-          src={item.image}
-          alt={item.name[locale]}
+          src={
+            item.variant?.image ||
+            item.product.thumbnail
+          }
+          alt={item.product.name[locale]}
           fill
           className="object-cover transition duration-500 hover:scale-105"
         />
 
-        {item.isNew && (
+        {item.product.isNew && (
           <span className="absolute left-2 top-2 md:left-3 md:top-3 rounded-full bg-primary-600 px-2 md:px-3 py-1 text-xs font-semibold text-white">
             {t("new")}
           </span>
@@ -65,18 +68,22 @@ const WishlistItemCard = ({
 
         <div>
           <h3 className="text-base md:text-xl font-bold text-gray-900 dark:text-gray-300">
-            {item.name[locale]}
+            item.product.name[locale]
           </h3>
 
           <p className="sm:mt-1 md:mt-2 line-clamp-2 text-sm leading-6 md:leading-7 text-gray-500">
-            {item.description[locale]}
+            item.product.description[locale]
           </p>
         </div>
 
         {/* PRICE + STATUS */}
         <div className="flex items-center justify-between">
           <span className="text-sm md:text-lg font-extrabold text-primary-600">
-            {formatPrice(item.price, locale)}
+            {formatPrice(
+              item.variant?.price ??
+              item.product.basePrice,
+              locale
+            )}
           </span>
 
           <div className="flex items-center gap-1 text-xs md:text-sm text-gray-400">

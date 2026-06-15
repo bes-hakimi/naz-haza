@@ -32,8 +32,8 @@ export default function LayoutWrapper({
   }, [pathname]);
 
   if (loading) {
-    return <PageLoading />;
-  }
+  return <PageLoading />;
+}
 
   return <>{children}</>;
 }

@@ -60,11 +60,11 @@ const CartPageContent = () => {
               <div className="grid grid-cols-2 gap-3 xl:gap-0 xl:grid-cols-1 xl:space-y-5">
                 {items.map((item) => (
                   <CartItemCard
-                    key={item.id}
+                   key={`${item.product.id}-${item.variant?.id ?? "default"}`}
                     item={item}
-                    onIncrease={() => increaseQty(item.id)}
-                    onDecrease={() => decreaseQty(item.id)}
-                    onRemove={() => removeFromCart(item.id)}
+                    onIncrease={() => increaseQty(item.product.id)}
+                    onDecrease={() => decreaseQty(item.product.id)}
+                    onRemove={() => removeFromCart(item.product.id)}
                   />
                 ))}
               </div>

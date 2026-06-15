@@ -48,9 +48,9 @@ const WishlistPageContent = () => {
             <div className="grid grid-cols-2 xl:grid-cols-3 gap-3 md:gap-6">
               {items.map((item) => (
                 <WishlistItemCard
-                  key={item.id}
+                  key={`${item.product.id}-${item.variant?.id ?? "default"}`}
                   item={item}
-                  onRemove={() => removeFromWishlist(item.id)}
+                  onRemove={() => removeFromWishlist(item.product.id)}
                   onAddToCart={() => handleAddToCart(item)}
                   onBuyNow={() => handleBuyNow(item)}
                 />

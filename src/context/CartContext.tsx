@@ -1,18 +1,37 @@
-// src/context/CartContext.tsx
 "use client";
 
-import { createContext, ReactNode, useContext, useEffect, useMemo, useState } from "react";
-import { Items } from "@/src/types/product";
+import {
+  createContext,
+  ReactNode,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
+
+import { Product, ProductVariant } from "@/src/types/product";
 import { CartItem } from "@/src/types/cart";
+
+interface AddToCartPayload {
+  product: Product;
+  variant?: ProductVariant;
+}
 
 interface CartContextType {
   items: CartItem[];
-  addToCart: (item: Items) => void;
-  removeFromCart: (id: string) => void;
-  increaseQty: (id: string) => void;
-  decreaseQty: (id: string) => void;
+
+  addToCart: (payload: AddToCartPayload) => void;
+
+  removeFromCart: (key: string) => void;
+
+  increaseQty: (key: string) => void;
+
+  decreaseQty: (key: string) => void;
+
   clearCart: () => void;
+
   itemCount: number;
+
   totalPrice: number;
 }
 
@@ -20,9 +39,16 @@ const CartContext = createContext<CartContextType | null>(null);
 
 const STORAGE_KEY = "gull-yakh-cart";
 
+/**
+ * unique key = product + variant
+ */
+const getCartKey = (productId: string, variantId?: string) =>
+  `${productId}-${variantId ?? "default"}`;
+
 export const CartProvider = ({ children }: { children: ReactNode }) => {
   const [items, setItems] = useState<CartItem[]>([]);
 
+  // Load
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored) {
@@ -30,43 +56,65 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
     }
   }, []);
 
+  // Save
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
   }, [items]);
 
-  const addToCart = (item: Items) => {
+  // ADD TO CART
+  const addToCart = ({ product, variant }: AddToCartPayload) => {
+    const key = getCartKey(product.id, variant?.id);
+
     setItems((prev) => {
-      const existing = prev.find((cartItem) => cartItem.id === item.id);
+      const existing = prev.find(
+        (item) => getCartKey(item.product.id, item.variant?.id) === key
+      );
 
       if (existing) {
-        return prev.map((cartItem) =>
-          cartItem.id === item.id
-            ? { ...cartItem, quantity: cartItem.quantity + 1 }
-            : cartItem
+        return prev.map((item) =>
+          getCartKey(item.product.id, item.variant?.id) === key
+            ? { ...item, quantity: item.quantity + 1 }
+            : item
         );
       }
 
-      return [...prev, { ...item, quantity: 1 }];
+      return [
+        ...prev,
+        {
+          product,
+          variant,
+          quantity: 1,
+        },
+      ];
     });
   };
 
-  const removeFromCart = (id: string) => {
-    setItems((prev) => prev.filter((item) => item.id !== id));
-  };
-
-  const increaseQty = (id: string) => {
+  const removeFromCart = (key: string) => {
     setItems((prev) =>
-      prev.map((item) =>
-        item.id === id ? { ...item, quantity: item.quantity + 1 } : item
+      prev.filter(
+        (item) =>
+          getCartKey(item.product.id, item.variant?.id) !== key
       )
     );
   };
 
-  const decreaseQty = (id: string) => {
+  const increaseQty = (key: string) => {
+    setItems((prev) =>
+      prev.map((item) =>
+        getCartKey(item.product.id, item.variant?.id) === key
+          ? { ...item, quantity: item.quantity + 1 }
+          : item
+      )
+    );
+  };
+
+  const decreaseQty = (key: string) => {
     setItems((prev) =>
       prev
         .map((item) =>
-          item.id === id ? { ...item, quantity: item.quantity - 1 } : item
+          getCartKey(item.product.id, item.variant?.id) === key
+            ? { ...item, quantity: item.quantity - 1 }
+            : item
         )
         .filter((item) => item.quantity > 0)
     );
@@ -74,13 +122,21 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
 
   const clearCart = () => setItems([]);
 
+  // TOTAL COUNT
   const itemCount = useMemo(
     () => items.reduce((sum, item) => sum + item.quantity, 0),
     [items]
   );
 
+  // TOTAL PRICE (IMPORTANT: variant-aware)
   const totalPrice = useMemo(
-    () => items.reduce((sum, item) => sum + item.price * item.quantity, 0),
+    () =>
+      items.reduce((sum, item) => {
+        const price =
+          item.variant?.price ?? item.product.basePrice;
+
+        return sum + price * item.quantity;
+      }, 0),
     [items]
   );
 
